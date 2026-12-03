@@ -87,7 +87,7 @@ try {
       if (!mobile) {
         await page.getByLabel('Rechercher', { exact: true }).fill('Melissa');
         await activate(page.locator('[data-fighter-id="hz_melissa"]'));
-        await activate(page.getByRole('button', { name: /Melissa · tenue de mannequin S1/ }));
+        await page.getByRole('combobox', { name: /Tenue de Melissa/ }).selectOption('hz_melissa-model-s1-base');
       }
       await capture('fighters');
       await activate(confirm);
