@@ -4,10 +4,12 @@ import ts from 'typescript';
 import { describe, expect, it } from 'vitest';
 import { HAZBIN_DIRECTORY_PROFILES } from '../data/hazbin-directory';
 import { HELLUVA_CHARACTERS } from '../expansions/helluva-boss/data';
-import { CHARACTER_SPRITES, HELLUVA_CHARACTER_SPRITES, getCharacterSpriteAsset, getCombatSpriteAsset, HAZBIN_SUPPLEMENTAL_ANIMATION_BANKS } from '../lib/character-sprites';
+import { CHARACTER_SPRITES, HELLUVA_CHARACTER_SPRITES, getCharacterSpriteSheet, getCharacterSpriteAsset, getCombatSpriteAsset, HAZBIN_SUPPLEMENTAL_ANIMATION_BANKS } from '../lib/character-sprites';
 import { STANDALONE_BOSS_IDS, STANDALONE_FIGHTER_IDS, STANDALONE_ROSTER, HELLUVA_COMBAT_PROFILES } from '../standalone/roster';
 import { getInfernalCostume, costumePose } from '../lib/infernal-appearances';
 import { isReserveCombatAppearance, reserveAssets, reserveSpoilerScope } from '../lib/infernal-reserve';
+import { createCombatState, getCombatMoveInfo, resolveCombatAttack, stepCombat } from '../lib/pentagram-combat';
+import { getCombatAnimationFrame } from '../lib/pentagram-animation';
 import { buildCombatantDefinition, FIGHTER_PROFILES } from '../lib/pentagram-fighters';
 
 const hazbinIds = ['charlie', 'vaggie', 'angeldust', 'alastor', 'husk', 'niffty', 'sirpentious', 'lucifer', 'cherribomb', 'vox', 'valentino', 'velvette', 'adam', 'emily', 'sera', 'lute', 'carmilla', 'rosie', 'zestial', 'zeezi', 'baxter', 'abel', 'hz_mimzy', 'hz_katie_killjoy', 'hz_tom_trench'];
@@ -80,6 +82,49 @@ describe('standalone exhibition roster', () => {
     }
     expect(getCombatSpriteAsset('charlie')).toBe(getCharacterSpriteAsset('charlie'));
     expect(getCombatSpriteAsset('not-a-fighter')).toBeUndefined();
+  });
+
+  it('plays every atlas row on both sides through movement, a landed strike and a rendered hit reaction', () => {
+    const neutral = { left: false, right: false, guard: false };
+    const closeIn = { one: { ...neutral, right: true }, two: { ...neutral, left: true } };
+    const released = { one: neutral, two: neutral };
+    for (const [index, left] of STANDALONE_ROSTER.entries()) {
+      const right = STANDALONE_ROSTER[(index + 1) % STANDALONE_ROSTER.length];
+      const one = buildCombatantDefinition(left.character, left.profile);
+      const two = buildCombatantDefinition(right.character, right.profile);
+      let inRange = createCombatState(one, two);
+      for (let second = 0; second < 3; second++) inRange = stepCombat(inRange, closeIn, 1_000, one, two);
+
+      for (const side of ['one', 'two'] as const) {
+        const attackingLeft = side === 'one';
+        const attacker = attackingLeft ? left : right;
+        const defender = attackingLeft ? right : left;
+        const context = attacker.character.id + ' (' + side + ') vs ' + defender.character.id;
+        const attackSprite = getCombatSpriteAsset(attacker.character.id)!;
+        const hitSprite = getCombatSpriteAsset(defender.character.id)!;
+        const move = getCombatMoveInfo(attackingLeft ? one : two, 'light');
+        const started = resolveCombatAttack(inRange, side, 'light', one, two);
+        const contact = stepCombat(started, released, move.startupMs + 1, one, two);
+        expect(attackingLeft ? contact.hpTwo : contact.hpOne, context).toBeLessThan(100);
+        expect(attackingLeft ? contact.hpOne : contact.hpTwo, context).toBe(100);
+        expect(contact.log[0].text, context).toContain(attacker.character.name + ' lands ' + move.name);
+
+        const attackFrame = getCombatAnimationFrame(
+          attackingLeft ? contact.actionOne : contact.actionTwo,
+          attackingLeft ? contact.actionMsOne : contact.actionMsTwo,
+          { animationSetId: attackSprite.animationSetId, actionDurationMs: move.actionMs },
+        );
+        const reaction = getCombatAnimationFrame(
+          attackingLeft ? contact.actionTwo : contact.actionOne,
+          attackingLeft ? contact.actionMsTwo : contact.actionMsOne,
+          { animationSetId: hitSprite.animationSetId, actionDurationMs: move.hitstunMs, hitAttack: 'light' },
+        );
+        expect(attackFrame, context).toMatchObject({ clip: 'light', bank: 'offense', column: 1 });
+        expect(reaction, context).toMatchObject({ clip: 'hit', bank: 'reaction', column: 2 });
+        expect(getCharacterSpriteSheet(attackSprite, attackFrame.bank), context).toBe(attackSprite.animationSheets.offense);
+        expect(getCharacterSpriteSheet(hitSprite, reaction.bank), context).toBe(hitSprite.animationSheets.reaction);
+      }
+    }
   });
 
   it('uses the shared exhibition kit for additional cast, preserving identity and chronology', () => {
