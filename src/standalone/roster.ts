@@ -1,14 +1,15 @@
 import { HAZBIN_DIRECTORY_PROFILES } from '../data/hazbin-directory';
-import { HELLUVA_CHARACTERS } from '../expansions/helluva-boss/data';
+import { HELLUVA_CHARACTERS, type HelluvaCharacterProfile } from '../expansions/helluva-boss/data';
 import { getCombatSpriteAsset } from '../lib/character-sprites';
 import { toHazbinArenaCharacter } from '../lib/hazbin-arena-fighters';
-import { FIGHTER_PROFILES, type FighterProfile } from '../lib/pentagram-fighters';
-import { INFERNAL_ACTION_POSES } from '../lib/infernal-appearances';
+import { FIGHTER_PROFILES, getExhibitionFighterProfile, type FighterProfile } from '../lib/pentagram-fighters';
+import { INFERNAL_ACTION_POSES, INFERNAL_STANCES } from '../lib/infernal-appearances';
 import type { Character, TimelineState } from '../types';
 
 export interface StandaloneFighter {
   character: Character;
   profile: FighterProfile;
+  kitKind: 'individual' | 'exhibition';
   franchise: 'Hazbin Hotel' | 'Helluva Boss';
   source: string;
   spoiler: 'season_1' | 'season_2';
@@ -87,11 +88,13 @@ export const HELLUVA_COMBAT_PROFILES: Readonly<Record<string, FighterProfile>> =
   },
 };
 
-function helluvaCharacter(id: string): Character {
-  const source = HELLUVA_CHARACTERS.find(character => character.id === id);
-  if (!source) throw new Error(`Missing Helluva combat source: ${id}`);
+function helluvaCharacter(source: HelluvaCharacterProfile): Character {
+  const species = source.species.toLowerCase();
+  const type = species.includes('cherub') ? 'angel'
+    : species.includes('sinner') ? 'sinner'
+    : /imp|hellborn|hellhound|goeti|ars goetia|deadly sin|succubus|incubus/.test(species) ? 'hellborn' : 'unknown';
   return {
-    id, name: source.name, alias: source.alias, type: 'hellborn', rank: 'unknown',
+    id: source.id, name: source.name, alias: source.alias, type, rank: 'unknown',
     role: 'external', status: 'external', riskLevel: 'high', charlieTrust: 0,
     rehabProgress: 0, rehabTracked: false, operationalDataStatus: 'simulation_au',
     contracts: [], notes: 'Standalone exhibition; not part of the hotel save.',
@@ -101,17 +104,32 @@ function helluvaCharacter(id: string): Character {
   };
 }
 
+function exhibitionKit(character: Character): FighterProfile {
+  return {
+    ...getExhibitionFighterProfile(character),
+    style: 'Exhibition · simulation AU', archetype: 'Polyvalence',
+    basicMove: 'Contact rapide', heavyMove: 'Percée lourde', specialMove: 'Relance d’exhibition',
+  };
+}
+
 export const STANDALONE_ROSTER: readonly StandaloneFighter[] = [
-  ...HAZBIN_DIRECTORY_PROFILES
-    .filter(source => source.assetStatus === 'ready' && source.id in HAZBIN_EXHIBITION_PROFILES && !source.id.startsWith('sim_'))
-    .map(source => ({
-      character: toHazbinArenaCharacter(source), profile: HAZBIN_EXHIBITION_PROFILES[source.id],
-      franchise: 'Hazbin Hotel' as const, source: HAZBIN_EXHIBITION_SOURCES[source.id] ?? source.sourceLabel,
-      spoiler: source.timeline === 'season_2' ? 'season_2' as const : 'season_1' as const,
-    })),
-  ...Object.values(HELLUVA_COMBAT_PROFILES).map(profile => {
-    const character = helluvaCharacter(profile.id);
-    return { character, profile, franchise: 'Helluva Boss' as const, source: character.sourceRef ?? '', spoiler: character.spoilerLevel === 'season_2' ? 'season_2' as const : 'season_1' as const };
+  ...HAZBIN_DIRECTORY_PROFILES.filter(source => source.assetStatus === 'ready').map((source): StandaloneFighter => {
+    const character = toHazbinArenaCharacter(source);
+    const individual = HAZBIN_EXHIBITION_PROFILES[source.id];
+    return {
+      character, profile: individual ?? exhibitionKit(character), kitKind: individual ? 'individual' : 'exhibition',
+      franchise: 'Hazbin Hotel', source: HAZBIN_EXHIBITION_SOURCES[source.id] ?? source.sourceLabel,
+      spoiler: source.timeline === 'season_1' || source.timeline === 'pilot_legacy' ? 'season_1' : 'season_2',
+    };
+  }),
+  ...HELLUVA_CHARACTERS.map((source): StandaloneFighter => {
+    const character = helluvaCharacter(source);
+    const individual = HELLUVA_COMBAT_PROFILES[source.id];
+    return {
+      character, profile: individual ?? exhibitionKit(character), kitKind: individual ? 'individual' : 'exhibition',
+      franchise: 'Helluva Boss', source: source.sourceRef,
+      spoiler: source.spoilerScope === 'season_1' ? 'season_1' : 'season_2',
+    };
   }),
 ].filter(fighter => Boolean(getCombatSpriteAsset(fighter.character.id)));
 
@@ -128,4 +146,9 @@ const AUTHORED_PORTRAIT_IDS = new Set(['hz_katie_killjoy', 'hz_tom_trench', 'hb_
 export function getStandalonePortrait(id: string): string | undefined {
   return (AUTHORED_PORTRAIT_IDS.has(id) ? INFERNAL_ACTION_POSES[id]?.ready : undefined)
     ?? getCombatSpriteAsset(id)?.portrait;
+}
+
+/** Full-body preview for the default appearance when an individual pose exists. */
+export function getStandaloneReadyArt(id: string): string | undefined {
+  return INFERNAL_ACTION_POSES[id]?.ready ?? INFERNAL_STANCES[id];
 }

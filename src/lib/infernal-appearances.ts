@@ -1,5 +1,6 @@
 import type { CombatAction } from './pentagram-combat';
 import type { PentagramCinematicKind } from './pentagram-cinematics';
+import { isReserveCombatAppearance, reserveAssets, reserveSpoilerScope } from './infernal-reserve';
 import { INFERNAL_V8_COSTUMES } from './infernal-costumes-v8';
 
 export const INFERNAL_STANCES: Readonly<Record<string, string>> = {
@@ -169,7 +170,7 @@ function costume(id: string, name: string, appearance: string, spoilerTier: 'sea
   return { id, name, appearance, spoilerTier, ready: base + '.webp', strike: base + '-strike.webp', recoil: base + '-recoil.webp', heavy: base + '-heavy.webp', crouch: base + '-crouch.webp', jump: base + '-jump.webp' };
 }
 
-export const INFERNAL_COSTUMES: Readonly<Record<string, readonly InfernalCostume[]>> = {
+const AUTHORED_COSTUMES: Readonly<Record<string, readonly InfernalCostume[]>> = {
   charlie: [{
     id: 'charlie-demon-battle-s1-ready',
     name: 'Combat final S1 · forme démoniaque',
@@ -292,6 +293,28 @@ export const INFERNAL_COSTUMES: Readonly<Record<string, readonly InfernalCostume
     staticReadyOnly: true,
   }],
 };
+function buildCombatWardrobe(): Readonly<Record<string, readonly InfernalCostume[]>> {
+  const wardrobe: Record<string, InfernalCostume[]> = Object.fromEntries(
+    Object.entries(AUTHORED_COSTUMES).map(([id, costumes]) => [id, [...costumes]]),
+  );
+  for (const asset of reserveAssets) {
+    const owner = asset.sourceIdentityId;
+    if (!owner || !isReserveCombatAppearance(asset)) continue;
+    const costumes = wardrobe[owner] ??= [];
+    if (costumes.some(outfit => outfit.id === asset.id)) continue;
+    costumes.push({
+      id: asset.id, name: asset.name + ' · illustration statique',
+      appearance: asset.reference,
+      spoilerTier: reserveSpoilerScope(asset) === 'season_1' ? 'season_1' : 'season_2',
+      ready: '/' + asset.export.replace(/^public\//, ''),
+      layout: asset.dimensions[1] > asset.dimensions[0] ? 'portrait' : 'landscape',
+      staticReadyOnly: true,
+    });
+  }
+  return wardrobe;
+}
+
+export const INFERNAL_COSTUMES = buildCombatWardrobe();
 export const getInfernalCostume = (fighterId: string, costumeId?: string) =>
   INFERNAL_COSTUMES[fighterId]?.find(entry => entry.id === costumeId);
 

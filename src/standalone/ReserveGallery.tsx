@@ -1,26 +1,7 @@
 import { useEffect, useRef, useState, type Ref } from 'react';
-import reserveCatalogue from '../../art/infernal-versus/production/reserve-assets.json';
-import { HELLUVA_CHARACTERS } from '../expansions/helluva-boss/data';
+import { isReserveCombatAppearance, reserveAssets as assets, reserveSpoilerScope as spoilerScope, type ReserveAsset, type ReserveKind } from '../lib/infernal-reserve';
 import './reserve-gallery.css';
 
-type ReserveKind = 'character_base' | 'support_base' | 'enemy_base' | 'costume_base' | 'narrative_archive' | 'projectile' | 'prop' | 'machine';
-interface ReserveAsset {
-  id: string;
-  name: string;
-  kind: ReserveKind;
-  franchise?: 'Hazbin Hotel' | 'Helluva Boss';
-  continuity?: 'simulation_au' | 'season_1' | 'season_2' | 'season_3' | 'legacy_concept_2015' | 'legacy_concept_2017' | 'legacy_concept_2019' | 'pilot_legacy' | 'season_1_storybook' | 'production_model_undated' | 'official_merchandise_undated' | 'official_short_2026';
-  spoilerScope?: 'season_1' | 'season_2' | 'season_3';
-  frameCoverage?: 'bust' | 'full_body' | 'full_object';
-  runtimeStatus?: 'reserve' | 'selectable_costume' | 'stage_scenery';
-  sourceIdentityId?: string | null;
-  sourceWorkTitle?: string;
-  reference: string;
-  export: string;
-  dimensions: number[];
-  references: { url: string; kind: string; episode?: string; title?: string }[];
-  fidelityNotes: string[];
-}
 const KINDS: Record<ReserveKind, string> = {
   character_base: 'Personnages', support_base: 'Soutiens', enemy_base: 'Ennemis',
   costume_base: 'Tenues', narrative_archive: 'Archives', projectile: 'Projectiles', prop: 'Accessoires', machine: 'Machines',
@@ -30,8 +11,7 @@ const STATUS: Record<ReserveKind, string> = {
   enemy_base: 'Base d’ennemi en réserve', costume_base: 'Tenue statique en réserve',
   narrative_archive: 'Archive narrative statique', projectile: 'Projectile visuel en réserve', prop: 'Accessoire statique en réserve', machine: 'Machine statique en réserve',
 };
-const assets = reserveCatalogue.assets as ReserveAsset[];
-const assetStatus = (asset: ReserveAsset) => asset.runtimeStatus === 'selectable_costume'
+const assetStatus = (asset: ReserveAsset) => asset.runtimeStatus === 'selectable_costume' || isReserveCombatAppearance(asset)
   ? 'Tenue statique disponible dans le vestiaire'
   : asset.runtimeStatus === 'stage_scenery' ? 'Accessoire intégré au décor' : STATUS[asset.kind];
 const historicalYear = (asset: ReserveAsset) => asset.continuity === 'legacy_concept_2015' ? 2015
@@ -66,19 +46,6 @@ const referenceLabel = (reference: ReserveAsset['references'][number]) => {
   if (reference.kind === 'creator_primary_source_unavailable') return `Source primaire attribuée, accès non obtenu — ${title}`;
   return title;
 };
-
-/** Incarnation-specific evidence takes priority over a character's first appearance. */
-function spoilerScope(asset: ReserveAsset): 'season_1' | 'season_2' | 'season_3' {
-  if (asset.spoilerScope) return asset.spoilerScope;
-  const evidence = [asset.reference, ...asset.references.map(reference => reference.episode ?? reference.title ?? '')].join(' ');
-  if (/\bS3(?:\s*E\d+)?\b|\b(?:saison|season)\s*3\b/i.test(evidence)) return 'season_3';
-  if (/\bS2\s*E|\b(?:saison|season)\s*2\b/i.test(evidence)) return 'season_2';
-  if (/\bS1\s*E|\b(?:saison|season)\s*1\b/i.test(evidence)) return 'season_1';
-  const character = HELLUVA_CHARACTERS.find(candidate => candidate.id === asset.sourceIdentityId);
-  if (character) return character.spoilerScope === 'season_1' ? 'season_1' : 'season_2';
-  // Unknown chronology is hidden by the stricter content filter.
-  return 'season_2';
-}
 
 export function ReserveGallery({ titleRef, allowSeasonTwo, allowSeasonThree, onScopeChange, onSeasonThreeChange }: {
   titleRef: Ref<HTMLHeadingElement>;

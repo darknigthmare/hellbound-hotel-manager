@@ -5,9 +5,11 @@ import { advanceRun, applyMatchResult, buildRun, createDefaultSave, exportSave, 
 import { STANDALONE_FIGHTER_IDS } from '../standalone/roster';
 
 describe('authored stories and seeded elimination brackets', () => {
-  it('gives each playable fighter a distinct story, three valid opponents and existing stages', () => {
-    expect(Object.keys(STORY_ROUTES).sort()).toEqual([...STANDALONE_FIGHTER_IDS].sort());
+  it('gives each authored chronicle a playable cast, three valid opponents and existing stages', () => {
+    expect(Object.keys(STORY_ROUTES)).toHaveLength(43);
+    expect(storyAvailable('hb_vassago', STANDALONE_FIGHTER_IDS)).toBe(false);
     for (const [id, story] of Object.entries(STORY_ROUTES)) {
+      expect(STANDALONE_FIGHTER_IDS).toContain(id);
       const route = buildRun('story', id, STANDALONE_FIGHTER_IDS, [], 32);
       expect(story.intro.length).toBeGreaterThan(0);
       expect(story.ending.length).toBeGreaterThan(0);

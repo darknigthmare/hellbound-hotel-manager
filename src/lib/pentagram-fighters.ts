@@ -389,12 +389,10 @@ export const FIGHTER_PROFILES: Readonly<Record<string, FighterProfile>> = {
   },
 };
 
-const HAZBIN_DIRECTORY_PROFILE_CACHE = new Map<string, FighterProfile>();
+const EXHIBITION_PROFILE_CACHE = new Map<string, FighterProfile>();
 
-function getHazbinDirectoryFighterProfile(fighter: Character): FighterProfile | undefined {
-  if (!fighter.id.startsWith('hz_')) return undefined;
-
-  const cached = HAZBIN_DIRECTORY_PROFILE_CACHE.get(fighter.id);
+export function getExhibitionFighterProfile(fighter: Character): FighterProfile {
+  const cached = EXHIBITION_PROFILE_CACHE.get(fighter.id);
   if (cached) return cached;
 
   const riskPower: Readonly<Record<Character['riskLevel'], number>> = {
@@ -424,13 +422,13 @@ function getHazbinDirectoryFighterProfile(fighter: Character): FighterProfile | 
     heavyMove: 'Training sweep',
     specialMove: 'Simulation drive',
   };
-  HAZBIN_DIRECTORY_PROFILE_CACHE.set(fighter.id, profile);
+  EXHIBITION_PROFILE_CACHE.set(fighter.id, profile);
   return profile;
 }
 
 export function getFighterProfile(fighter: Character | undefined): FighterProfile | undefined {
   if (!fighter) return undefined;
-  return FIGHTER_PROFILES[fighter.id] ?? getHazbinDirectoryFighterProfile(fighter);
+  return FIGHTER_PROFILES[fighter.id] ?? (fighter.id.startsWith('hz_') ? getExhibitionFighterProfile(fighter) : undefined);
 }
 
 export function buildCombatantDefinition(
