@@ -1,0 +1,837 @@
+/* Scene selection and the marquee share the exhibition's ink, brass and red palette. */
+.iv-app {
+  --iv-gold: #f8cf82;
+  --iv-ink: #120810;
+  --iv-muted: #d3bac3;
+  --iv-edge: #663744;
+  --iv-rose: #ff869e;
+  --iv-frost: #abeae6;
+  --iv-brass: #a76d47;
+  background-color: var(--iv-ink);
+  background-image:
+    linear-gradient(90deg, #1a0a16a6, #130b12b8 45%, #120812b0),
+    repeating-linear-gradient(120deg, #321221 0 1px, #1b0c17 1px 18px);
+}
+
+.iv-header {
+  z-index: 3;
+  min-height: 72px;
+  height: auto;
+  color: var(--iv-gold);
+  border-color: #945346;
+  background: linear-gradient(100deg, #28101c, #1a0c14 65%, #32101b);
+  box-shadow: 0 3px #120810, 0 4px #57303a;
+}
+
+.iv-brand-mark {
+  border: 1px solid var(--iv-gold);
+  outline: 1px solid #93513f;
+  outline-offset: 3px;
+  background: repeating-linear-gradient(120deg, #461929 0 2px, #2b1220 2px 6px);
+}
+
+.iv-header nav button {
+  min-height: 44px;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+}
+
+.iv-header nav button[aria-current] {
+  border-bottom-color: var(--iv-gold);
+  background: linear-gradient(0deg, #71344177, transparent);
+}
+
+.iv-hero {
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, .98fr) minmax(0, 1.02fr);
+  min-height: clamp(370px, 35vw, 490px);
+  border: 1px solid var(--iv-brass);
+  border-radius: 3px;
+  background:
+    linear-gradient(90deg, #200914ed 4%, #301323c9 38%, #42122470 62%, #17081280),
+    url('/assets/stages/hazbin/hotel-lobby.webp') 40% 58% / cover;
+  box-shadow: 0 12px 40px #10070eb0, inset 0 0 55px #1b0813;
+}
+
+.iv-hero::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 50%;
+  clip-path: polygon(19% 0, 100% 0, 100% 100%, 0 100%);
+  background:
+    linear-gradient(100deg, #421923d9, #621b3c42 40%, #240e1c66),
+    url('/assets/stages/helluva/imp-reception/room.webp') 52% 48% / cover;
+}
+
+.iv-hero::after {
+  z-index: 3;
+  inset: 9px;
+  border-color: #d19b626e;
+  border-block: 3px double #edba7773;
+}
+
+.iv-marquee-lights {
+  position: absolute;
+  z-index: 4;
+  inset: 0 0 auto;
+  height: 7px;
+  pointer-events: none;
+  background: radial-gradient(circle, #ffe2aa 0 1.8px, #df9b4d 2px, transparent 3px) 0 center / 24px 7px repeat-x;
+}
+
+.iv-hero-content {
+  grid-column: 1;
+  width: auto;
+  z-index: 2;
+  align-self: center;
+  padding: clamp(30px, 4.4vw, 75px);
+  padding-right: 0;
+}
+
+.iv-hero-content .iv-eyebrow {
+  color: #ffd993;
+  letter-spacing: .17em;
+}
+
+.iv-app .iv-hero h1 {
+  max-width: 12ch;
+  color: #fff1df;
+  font-size: clamp(46px, 5.6vw, 86px);
+  line-height: .94;
+  font-weight: 700;
+  letter-spacing: -.055em;
+  text-shadow: 1px 2px #5a1e39, 0 3px 18px #1d0719;
+}
+
+.iv-hero h1 em {
+  color: var(--iv-gold);
+}
+
+.iv-hero-copy {
+  max-width: 40ch;
+  color: #f6dee1;
+}
+
+.iv-hero-facts {
+  flex-wrap: wrap;
+  gap: 7px 18px;
+  margin-top: 22px;
+  color: #ffe5dc;
+}
+
+.iv-hero-facts strong {
+  color: var(--iv-gold);
+}
+
+.iv-hero-cast {
+  z-index: 1;
+  inset: 0 2% 0 48%;
+  opacity: 1;
+}
+
+.iv-hero-cast::before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: -12% -6% 0;
+  background:
+    conic-gradient(from 151deg at 66% 0, transparent 0 3deg, #f5c69a38 10deg, transparent 24deg),
+    conic-gradient(from 155deg at 35% 0, transparent, #ff758f4a 12deg, transparent 28deg);
+  transform-origin: 50% 0;
+}
+
+.iv-hero-cast img {
+  height: 88%;
+  width: 56%;
+  bottom: 2%;
+  object-position: center bottom;
+  filter: drop-shadow(0 6px 8px #190813c9);
+}
+
+.iv-hero-cast img:first-of-type {
+  left: 0;
+  transform: rotate(-3deg);
+}
+
+.iv-hero-cast img:nth-of-type(2) {
+  right: 0;
+  transform: rotate(4deg);
+}
+
+.iv-primary, .iv-secondary {
+  border-radius: 2px;
+  min-height: 46px;
+}
+
+.iv-primary {
+  border: 1px solid #ffe3b0;
+  box-shadow: inset 0 0 0 2px #b97649, 3px 3px 0 #4f1928;
+  background: linear-gradient(108deg, #ffde9e, #eeb56e);
+  color: #2a1020;
+}
+
+.iv-primary:disabled {
+  opacity: .66;
+}
+
+.iv-section-heading h1, .iv-section-heading h2 {
+  color: #ffeadb;
+  text-wrap: balance;
+}
+
+.iv-mode-grid {
+  gap: 12px;
+}
+
+.iv-mode {
+  --ticket-accent: #efa878;
+  border: 1px solid #865541;
+  border-inline-start: 3px solid var(--ticket-accent);
+  border-radius: 2px;
+  color: #fff0e2;
+  min-height: 150px;
+  padding: 22px 24px 24px;
+  background:
+    radial-gradient(ellipse at right bottom, #823e3138, transparent 75%),
+    linear-gradient(110deg, #371827, #21121e);
+}
+
+.iv-mode:nth-child(3n + 2) {
+  --ticket-accent: #f08ca3;
+  background: linear-gradient(120deg, #461c2b, #23101c);
+}
+
+.iv-mode:nth-child(3n) {
+  --ticket-accent: #d7a6d8;
+  background: linear-gradient(120deg, #362037, #1e1321);
+}
+
+.iv-mode::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  pointer-events: none;
+  border: 1px solid #ad6a502e;
+}
+
+.iv-mode > svg:first-child, .iv-mode-arrow {
+  color: var(--ticket-accent);
+}
+
+.iv-mode > strong {
+  font-size: clamp(20px, 1.75vw, 29px);
+  line-height: 1.12;
+}
+
+.iv-mode > p {
+  color: #ddc6d0;
+}
+
+.iv-mode .iv-eyebrow {
+  color: var(--ticket-accent);
+}
+
+.iv-panel {
+  border-color: #70414e;
+  background: linear-gradient(125deg, #2b1723, #1b0f19);
+}
+
+.iv-flow-steps {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 8px;
+  padding: 0;
+  margin-block: 16px;
+  color: #d4b6c3;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.iv-flow-steps li {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.iv-flow-steps li + li::before {
+  content: '';
+  width: 17px;
+  height: 1px;
+  background: #9b6674;
+}
+
+.iv-flow-steps li[aria-current="step"] {
+  color: var(--iv-gold);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.iv-setup-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(245px, .36fr);
+  align-items: start;
+}
+
+.iv-picker {
+  min-width: 0;
+}
+
+.iv-picker .iv-filter-row {
+  padding: 14px;
+  border: 1px solid #754151;
+  background: #281521;
+}
+
+.iv-slot-switch button {
+  min-height: 46px;
+  border-radius: 2px;
+  border-inline-start: 4px solid var(--iv-gold);
+}
+
+.iv-slot-switch button:nth-child(2) {
+  border-inline-start-color: var(--iv-frost);
+}
+
+.iv-slot-switch button:nth-child(2)[aria-pressed="true"] {
+  background: #16383b;
+  border-color: var(--iv-frost);
+  color: #e4ffff;
+}
+
+.iv-roster-grid {
+  grid-template-columns: repeat(auto-fill, minmax(108px, 1fr));
+  gap: 8px;
+}
+
+.iv-fighter-tile {
+  --card-ink: #4c2030;
+  --card-glow: #b76758;
+  position: relative;
+  border-radius: 2px;
+  border-color: #794353;
+  background: linear-gradient(155deg, var(--card-ink), #25111c 72%);
+}
+
+.iv-fighter-tile[data-franchise="Helluva Boss"] {
+  --card-ink: #4e1939;
+  --card-glow: #b4538a;
+}
+
+.iv-fighter-tile:not(.iv-content-locked) img,
+.iv-fighter-tile:not(.iv-content-locked) .iv-portrait-fallback {
+  height: clamp(96px, 9.8vw, 146px);
+  object-fit: contain;
+  object-position: center bottom;
+  background: radial-gradient(ellipse at 50% 94%, var(--card-glow) -45%, transparent 75%);
+}
+
+.iv-fighter-tile strong {
+  color: #fff0df;
+  font-size: 12px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.iv-fighter-tile > small {
+  color: #edc1cb;
+}
+
+.iv-fighter-tile.is-one {
+  border-color: var(--iv-gold);
+  box-shadow: inset 0 -3px var(--iv-gold);
+}
+
+.iv-fighter-tile.is-two {
+  border-color: var(--iv-frost);
+  box-shadow: inset 0 -3px var(--iv-frost);
+}
+
+.iv-fighter-tile.is-one.is-two {
+  border-color: var(--iv-gold) var(--iv-frost) var(--iv-frost) var(--iv-gold);
+  box-shadow: inset 0 -2px var(--iv-frost);
+}
+
+.iv-side-tag {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  padding: 3px 6px;
+  color: #28101c;
+  background: var(--iv-gold);
+  border: 1px solid #321622;
+  font: 800 10px/1.2 Arial, sans-serif;
+}
+
+.is-two:not(.is-one) > .iv-side-tag {
+  background: var(--iv-frost);
+}
+
+.is-one.is-two > .iv-side-tag {
+  background: linear-gradient(110deg, var(--iv-gold) 45%, var(--iv-frost) 55%);
+}
+
+.iv-match-card {
+  border-radius: 2px;
+  border-top: 4px double var(--iv-gold);
+  background:
+    radial-gradient(ellipse at top right, #793b4b50, transparent 50%),
+    #25131f;
+}
+
+.iv-selected-portrait {
+  height: clamp(158px, 15vw, 225px);
+  filter: drop-shadow(0 5px 12px #10070ddd);
+}
+
+.iv-versus-bill {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0;
+  overflow: hidden;
+  padding-inline: clamp(8px, 2.5vw, 36px);
+  border: 1px solid #925547;
+  border-block: 3px double #bc805b;
+  color: #ffefd9;
+  background:
+    linear-gradient(103deg, #4b2331 0%, #311721 46%, #190e19 47.5%, #2b1727 52%, #3c283b 53%, #3d1c33);
+}
+
+.iv-versus-bill figure {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: clamp(6px, 2vw, 28px);
+  min-width: 0;
+}
+
+.iv-versus-bill figure:last-of-type {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.iv-versus-bill figure img, .iv-versus-bill .iv-portrait-fallback {
+  width: clamp(47px, 8.5vw, 104px);
+  height: clamp(66px, 8vw, 106px);
+  flex-shrink: 0;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.iv-versus-bill figcaption {
+  overflow-wrap: anywhere;
+  color: #ffe2b7;
+  font: bold clamp(15px, 2vw, 27px)/1.05 Georgia, serif;
+}
+
+.iv-versus-bill figure:last-of-type figcaption {
+  color: #f3d8e9;
+}
+
+.iv-versus-bill figcaption small {
+  font: 600 10px/1.35 Arial,sans-serif;
+  letter-spacing: .1em;
+}
+
+.iv-versus-bill > b {
+  align-self: center;
+  margin-inline: clamp(7px, 2vw, 36px);
+  color: var(--iv-gold);
+  font: italic bold clamp(24px, 3.5vw, 54px)/1 Georgia, serif;
+  text-shadow: 2px 3px #5e1a33;
+}
+
+.iv-stage-preview {
+  position: relative;
+  isolation: isolate;
+  margin: 14px 0;
+  border: 1px solid var(--iv-brass);
+  background: #25111d;
+  overflow: hidden;
+}
+
+.iv-stage-preview > img {
+  width: 100%;
+  height: clamp(180px, 28vw, 330px);
+  object-fit: cover;
+  object-position: center 55%;
+  display: block;
+}
+
+.iv-stage-preview figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  display: grid;
+  gap: 4px;
+  padding: 44px clamp(18px, 2.6vw, 42px) 18px;
+  color: #fff3e3;
+  background: linear-gradient(0deg, #190a17fa 5%, #200e1be6 48%, transparent);
+}
+
+.iv-stage-preview figcaption :is(h2, strong) {
+  font: 700 clamp(22px, 2.8vw, 39px)/1.1 Georgia, serif;
+}
+
+.iv-stage-preview figcaption p {
+  max-width: 76ch;
+  margin: 0;
+  color: #f0d9db;
+  line-height: 1.4;
+}
+
+.iv-stage-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.iv-stage-actions .iv-primary {
+  margin-inline-start: auto;
+}
+
+.iv-stage-section .iv-check {
+  margin-block: 16px;
+}
+
+.iv-stage-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(182px, 100%), 1fr));
+  gap: 12px;
+}
+
+.iv-stage-grid > button {
+  position: relative;
+  border-radius: 2px;
+  border-color: #795061;
+  background: linear-gradient(135deg, #341b2a, #21131e);
+}
+
+.iv-stage-grid > button[aria-pressed="true"] {
+  border: 1px solid var(--iv-gold);
+  box-shadow: inset 0 -3px var(--iv-gold);
+}
+
+.iv-stage-grid > button[aria-pressed="true"]::after {
+  content: '';
+  position: absolute;
+  inset: 6px 6px auto auto;
+  width: 10px;
+  height: 10px;
+  transform: rotate(45deg);
+  border: 2px solid #3c1427;
+  background: var(--iv-gold);
+}
+
+.iv-stage-grid > button > img {
+  height: auto;
+  aspect-ratio: 16 / 8.7;
+}
+
+.iv-stage-grid > button > span:not(.iv-content-seal):not(.iv-secret-emblem) {
+  color: #ffead6;
+  font-weight: 700;
+}
+
+.iv-app :is(.iv-mode, .iv-fighter-tile, .iv-stage-grid > button):focus-visible {
+  outline: 3px solid #bbfff5;
+  outline-offset: 2px;
+  z-index: 1;
+}
+
+/* Keep the chooser and its confirmation in reach even for the full roster. */
+.iv-roster-grid, .iv-stage-grid {
+  align-content: start;
+  overflow-y: auto;
+  scrollbar-color: #ad717e #24111d;
+  scrollbar-gutter: stable;
+  margin-inline: -4px;
+  padding: 4px;
+}
+
+.iv-roster-grid {
+  max-height: min(66vh, 700px);
+}
+
+.iv-stage-grid {
+  max-height: min(55vh, 540px);
+}
+
+.iv-stage-showcase {
+  display: grid;
+  gap: 10px;
+}
+
+.iv-stage-showcase .iv-stage-preview {
+  margin-block: 0;
+}
+
+@keyframes iv-sign-on {
+  from { opacity: .5; transform: translateY(-7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes iv-cast-left {
+  from { opacity: 0; transform: translate(-15%, 4%) rotate(-6deg); }
+  to { opacity: 1; transform: rotate(-3deg); }
+}
+
+@keyframes iv-cast-right {
+  from { opacity: 0; transform: translate(15%, 4%) rotate(7deg); }
+  to { opacity: 1; transform: rotate(4deg); }
+}
+
+@keyframes iv-footlights {
+  from { opacity: .65; }
+  to { opacity: 1; }
+}
+
+@keyframes iv-followspot {
+  from { transform: rotate(-6deg) scale(1.07); }
+  to { transform: rotate(8deg) scale(1.07); }
+}
+
+@keyframes iv-picture-in {
+  from { opacity: .4; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .iv-app:not([data-reduced-motion="true"]) .iv-hero-content {
+    animation: iv-sign-on .42s ease-out both;
+  }
+
+  .iv-app:not([data-reduced-motion="true"]) .iv-hero-cast img:first-of-type {
+    animation: iv-cast-left .65s cubic-bezier(.2,.78,.25,1) both;
+  }
+
+  .iv-app:not([data-reduced-motion="true"]) .iv-hero-cast img:nth-of-type(2) {
+    animation: iv-cast-right .7s .05s cubic-bezier(.2,.78,.25,1) both;
+  }
+
+  .iv-app:not([data-reduced-motion="true"]) .iv-hero-cast::before {
+    animation: iv-followspot 9s ease-in-out infinite alternate;
+  }
+
+  .iv-app:not([data-reduced-motion="true"]) .iv-marquee-lights {
+    animation: iv-footlights 3.4s ease-in-out infinite alternate;
+  }
+
+  .iv-app:not([data-reduced-motion="true"]) :is(
+    .iv-selected-portrait, .iv-versus-bill, .iv-stage-preview > img, .iv-mode-grid
+  ) {
+    animation: iv-picture-in .29s ease-out both;
+  }
+
+  .iv-app:not([data-reduced-motion="true"]) :is(
+    .iv-mode, .iv-primary, .iv-fighter-tile, .iv-stage-grid > button,
+    .iv-stage-grid > button > img
+  ) {
+    transition: transform .18s ease-out, border-color .18s, box-shadow .18s;
+  }
+}
+
+@media (hover: hover) {
+  .iv-mode:hover, .iv-mode:focus-visible {
+    border-color: var(--ticket-accent);
+    background: linear-gradient(115deg, #542236, #321823);
+  }
+
+  .iv-roster-grid button:hover, .iv-stage-grid button:hover {
+    border-color: #ffe1b1;
+  }
+
+  .iv-app:not([data-reduced-motion="true"]) .iv-stage-grid > button:not(.iv-content-locked):hover > img {
+    transform: scale(1.025);
+  }
+}
+
+@media (max-width: 960px) {
+  .iv-setup-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(218px, .45fr);
+    gap: 14px;
+  }
+
+  .iv-roster-grid {
+    grid-template-columns: repeat(auto-fill, minmax(87px, 1fr));
+  }
+
+  .iv-mode {
+    padding: 18px 17px 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .iv-header {
+    min-height: 60px;
+    gap: 8px;
+  }
+
+  .iv-header nav button {
+    min-height: 40px;
+  }
+
+  .iv-mode {
+    min-height: 150px;
+  }
+
+  .iv-setup-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .iv-setup-layout .iv-match-card {
+    order: 0;
+    position: static;
+    align-self: stretch;
+  }
+
+  .iv-match-card .iv-selected-portrait {
+    height: 136px;
+  }
+
+  .iv-section-heading:has(> button) {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .iv-picker .iv-stage-actions .iv-primary {
+    margin-left: 0;
+  }
+
+  .iv-picker .iv-filter-row {
+    padding: 10px;
+  }
+
+  .iv-roster-grid {
+    grid-template-columns: repeat(auto-fill, minmax(77px, 1fr));
+    max-height: 50vh;
+  }
+
+  .iv-stage-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-height: 50vh;
+    gap: 8px;
+  }
+
+  .iv-slot-switch {
+    flex-wrap: wrap;
+  }
+
+  .iv-fighter-tile strong {
+    font-size: 11px;
+  }
+
+  .iv-versus-bill {
+    padding-inline: 8px;
+  }
+}
+
+@media (max-width: 620px) {
+  .iv-hero {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .iv-hero-content {
+    width: 100%;
+    align-self: stretch;
+    padding: 24px 22px 26px;
+    box-sizing: border-box;
+    order: 2;
+    background: linear-gradient(0deg, #250d1bf5, #250d1bf0 75%, #250d1bd6);
+  }
+
+  .iv-app .iv-hero h1 {
+    font-size: clamp(39px, 10vw, 65px);
+    max-width: 14ch;
+  }
+
+  .iv-hero-content .iv-eyebrow {
+    margin-bottom: 10px !important;
+  }
+
+  .iv-hero-copy {
+    max-width: 45ch;
+    margin: 12px 0;
+  }
+
+  .iv-hero-facts {
+    margin-top: 15px;
+  }
+
+  .iv-hero-cast {
+    position: relative;
+    order: 1;
+    inset: auto;
+    height: clamp(140px, 36vw, 205px);
+    width: 100%;
+    margin: 6px 0 -2px;
+  }
+
+  .iv-hero-cast img {
+    height: 97%;
+    width: 49%;
+    bottom: 0;
+  }
+
+  .iv-hero-cast img:first-of-type {
+    left: 5%;
+  }
+
+  .iv-hero-cast img:nth-of-type(2) {
+    right: 5%;
+  }
+
+  .iv-hero::before {
+    inset: 0 0 0 41%;
+    background-position: center top;
+  }
+
+  .iv-mode > p {
+    max-width: 100%;
+  }
+
+  .iv-stage-preview figcaption {
+    position: static;
+    padding: 13px;
+    background: #2f1524;
+  }
+
+  .iv-stage-preview > img {
+    height: auto;
+    aspect-ratio: 16 / 8;
+  }
+
+  .iv-versus-bill figure, .iv-versus-bill figure:last-of-type {
+    flex-direction: column;
+    justify-content: end;
+    text-align: center;
+    gap: 4px;
+    padding-block: 5px 9px;
+  }
+
+  .iv-versus-bill figure img {
+    width: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .iv-mode:hover, .iv-app .iv-stage-grid > button:hover > img {
+    transform: none;
+  }
+}
+
+.iv-app[data-reduced-motion="true"] .iv-mode:hover {
+  transform: none;
+}
