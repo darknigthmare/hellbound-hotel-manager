@@ -53,6 +53,12 @@ function Portrait({ id, className = '' }: { id: string; className?: string }) {
     : <span className={`iv-portrait-fallback ${className}`} aria-hidden="true">{getStandaloneFighter(id)?.character.name.slice(0, 2) ?? '?'}</span>;
 }
 
+function visibleCostumeId(save: StandaloneSave, fighterId: string, side: 'one' | 'two', allowSeasonTwo: boolean, mode: StandaloneMode) {
+  const outfit = getInfernalCostume(fighterId, save.wardrobe?.[side]?.[fighterId]);
+  if (!outfit || (!allowSeasonTwo && outfit.spoilerTier === 'season_2')) return undefined;
+  return getContentAccess(save, 'costume', outfit.id, { mode }).selectable ? outfit.id : undefined;
+}
+
 function FighterArt({ id, outfit, className }: { id: string; outfit?: string; className?: string }) {
   const src = getInfernalCostume(id, outfit)?.ready ?? getStandaloneReadyArt(id);
   const [failedSrc, setFailedSrc] = useState('');
@@ -96,11 +102,6 @@ export function InfernalVersus() {
   const selectedId = selected.character.id;
   const outfits = (INFERNAL_COSTUMES[selectedId] ?? []).filter(outfit => scope === 'all' || outfit.spoilerTier !== 'season_2');
   const worn = outfits.find(outfit => outfit.id === save.wardrobe?.[activeSide]?.[selectedId] && getContentAccess(save, 'costume', outfit.id, { mode }).selectable);
-  const visibleCostumeId = (fighterId: string, side: 'one' | 'two', allowSeasonTwo: boolean, matchMode: StandaloneMode) => {
-    const current = saveRef.current;
-    const outfit = getInfernalCostume(fighterId, current.wardrobe?.[side]?.[fighterId]);
-    return outfit && (allowSeasonTwo || outfit.spoilerTier !== 'season_2') && getContentAccess(current, 'costume', outfit.id, { mode: matchMode }).selectable ? outfit.id : undefined;
-  };
   const allowSeasonThree = save.options.allowSeasonThree === true;
   const availableStages = getAvailableStandaloneStages(save.options);
   const selectableStages = availableStages.filter(arena => getContentAccess(save, 'stage', arena.id, { mode }).selectable);
@@ -170,8 +171,8 @@ export function InfernalVersus() {
     // Rewards become available immediately in menus, but a result callback must
     // never swap the artwork in the fight that earned the reward.
     setMatch({ ...next, stageId: nextStage.id,
-      costumeOne: visibleCostumeId(next.one, 'one', next.allowSeasonTwo, next.mode),
-      costumeTwo: visibleCostumeId(next.two, 'two', next.allowSeasonTwo, next.mode),
+      costumeOne: visibleCostumeId(current, next.one, 'one', next.allowSeasonTwo, next.mode),
+      costumeTwo: visibleCostumeId(current, next.two, 'two', next.allowSeasonTwo, next.mode),
     });
     setScreen('fight');
     if (saveRef.current.options.soundtrack) void soundtrack.start(nextStage.soundtrack);
@@ -433,9 +434,9 @@ export function InfernalVersus() {
         <SelectionSteps step="arena" />
         <div className="iv-stage-showcase">
           <div className="iv-versus-bill" role="group" aria-label="Affiche du duel">
-            <figure><FighterArt id={oneId} outfit={visibleCostumeId(oneId, 'one', scope === 'all', mode)} /><figcaption><small>J1</small><strong>{selectedOne.character.name}</strong></figcaption></figure>
+            <figure><FighterArt id={oneId} outfit={visibleCostumeId(save, oneId, 'one', scope === 'all', mode)} /><figcaption><small>J1</small><strong>{selectedOne.character.name}</strong></figcaption></figure>
             <b aria-hidden="true">VS</b>
-            <figure><FighterArt id={twoId} outfit={visibleCostumeId(twoId, 'two', scope === 'all', mode)} /><figcaption><small>{secondLabel}</small><strong>{selectedTwo.character.name}</strong></figcaption></figure>
+            <figure><FighterArt id={twoId} outfit={visibleCostumeId(save, twoId, 'two', scope === 'all', mode)} /><figcaption><small>{secondLabel}</small><strong>{selectedTwo.character.name}</strong></figcaption></figure>
           </div>
           <figure className="iv-stage-preview" key={selectedStage.id}>
             <img src={selectedStage.imagePath} style={{ objectPosition: selectedStage.imagePosition }} alt="" />
