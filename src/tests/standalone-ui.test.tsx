@@ -148,6 +148,20 @@ describe('Infernal Versus application flow', () => {
     expect(runtime.last!.timeline.spoilerLevel).toBe('season_1');
   });
 
+  it('keeps both sides on the bill when browsing different universes', () => {
+    render(<InfernalVersus />);
+    click(/VERSUS CPU/);
+    fireEvent.change(screen.getByLabelText('Univers'), { target: { value: 'Hazbin Hotel' } });
+    click(/Alastor\s*HAZBIN/);
+    click(/CPU · Blitzø/);
+    fireEvent.change(screen.getByLabelText('Univers'), { target: { value: 'Helluva Boss' } });
+    click(/Millie\s*HELLUVA/);
+    click('Choisir l’arène');
+    expect(screen.getByLabelText('Affiche du duel').textContent).toContain('Alastor');
+    click('Lancer le combat');
+    expect([runtime.last!.fighterOne.id, runtime.last!.fighterTwo.id]).toEqual(['alastor', 'hb_millie']);
+  });
+
   it('supports local mirror matches and counts separate rematches only once each', () => {
     render(<InfernalVersus />);
     click(/2 JOUEURS/);

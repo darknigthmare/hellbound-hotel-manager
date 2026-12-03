@@ -83,7 +83,8 @@ export function InfernalVersus() {
   const mainRef = useRef<HTMLElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
   const soundtrack = usePentagramCombatSoundtrack();
-  const eligibleRoster = STANDALONE_ROSTER.filter(fighter => (franchise === 'all' || fighter.franchise === franchise) && (scope === 'all' || fighter.spoiler === 'season_1'));
+  const scopeRoster = STANDALONE_ROSTER.filter(fighter => scope === 'all' || fighter.spoiler === 'season_1');
+  const eligibleRoster = scopeRoster.filter(fighter => franchise === 'all' || fighter.franchise === franchise);
   const eligibleIds = eligibleRoster.map(fighter => fighter.character.id);
   const narrativeFilters = { allowSeasonTwo: scope === 'all' };
   const playableRoster = mode === 'story' ? eligibleRoster.filter(fighter => storyAvailable(fighter.character.id, eligibleIds, narrativeFilters)) : eligibleRoster;
@@ -209,7 +210,9 @@ export function InfernalVersus() {
         updateSave({ ...saveRef.current, run });
         enterRun(run);
       } else {
-        if (!eligibleIds.includes(oneId) || !eligibleIds.includes(twoId)) throw new Error('Choisissez deux combattants disponibles avec les filtres sélectionnés.');
+        if (![oneId, twoId].every(id => scopeRoster.some(fighter => fighter.character.id === id))) {
+          throw new Error('Choisissez deux combattants disponibles pour cette période.');
+        }
         updateSave(saveRef.current);
         launch({ id: identifier(), one: oneId, two: twoId, mode, stageId: selectedStage.id, allowSeasonTwo: scope === 'all' });
       }
@@ -248,9 +251,10 @@ export function InfernalVersus() {
   const openSetup = (nextMode: StandaloneMode) => {
     const access = getContentAccess(saveRef.current, 'mode', nextMode, { mode: nextMode });
     if (!access.selectable) { explainAccess(access, modeTitle(nextMode)); return; }
-    const accessible = eligibleRoster.filter(fighter => getContentAccess(saveRef.current, 'fighter', fighter.character.id, { mode: nextMode }).selectable);
+    const pool = isRunMode(nextMode) ? eligibleRoster : scopeRoster;
+    const accessible = pool.filter(fighter => getContentAccess(saveRef.current, 'fighter', fighter.character.id, { mode: nextMode }).selectable);
     const candidates = nextMode === 'story' ? accessible.filter(fighter => storyAvailable(fighter.character.id, eligibleIds, narrativeFilters)) : accessible;
-    if (!candidates.some(fighter => fighter.character.id === oneId)) setOneId((candidates[0] ?? eligibleRoster[0]).character.id);
+    if (!candidates.some(fighter => fighter.character.id === oneId)) setOneId((candidates[0] ?? accessible[0]).character.id);
     if (!accessible.some(fighter => fighter.character.id === twoId)) setTwoId((accessible[1] ?? accessible[0]).character.id);
     setSlot('one');
     setQuery('');
@@ -261,7 +265,10 @@ export function InfernalVersus() {
   const updateFranchise = (value: string, nextScope = scope) => {
     setFranchise(value);
     setScope(nextScope);
-    const valid = STANDALONE_ROSTER.filter(fighter => (value === 'all' || fighter.franchise === value) && (nextScope === 'all' || fighter.spoiler === 'season_1'));
+    // In free matches the universe filter browses the grid; the two sides may cross franchises.
+    const valid = STANDALONE_ROSTER.filter(fighter =>
+      (nextScope === 'all' || fighter.spoiler === 'season_1')
+      && (!isRunMode(mode) || value === 'all' || fighter.franchise === value));
     const ids = valid.map(fighter => fighter.character.id);
     const accessible = valid.filter(fighter => getContentAccess(saveRef.current, 'fighter', fighter.character.id, { mode }).selectable);
     const heroes = mode === 'story' ? accessible.filter(fighter => storyAvailable(fighter.character.id, ids, { allowSeasonTwo: nextScope === 'all' })) : accessible;
@@ -378,7 +385,7 @@ export function InfernalVersus() {
         {!isRunMode(mode) && <SelectionSteps step="fighters" />}
         <div className="iv-setup-layout">
           <section className="iv-picker"><div className="iv-filter-row"><label>Univers<select value={franchise} onChange={event => updateFranchise(event.target.value)}><option value="all">Les deux univers</option><option>Hazbin Hotel</option><option>Helluva Boss</option></select></label><label>Contenu<select value={scope} onChange={event => updateFranchise(franchise, event.target.value)}><option value="all">Toutes les incarnations</option><option value="season_1">Saison 1 uniquement</option></select></label><label>Rechercher<input value={query} onChange={event => setQuery(event.target.value)} placeholder="Nom, style…" /></label></div>
-            <div className="iv-slot-switch" role="group" aria-label="Côté à sélectionner"><button aria-pressed={slot === 'one'} onClick={() => setSlot('one')}>J1 · {selectedOne.character.name}</button>{!isRunMode(mode) && <button aria-pressed={slot === 'two'} onClick={() => setSlot('two')}>{mode === 'local' ? 'J2' : mode === 'training' ? 'Mannequin' : 'CPU'} · {selectedTwo.character.name}</button>}</div>
+            <div className="iv-slot-switch" role="group" aria-label="Côté à sélectionner"><button aria-pressed={slot === 'one'} onClick={() => { setSlot('one'); setQuery(''); }}>J1 · {selectedOne.character.name}</button>{!isRunMode(mode) && <button aria-pressed={slot === 'two'} onClick={() => { setSlot('two'); setQuery(''); }}>{mode === 'local' ? 'J2' : mode === 'training' ? 'Mannequin' : 'CPU'} · {selectedTwo.character.name}</button>}</div>
             {save.options.progressionEnabled && <p className="iv-small">Sceaux de progression actifs. Sélectionnez un sceau pour lire sa condition. Le dojo prête tous les contenus ; les adversaires et lieux imposés par un récit restent disponibles.</p>}
             <div className="iv-roster-grid" role="group" aria-label="Choix du combattant" onKeyDown={navigateSelectionGrid}>{displayedRoster.map(fighter => {
               const access = getContentAccess(save, 'fighter', fighter.character.id, { mode });
@@ -398,6 +405,7 @@ export function InfernalVersus() {
             {worn ? <img className="iv-selected-portrait" src={worn.ready} alt={worn.name} />
               : <FighterStance key={selectedId} id={selectedId} reducedMotion={save.options.reducedMotion} />}
             <h2>{selected.character.name}</h2><p>{selected.profile.style}</p>
+            {selected.character.canonStatus === 'simulation_au' && <small>Personnage original du projet.</small>}
             {selected.kitKind === 'exhibition' && <small>Ce personnage utilise les techniques communes d’exposition.</small>}
             {outfits.length > 0 && <><label>Tenue de {selected.character.name}<select value={worn?.id ?? ''} onChange={event => chooseCostume(event.target.value)}><option value="">Tenue habituelle</option>{outfits.filter(outfit => getContentAccess(save, 'costume', outfit.id, { mode }).selectable).map(outfit => <option key={outfit.id} value={outfit.id}>{outfit.name}</option>)}</select></label>{worn && <small>{worn.appearance}</small>}
               <div className="iv-costume-locks">{outfits.filter(outfit => !getContentAccess(save, 'costume', outfit.id, { mode }).selectable).map(outfit => {
