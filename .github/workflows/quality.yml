@@ -29,6 +29,17 @@ jobs:
       - name: Type-check, test and build
         run: npm run qa
 
+      - name: Build and verify the expanded roster workbook
+        run: python3 docs/standalone/build-versus-roster-workbook.py "$RUNNER_TEMP/versus-bible"
+
+      - name: Downloadable fighting game workbook
+        uses: actions/upload-artifact@v4
+        with:
+          name: infernal-versus-bible
+          path: ${{ runner.temp }}/versus-bible/
+          if-no-files-found: error
+          retention-days: 7
+
       - name: Install isolated browser test driver
         run: npm install --prefix "$RUNNER_TEMP/versus-browser" --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.62.1
 
