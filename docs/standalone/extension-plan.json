@@ -71,193 +71,86 @@
       "scope": "Six bases statiques en réserve et bible V3 des 43 combattants. Dernier Acte remplace Fatalité dans l’interface. Aucune nouvelle animation ni kit. Fidélité exacte 1:1 non certifiée."
     },
     "currentRuntime": {
-      "date": "2026-11-27",
-      "batchId": "static-v17-2026-11-27",
-      "baseCommit": "28c98cf1fa67fa02c7f7565a231059d57f872d50",
-      "fighters": 43,
-      "bossCandidates": 9,
-      "runtimeKits": 43,
-      "runtimeBaseAttacks": 129,
-      "note": "V17 : quatre accessoires statiques de galerie, six générations dont deux candidats rejetés conservés. QA principale nº 103 réussie ; archive complète et 746 références vérifiées. Recette distincte Gallery nº 3 réussie sur le bundle d56202b : 14 contrôles, 20 captures inspectées. Aucun nouveau personnage, kit, stage, pouvoir ou cycle animé. Bible V17 vérifiée (72 feuilles / 81 tableaux) et Drive remplacé à l’identique.",
+      "date": "2026-12-03",
+      "batchId": "standalone-menu-roster",
+      "baseCommit": "0a158dd86856704fd1106348ed62a5e7642eda99",
+      "fighters": 208,
+      "hazbinRows": 100,
+      "helluvaRows": 108,
+      "dedicatedKits": 45,
+      "sharedExhibitionRows": 163,
       "stages": 51,
-      "threePlaneStages": 36,
-      "attackEffectImages": 14,
-      "attackEffectAssignments": 28,
-      "referencedAssets": 746,
       "modes": 9,
-      "personalRouteVersion": 3,
       "personalRoutes": 43,
-      "personalChapters": 129,
+      "personalFinishers": 43,
       "globalCampaigns": 1,
       "globalChapters": 9,
-      "reserveGalleryDrawings": 149,
-      "stagePresentations": [
-        "alive",
-        "static",
-        "reduced"
-      ],
-      "illustrationAssignmentsV3": 127,
-      "onePlaneStages": 12,
-      "twoPlaneStages": 3,
-      "costumeFamilies": 27,
-      "globalIllustrationAssignments": 11,
-      "productionRegister": "docs/standalone/production-v17/delivery-register.json",
-      "referencedAssetScope": "Current registered fighter/stage/effect, V3 personal and global illustration, and reserve-gallery export paths. Historical V1 narrative artwork is preserved separately and not reassigned to V3.",
-      "standaloneBases": 115,
-      "catalogueIdsWithoutStandaloneBase": 94,
-      "distinctProductionIdentitiesWithoutStandaloneBase": 93,
-      "assetCoverageReport": "docs/standalone/production-v17/active-asset-coverage.json",
-      "referencedAssetsStatus": "verified_source_registration_paths_and_ci_bundle_hashes",
-      "browserReview": {
-        "status": "passed",
-        "report": "docs/standalone/production-v17/browser-gallery-qa.json",
-        "visualReview": "docs/standalone/production-v17/browser-visual-review.json",
-        "evidenceReceipt": "docs/standalone/production-v17/browser-evidence-transfer.json",
-        "checkedAssetIds": [
-          "spring-broken-blue-can-s1",
-          "crimson-horned-wall-trophy-s2",
-          "unhappy-campers-outboard-motor-s2",
-          "crimson-fanged-jaw-wall-trophy-s2"
-        ],
-        "automatedChecks": 14,
-        "screenshots": 20,
-        "screenshotsInspected": 20,
-        "buildCommit": "d56202b178d1ecd8cab7e3a4a876aa50501be815",
-        "buildRunId": 45948785155,
-        "buildRunUrl": "https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/45948785155",
-        "executionCommit": "8c0f9953ac798838f354399c029c79e1d139ffd7",
-        "executionMergeCommit": "5985ecbb43e2bed360a234b932f8d9473d808534",
-        "executionRunId": 45952367618,
-        "executionJobId": 140350918733,
-        "executionRunUrl": "https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/45952367618",
-        "scope": "Galerie réelle du bundle CI run 103 : recherche, catégorie Accessoires, ouverture et image entière des quatre objets, liens de référence visibles, fermeture et retour du focus, filtres saisonniers. Desktop 1440 × 1000 et mobile émulé 390 × 844. 14 contrôles réussis et 20 captures inspectées.",
-        "viewports": [
-          {
-            "name": "desktop",
-            "width": 1440,
-            "height": 1000,
-            "screenshotsInspected": 10
-          },
-          {
-            "name": "mobile",
-            "width": 390,
-            "height": 844,
-            "screenshotsInspected": 10
-          }
-        ],
-        "pageErrors": 0,
-        "consoleErrors": 0,
-        "failedLocalResponses": 0,
-        "requestFailures": 0,
-        "limitations": [
-          "Mobile émulé dans Chromium ; aucun appareil physique testé.",
-          "Recette limitée à la galerie statique ; aucune nouvelle validation de combat, mécanique, véhicule ou animation.",
-          "Les liens de référence sont visibles et conformes aux sources enregistrées ; leur disponibilité distante et les épisodes entiers ne sont pas revalidés.",
-          "La fidélité exacte 1:1 n’est pas certifiée.",
-          "Le bundle observé est celui du commit d56202b. La finalisation enregistre ensuite quatre booléens inGameChecked et la documentation ; les champs consommés par la galerie et les fichiers image restent identiques, sans revendication d’identité des bundles compilés."
-        ]
-      },
-      "technicalReview": {
-        "status": "passed",
-        "report": "docs/standalone/production-v17/runtime-qa.json",
-        "testsPassed": 439,
-        "testSuites": 51,
-        "managerBuild": "passed",
-        "standaloneBuild": "passed",
-        "standardQaScriptPassed": true,
-        "note": "CI principale V17 nº 103 : npm run qa et packaging fractionné réussis sur un merge de PR dont l’arbre est identique à d56202b. La CI nº 102 reste archivée. Cette preuve technique ne constitue pas une observation navigateur.",
-        "reportAvailable": true,
-        "headCommit": "d56202b178d1ecd8cab7e3a4a876aa50501be815",
-        "ciCheckoutCommit": "7454b9d2b2a7ab87564b8320cb2f04a015211b52",
-        "sourceTree": "e6b31f4e5ae9a92a207bd60b478a27fbea77f341",
-        "mergeTreeMatchesHead": true,
-        "runId": 45948785155,
-        "runUrl": "https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/45948785155",
-        "typecheck": "passed",
-        "lint": "passed",
-        "distributionHashes": 1350,
-        "assetSourceCommit": "2a7c956ceedfb4f3a845af67c621290f7fd41654",
-        "runNumber": 103,
-        "jobId": 140339533601,
-        "initialValidationReport": "docs/standalone/production-v17/runtime-qa-initial.json"
-      },
-      "publicationStatus": "production_evidence_and_workbook_verified",
-      "inGameChecked": true,
-      "artReview": {
-        "status": "accepted_with_documented_limits",
-        "report": "docs/standalone/production-v17/independent-visual-review.json",
-        "correctionRecord": "docs/standalone/production-v17/trophy-corrections.json",
-        "acceptedDrawings": 4,
-        "supersededRejectedCandidates": 2,
-        "generationCalls": 6,
-        "rgbaExactExports": 4,
-        "coordinatorSecondReview": "Deux composites V2 comparés aux crops primaires ; contours corrigés acceptés avec limites de couleur et de proportions.",
-        "inGameChecked": true,
-        "fidelityOneToOneCertified": false,
-        "inGameScope": "Four static gallery props, desktop and mobile emulation; see the separate browser visual review."
-      },
-      "runtimeCommit": "2a7c956ceedfb4f3a845af67c621290f7fd41654",
-      "artifactTransfer": {
-        "status": "verified",
-        "initialAttempt": {
-          "report": "docs/standalone/production-v17/browser-artifact-transfer-initial-limit.json",
-          "artifactName": "infernal-versus-standalone",
-          "artifactId": 15176285543,
-          "bytes": 963249821,
-          "sha256": "03c52a056894f49c8e4a7e0846939b839d09babacf21e24d1a1742b36259eaf3",
-          "result": "blocked_by_connector_size_limit",
-          "connectorMaximumBytes": 536870912,
-          "bytesMaterialized": 0
+      "bossCandidates": 9,
+      "additionalStaticWardrobeChoices": 78,
+      "standaloneStorageKey": "hellbound_infernal_versus_v1",
+      "entryPoints": [
+        {
+          "area": "Écran titre de l’hôtel",
+          "destination": "/combat.html",
+          "source": "src/components/HotelOpening.tsx"
         },
-        "packagingCommit": "d56202b178d1ecd8cab7e3a4a876aa50501be815",
-        "packagingScope": "Workflow only; complete dist-combat archive, SHA256SUMS for archive and chunks, no runtime source change.",
-        "archiveName": "standalone.tar",
-        "maximumChunkBytes": 503316480,
-        "artifactNames": [
-          "infernal-versus-standalone-part-00",
-          "infernal-versus-standalone-part-01"
+        {
+          "area": "Navigation de l’hôtel",
+          "destination": "/combat.html",
+          "source": "src/components/Sidebar.tsx"
+        },
+        {
+          "area": "Pentagram Arena",
+          "destination": "/combat.html",
+          "source": "src/pages/PentagramArena.tsx"
+        },
+        {
+          "area": "Distribution autonome",
+          "destination": "/index.html",
+          "source": "scripts/finalize-standalone.mjs"
+        }
+      ],
+      "selection": {
+        "freeMatch": [
+          "Mode",
+          "Combattants et tenues",
+          "Arène et aperçu",
+          "Combat"
         ],
-        "conditionalArtifactName": "infernal-versus-standalone-part-02",
-        "retentionDays": 7,
-        "reassembledArchiveVerified": true,
-        "packagingRunId": 45948785155,
-        "packagingRunUrl": "https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/45948785155",
-        "publishedArtifacts": [
-          {
-            "name": "infernal-versus-standalone-part-00",
-            "id": 15175519470,
-            "bytes": 503317009,
-            "sha256": "79074067d1b92103f51e0e36097ac7c2f5a44da6dd8d6d5b1828c5cf55e48aea",
-            "downloadVerified": true
-          },
-          {
-            "name": "infernal-versus-standalone-part-01",
-            "id": 15176277382,
-            "bytes": 460769809,
-            "sha256": "f5bc99bb6a4d875d45e69629e1d55c4ba0c6f4b3d191e631663cde9dfd32697f",
-            "downloadVerified": true
-          }
-        ],
-        "report": "docs/standalone/production-v17/browser-artifact-transfer.json",
-        "combinedArchiveBytes": 964085760,
-        "combinedArchiveSha256": "26bb4a74c4cff7b8cc4db8294fed6d05f65d007d0411b19ddc98852b6a1828f8",
-        "manifestSha256": "112ff25cf0e74ca403a2a8bc08a7d5d0ab290ea6fdca9defedb8f44d829c3c38",
-        "manifestVerifiedFiles": 1350
+        "scenarios": "Les chroniques, la campagne et les parcours à rotation utilisent les adversaires ou arènes prévus par leurs règles.",
+        "art": "Hall de l’hôtel et réception I.M.P., projecteurs, enseigne et introductions des deux combattants. Réduction des mouvements côté système et dans les options."
       },
-      "validatedBuildCommit": "d56202b178d1ecd8cab7e3a4a876aa50501be815",
-      "referenceAuditCatalogueSnapshotSha256": "ddfa03bacb12946042f0ba69086684a8d6e15f76b11fc8e9a95dd198b061cbbb",
-      "inGameScope": "Static reserve gallery only; no combat, animation or physical-device acceptance.",
-      "catalogueFinalization": {
-        "status": "passed",
-        "report": "docs/standalone/production-v17/catalogue-finalization.json",
-        "runtimeReaderReview": "docs/standalone/production-v17/metadata-scope-review.json",
-        "trackingBooleansChanged": 4,
-        "field": "inGameChecked",
-        "beforeSha256": "ddfa03bacb12946042f0ba69086684a8d6e15f76b11fc8e9a95dd198b061cbbb",
-        "afterSha256": "9f089a5d7b0c53ab61435edfba48604b85c1692bfeec3bcf57904de21565d170",
-        "otherParsedContentIdentical": true,
-        "compiledBundleByteEqualityClaimed": false,
-        "scope": "Browser evidence remains attached to the run 103 bundle. The four tracking flags are not consumed by gallery rendering or filtering; imported JSON byte changes can still affect compiled JavaScript."
+      "rendering": {
+        "spriteLookup": "getCombatSpriteAsset(id)",
+        "readyLookup": "getStandaloneReadyArt(id)",
+        "atlasRowIndexStartsAt": 0,
+        "kitKinds": {
+          "dedicated": "Profil individuel de combat, comprend les deux personnages originaux de la simulation.",
+          "exhibition": "Kit commun d’exhibition en simulation AU, appliqué à la rangée d’atlas du personnage."
+        },
+        "duplicatePerson": "hz_travis et hb_travis possèdent deux rangées et deux entrées de sélection.",
+        "unavailable": {
+          "id": "hz_tiffany_titfucker",
+          "reason": "Référence visuelle et rangée d’atlas indisponibles."
+        },
+        "wardrobe": "75 dessins de personnages, soutiens ou ennemis et 3 costumes de réserve proposés en apparences statiques ; leur sélection réutilise les règles de combat de leur porteur."
+      },
+      "validation": {
+        "catalogue": "208 rangées distinctes rapprochées des 209 identifiants du plan. Les chemins et indices figurent dans roster[].versus.",
+        "technicalEvidence": "Quality gate de la PR pour les builds et tests de cette révision.",
+        "browserEvidence": "Consulter les preuves navigateur de la PR courante pour le parcours effectivement exercé.",
+        "fidelityOneToOneCertified": false,
+        "visualReview": "Comparaison, pose par pose, aux références des deux séries à effectuer."
+      },
+      "workbook": {
+        "baseline": "docs/standalone/INFERNAL_VERSUS_BIBLE_V17.xlsx",
+        "generator": "docs/standalone/build-versus-roster-workbook.py",
+        "artifact": "infernal-versus-bible",
+        "file": "INFERNAL_VERSUS_BIBLE_COMBAT.xlsx",
+        "sheets": [
+          "Accès et sélection",
+          "Roster en combat"
+        ]
       }
     },
     "latestIntegration": {
@@ -936,6 +829,196 @@
           "managerBuild": "passed",
           "standaloneBuild": "passed",
           "standardQaScriptPassed": true
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "batchId": "static-v17-2026-11-27",
+        "baseCommit": "28c98cf1fa67fa02c7f7565a231059d57f872d50",
+        "fighters": 43,
+        "bossCandidates": 9,
+        "runtimeKits": 43,
+        "runtimeBaseAttacks": 129,
+        "note": "V17 : quatre accessoires statiques de galerie, six générations dont deux candidats rejetés conservés. QA principale nº 103 réussie ; archive complète et 746 références vérifiées. Recette distincte Gallery nº 3 réussie sur le bundle d56202b : 14 contrôles, 20 captures inspectées. Aucun nouveau personnage, kit, stage, pouvoir ou cycle animé. Bible V17 vérifiée (72 feuilles / 81 tableaux) et Drive remplacé à l’identique.",
+        "stages": 51,
+        "threePlaneStages": 36,
+        "attackEffectImages": 14,
+        "attackEffectAssignments": 28,
+        "referencedAssets": 746,
+        "modes": 9,
+        "personalRouteVersion": 3,
+        "personalRoutes": 43,
+        "personalChapters": 129,
+        "globalCampaigns": 1,
+        "globalChapters": 9,
+        "reserveGalleryDrawings": 149,
+        "stagePresentations": [
+          "alive",
+          "static",
+          "reduced"
+        ],
+        "illustrationAssignmentsV3": 127,
+        "onePlaneStages": 12,
+        "twoPlaneStages": 3,
+        "costumeFamilies": 27,
+        "globalIllustrationAssignments": 11,
+        "productionRegister": "docs/standalone/production-v17/delivery-register.json",
+        "referencedAssetScope": "Current registered fighter/stage/effect, V3 personal and global illustration, and reserve-gallery export paths. Historical V1 narrative artwork is preserved separately and not reassigned to V3.",
+        "standaloneBases": 115,
+        "catalogueIdsWithoutStandaloneBase": 94,
+        "distinctProductionIdentitiesWithoutStandaloneBase": 93,
+        "assetCoverageReport": "docs/standalone/production-v17/active-asset-coverage.json",
+        "referencedAssetsStatus": "verified_source_registration_paths_and_ci_bundle_hashes",
+        "browserReview": {
+          "status": "passed",
+          "report": "docs/standalone/production-v17/browser-gallery-qa.json",
+          "visualReview": "docs/standalone/production-v17/browser-visual-review.json",
+          "evidenceReceipt": "docs/standalone/production-v17/browser-evidence-transfer.json",
+          "checkedAssetIds": [
+            "spring-broken-blue-can-s1",
+            "crimson-horned-wall-trophy-s2",
+            "unhappy-campers-outboard-motor-s2",
+            "crimson-fanged-jaw-wall-trophy-s2"
+          ],
+          "automatedChecks": 14,
+          "screenshots": 20,
+          "screenshotsInspected": 20,
+          "buildCommit": "d56202b178d1ecd8cab7e3a4a876aa50501be815",
+          "buildRunId": 45948785155,
+          "buildRunUrl": "https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/45948785155",
+          "executionCommit": "8c0f9953ac798838f354399c029c79e1d139ffd7",
+          "executionMergeCommit": "5985ecbb43e2bed360a234b932f8d9473d808534",
+          "executionRunId": 45952367618,
+          "executionJobId": 140350918733,
+          "executionRunUrl": "https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/45952367618",
+          "scope": "Galerie réelle du bundle CI run 103 : recherche, catégorie Accessoires, ouverture et image entière des quatre objets, liens de référence visibles, fermeture et retour du focus, filtres saisonniers. Desktop 1440 × 1000 et mobile émulé 390 × 844. 14 contrôles réussis et 20 captures inspectées.",
+          "viewports": [
+            {
+              "name": "desktop",
+              "width": 1440,
+              "height": 1000,
+              "screenshotsInspected": 10
+            },
+            {
+              "name": "mobile",
+              "width": 390,
+              "height": 844,
+              "screenshotsInspected": 10
+            }
+          ],
+          "pageErrors": 0,
+          "consoleErrors": 0,
+          "failedLocalResponses": 0,
+          "requestFailures": 0,
+          "limitations": [
+            "Mobile émulé dans Chromium ; aucun appareil physique testé.",
+            "Recette limitée à la galerie statique ; aucune nouvelle validation de combat, mécanique, véhicule ou animation.",
+            "Les liens de référence sont visibles et conformes aux sources enregistrées ; leur disponibilité distante et les épisodes entiers ne sont pas revalidés.",
+            "La fidélité exacte 1:1 n’est pas certifiée.",
+            "Le bundle observé est celui du commit d56202b. La finalisation enregistre ensuite quatre booléens inGameChecked et la documentation ; les champs consommés par la galerie et les fichiers image restent identiques, sans revendication d’identité des bundles compilés."
+          ]
+        },
+        "technicalReview": {
+          "status": "passed",
+          "report": "docs/standalone/production-v17/runtime-qa.json",
+          "testsPassed": 439,
+          "testSuites": 51,
+          "managerBuild": "passed",
+          "standaloneBuild": "passed",
+          "standardQaScriptPassed": true,
+          "note": "CI principale V17 nº 103 : npm run qa et packaging fractionné réussis sur un merge de PR dont l’arbre est identique à d56202b. La CI nº 102 reste archivée. Cette preuve technique ne constitue pas une observation navigateur.",
+          "reportAvailable": true,
+          "headCommit": "d56202b178d1ecd8cab7e3a4a876aa50501be815",
+          "ciCheckoutCommit": "7454b9d2b2a7ab87564b8320cb2f04a015211b52",
+          "sourceTree": "e6b31f4e5ae9a92a207bd60b478a27fbea77f341",
+          "mergeTreeMatchesHead": true,
+          "runId": 45948785155,
+          "runUrl": "https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/45948785155",
+          "typecheck": "passed",
+          "lint": "passed",
+          "distributionHashes": 1350,
+          "assetSourceCommit": "2a7c956ceedfb4f3a845af67c621290f7fd41654",
+          "runNumber": 103,
+          "jobId": 140339533601,
+          "initialValidationReport": "docs/standalone/production-v17/runtime-qa-initial.json"
+        },
+        "publicationStatus": "production_evidence_and_workbook_verified",
+        "inGameChecked": true,
+        "artReview": {
+          "status": "accepted_with_documented_limits",
+          "report": "docs/standalone/production-v17/independent-visual-review.json",
+          "correctionRecord": "docs/standalone/production-v17/trophy-corrections.json",
+          "acceptedDrawings": 4,
+          "supersededRejectedCandidates": 2,
+          "generationCalls": 6,
+          "rgbaExactExports": 4,
+          "coordinatorSecondReview": "Deux composites V2 comparés aux crops primaires ; contours corrigés acceptés avec limites de couleur et de proportions.",
+          "inGameChecked": true,
+          "fidelityOneToOneCertified": false,
+          "inGameScope": "Four static gallery props, desktop and mobile emulation; see the separate browser visual review."
+        },
+        "runtimeCommit": "2a7c956ceedfb4f3a845af67c621290f7fd41654",
+        "artifactTransfer": {
+          "status": "verified",
+          "initialAttempt": {
+            "report": "docs/standalone/production-v17/browser-artifact-transfer-initial-limit.json",
+            "artifactName": "infernal-versus-standalone",
+            "artifactId": 15176285543,
+            "bytes": 963249821,
+            "sha256": "03c52a056894f49c8e4a7e0846939b839d09babacf21e24d1a1742b36259eaf3",
+            "result": "blocked_by_connector_size_limit",
+            "connectorMaximumBytes": 536870912,
+            "bytesMaterialized": 0
+          },
+          "packagingCommit": "d56202b178d1ecd8cab7e3a4a876aa50501be815",
+          "packagingScope": "Workflow only; complete dist-combat archive, SHA256SUMS for archive and chunks, no runtime source change.",
+          "archiveName": "standalone.tar",
+          "maximumChunkBytes": 503316480,
+          "artifactNames": [
+            "infernal-versus-standalone-part-00",
+            "infernal-versus-standalone-part-01"
+          ],
+          "conditionalArtifactName": "infernal-versus-standalone-part-02",
+          "retentionDays": 7,
+          "reassembledArchiveVerified": true,
+          "packagingRunId": 45948785155,
+          "packagingRunUrl": "https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/45948785155",
+          "publishedArtifacts": [
+            {
+              "name": "infernal-versus-standalone-part-00",
+              "id": 15175519470,
+              "bytes": 503317009,
+              "sha256": "79074067d1b92103f51e0e36097ac7c2f5a44da6dd8d6d5b1828c5cf55e48aea",
+              "downloadVerified": true
+            },
+            {
+              "name": "infernal-versus-standalone-part-01",
+              "id": 15176277382,
+              "bytes": 460769809,
+              "sha256": "f5bc99bb6a4d875d45e69629e1d55c4ba0c6f4b3d191e631663cde9dfd32697f",
+              "downloadVerified": true
+            }
+          ],
+          "report": "docs/standalone/production-v17/browser-artifact-transfer.json",
+          "combinedArchiveBytes": 964085760,
+          "combinedArchiveSha256": "26bb4a74c4cff7b8cc4db8294fed6d05f65d007d0411b19ddc98852b6a1828f8",
+          "manifestSha256": "112ff25cf0e74ca403a2a8bc08a7d5d0ab290ea6fdca9defedb8f44d829c3c38",
+          "manifestVerifiedFiles": 1350
+        },
+        "validatedBuildCommit": "d56202b178d1ecd8cab7e3a4a876aa50501be815",
+        "referenceAuditCatalogueSnapshotSha256": "ddfa03bacb12946042f0ba69086684a8d6e15f76b11fc8e9a95dd198b061cbbb",
+        "inGameScope": "Static reserve gallery only; no combat, animation or physical-device acceptance.",
+        "catalogueFinalization": {
+          "status": "passed",
+          "report": "docs/standalone/production-v17/catalogue-finalization.json",
+          "runtimeReaderReview": "docs/standalone/production-v17/metadata-scope-review.json",
+          "trackingBooleansChanged": 4,
+          "field": "inGameChecked",
+          "beforeSha256": "ddfa03bacb12946042f0ba69086684a8d6e15f76b11fc8e9a95dd198b061cbbb",
+          "afterSha256": "9f089a5d7b0c53ab61435edfba48604b85c1692bfeec3bcf57904de21565d170",
+          "otherParsedContentIdentical": true,
+          "compiledBundleByteEqualityClaimed": false,
+          "scope": "Browser evidence remains attached to the run 103 bundle. The four tracking flags are not consumed by gallery rendering or filtering; imported JSON byte changes can still affect compiled JavaScript."
         }
       }
     ],
@@ -4966,7 +5049,13 @@
           "staticReadyOnly": true,
           "defaultBaseUnchanged": true
         }
-      ]
+      ],
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/core-a.png",
+        "row": 0
+      }
     },
     {
       "id": "vaggie",
@@ -4986,7 +5075,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Lance et ailes; chronologie de restitution des ailes à respecter.",
       "proposedKit": "Allonge, parades et charges aériennes.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/core-a.png",
+        "row": 1
+      }
     },
     {
       "id": "angeldust",
@@ -5006,7 +5101,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Armes à feu et bras supplémentaires.",
       "proposedKit": "Gestion de munitions, rafales multidirectionnelles, esquive.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/core-a.png",
+        "row": 2
+      }
     },
     {
       "id": "alastor",
@@ -5026,7 +5127,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Ombres, tentacules et radio.",
       "proposedKit": "Contrôle d'espace; invocations limitées et attaques annoncées.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/core-a.png",
+        "row": 3
+      }
     },
     {
       "id": "husk",
@@ -5046,7 +5153,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Magie de scène et cartes documentées; attaques à horodater.",
       "proposedKit": "Contres et projectiles de cartes, jauge de chance déterministe.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/core-b.png",
+        "row": 0
+      }
     },
     {
       "id": "niffty",
@@ -5066,7 +5179,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Personnage confirmé; séquences de poignard à revoir.",
       "proposedKit": "Très courte portée, vitesse, punition après esquive.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/core-b.png",
+        "row": 1
+      }
     },
     {
       "id": "sirpentious",
@@ -5086,7 +5205,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Machines et forme rachetée distincte.",
       "proposedKit": "Tourelle temporaire, charge de canon, assistance Egg Boiz.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/core-b.png",
+        "row": 2
+      }
     },
     {
       "id": "lucifer",
@@ -5106,7 +5231,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Ange déchu; magie et changements de forme.",
       "proposedKit": "Boss spectaculaire et profil Versus équilibré distinct.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/core-b.png",
+        "row": 3
+      }
     },
     {
       "id": "cherribomb",
@@ -5132,6 +5263,12 @@
         "notes": "Refus de génération enregistré dans une édition précédente. Aucun nouvel essai de la même demande.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/hell-antagonists.png",
+        "row": 0
       }
     },
     {
@@ -5152,7 +5289,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Électricité; enjeu central de la S2.",
       "proposedKit": "Réseau de bornes, rayon télégraphié, déplacement entre écrans.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/hell-antagonists.png",
+        "row": 1
+      }
     },
     {
       "id": "valentino",
@@ -5172,7 +5315,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Identité confirmée; armement précis à relever.",
       "proposedKit": "Boss de contrôle d'espace; kit final conditionné à preuves de scènes.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/hell-antagonists.png",
+        "row": 2
+      }
     },
     {
       "id": "velvette",
@@ -5192,7 +5341,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Arc rapporté dans It's A Deal.",
       "proposedKit": "Archère mobile; flèches limitées, pression courte portée.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/hell-antagonists.png",
+        "row": 3
+      }
     },
     {
       "id": "adam",
@@ -5212,7 +5367,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Hache-guitare, vol et attaques de lumière.",
       "proposedKit": "Boss en phases; profil d'archive pour Versus libre.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/heaven.png",
+        "row": 0
+      }
     },
     {
       "id": "emily",
@@ -5232,7 +5393,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Identité repérée; capacités à vérifier.",
       "proposedKit": "Soutien d'objectif; kit fondé sur scènes validées.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/heaven.png",
+        "row": 1
+      }
     },
     {
       "id": "sera",
@@ -5252,7 +5419,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Identité repérée; capacité offensive non retenue.",
       "proposedKit": "Décisions de campagne et séquences de tribunal.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/heaven.png",
+        "row": 2
+      }
     },
     {
       "id": "lute",
@@ -5357,7 +5530,13 @@
           "inGameChecked": true,
           "browserReport": "docs/standalone/production-v9/browser-qa.json"
         }
-      ]
+      ],
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/heaven.png",
+        "row": 3
+      }
     },
     {
       "id": "carmilla",
@@ -5377,7 +5556,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Ballet de combat; pointes en acier angélique.",
       "proposedKit": "Jeu de jambes, esquives et ripostes précises.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/overlords.png",
+        "row": 0
+      }
     },
     {
       "id": "rosie",
@@ -5397,7 +5582,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Identité repérée; capacités de combat à vérifier.",
       "proposedKit": "Contacts de campagne; éventuel kit soumis à preuve.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/overlords.png",
+        "row": 1
+      }
     },
     {
       "id": "zestial",
@@ -5417,7 +5608,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Overlord; détails de pouvoirs à documenter.",
       "proposedKit": "Contrats et mentorat; kit conditionnel.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/overlords.png",
+        "row": 2
+      }
     },
     {
       "id": "zeezi",
@@ -5437,7 +5634,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Identité confirmée officiellement pour S2.",
       "proposedKit": "Gabarit lourd proposé; aucun pouvoir déduit de l'apparence.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/overlords.png",
+        "row": 3
+      }
     },
     {
       "id": "baxter",
@@ -5457,7 +5660,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Identité confirmée dans la distribution S2.",
       "proposedKit": "Mécaniques de laboratoire à choisir après revue de l'épisode.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/season2-au.png",
+        "row": 0
+      }
     },
     {
       "id": "abel",
@@ -5477,7 +5686,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Identité confirmée dans la distribution S2.",
       "proposedKit": "Scénarios du Paradis; kit à définir après validation.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/season2-au.png",
+        "row": 1
+      }
     },
     {
       "id": "sim_applicant_marlow",
@@ -5497,7 +5712,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/season2-au.png",
+        "row": 2
+      }
     },
     {
       "id": "sim_applicant_ember",
@@ -5517,7 +5738,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/sheets/season2-au.png",
+        "row": 3
+      }
     },
     {
       "id": "hz_lilith",
@@ -5563,6 +5790,12 @@
         "status": "verified_gallery_static",
         "reference": "The Story of Hell, ouverture S1 à 40–42 s : silhouette debout de Lilith à droite d’Adam. Seule Lilith est reproduite.",
         "fullDetailedCombatModelStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-family-media.png",
+        "row": 0
       }
     },
     {
@@ -5583,7 +5816,13 @@
       "validation": "Canon déclaré dans dépôt, non certification 1:1.",
       "loreFacts": "Identité confirmée dans la distribution secondaire.",
       "proposedKit": "Événements de l'hôtel et rencontres de campagne.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-family-media.png",
+        "row": 1
+      }
     },
     {
       "id": "hz_katie_killjoy",
@@ -5604,7 +5843,13 @@
       "loreFacts": "Identité repérée dans la distribution.",
       "proposedKit": "Trois attaques abstraites du moteur, route de trois duels et finition partagée ; statistiques de jeu, aucun nouveau pouvoir canon.",
       "loreEvidence": "Repérage secondaire; validation primaire requise",
-      "runtime": "Oui"
+      "runtime": "Oui",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-family-media.png",
+        "row": 2
+      }
     },
     {
       "id": "hz_tom_trench",
@@ -5625,7 +5870,13 @@
       "loreFacts": "Identité repérée.",
       "proposedKit": "Trois attaques abstraites du moteur, route de trois duels et finition partagée ; statistiques de jeu, aucun nouveau pouvoir canon.",
       "loreEvidence": "Repérage secondaire; validation primaire requise",
-      "runtime": "Oui"
+      "runtime": "Oui",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-family-media.png",
+        "row": 3
+      }
     },
     {
       "id": "hz_frank_egg_boi",
@@ -5651,6 +5902,12 @@
         "notes": "Refus de génération enregistré dans une édition précédente. Aucun nouvel essai de la même demande.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-companions.png",
+        "row": 0
       }
     },
     {
@@ -5677,6 +5934,12 @@
         "notes": "Refus de génération enregistré dans une édition précédente. Aucun nouvel essai de la même demande.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-companions.png",
+        "row": 1
       }
     },
     {
@@ -5703,6 +5966,12 @@
         "notes": "Refus de génération enregistré dans une édition précédente. Aucun nouvel essai de la même demande.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-companions.png",
+        "row": 2
       }
     },
     {
@@ -5729,6 +5998,12 @@
         "notes": "Refus de génération enregistré dans une édition précédente. Aucun nouvel essai de la même demande.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-companions.png",
+        "row": 3
       }
     },
     {
@@ -5757,6 +6032,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-hotel-patrons.png",
+        "row": 0
       }
     },
     {
@@ -5785,6 +6066,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0&t=84s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-hotel-patrons.png",
+        "row": 1
       }
     },
     {
@@ -5813,6 +6100,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-hotel-patrons.png",
+        "row": 2
       }
     },
     {
@@ -5841,6 +6134,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0&t=86s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-hotel-patrons.png",
+        "row": 3
       }
     },
     {
@@ -5869,6 +6168,12 @@
           "https://www.youtube.com/watch?v=GIp3E_O_1DA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-vees-casino.png",
+        "row": 0
       }
     },
     {
@@ -5918,6 +6223,12 @@
           "https://www.youtube.com/watch?v=pR2HHbBrvbA&t=72s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-vees-casino.png",
+        "row": 1
       }
     },
     {
@@ -5944,6 +6255,12 @@
         "notes": "Refus du générateur V7 ; aucun fichier livré, aucune relance.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-vees-casino.png",
+        "row": 2
       }
     },
     {
@@ -5993,6 +6310,12 @@
           "https://www.youtube.com/watch?v=pR2HHbBrvbA&t=72s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-vees-casino.png",
+        "row": 3
       }
     },
     {
@@ -6021,6 +6344,12 @@
           "https://www.youtube.com/watch?v=GIp3E_O_1DA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-season2-voiced-locals.png",
+        "row": 0
       }
     },
     {
@@ -6049,6 +6378,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-season2-voiced-locals.png",
+        "row": 1
       }
     },
     {
@@ -6077,6 +6412,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-season2-voiced-locals.png",
+        "row": 2
       }
     },
     {
@@ -6105,6 +6446,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-season2-voiced-locals.png",
+        "row": 3
       }
     },
     {
@@ -6133,6 +6480,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-recurring-patrons-ii.png",
+        "row": 0
       }
     },
     {
@@ -6161,6 +6514,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-recurring-patrons-ii.png",
+        "row": 1
       }
     },
     {
@@ -6189,6 +6548,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-recurring-patrons-ii.png",
+        "row": 2
       }
     },
     {
@@ -6217,6 +6582,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-recurring-patrons-ii.png",
+        "row": 3
       }
     },
     {
@@ -6243,6 +6614,12 @@
         "notes": "Refus de génération enregistré dans une édition précédente. Aucun nouvel essai de la même demande.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-heaven-pets.png",
+        "row": 0
       }
     },
     {
@@ -6290,6 +6667,12 @@
           "https://www.youtube.com/watch?v=a9s6FRLNJAo&t=1s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-heaven-pets.png",
+        "row": 1
       }
     },
     {
@@ -6318,6 +6701,12 @@
           "https://www.youtube.com/watch?v=he543NS0bq8&t=415s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-heaven-pets.png",
+        "row": 2
       }
     },
     {
@@ -6426,6 +6815,12 @@
         "runtimePlayable": false,
         "coverage": "narrative_bust_only",
         "fullBodyBaseStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-heaven-pets.png",
+        "row": 3
       }
     },
     {
@@ -6452,6 +6847,12 @@
         "notes": "Refus de génération enregistré dans une édition précédente. Aucun nouvel essai de la même demande.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-carmine-overlords.png",
+        "row": 0
       }
     },
     {
@@ -6478,6 +6879,12 @@
         "notes": "Refus de génération enregistré dans une édition précédente. Aucun nouvel essai de la même demande.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-carmine-overlords.png",
+        "row": 1
       }
     },
     {
@@ -6527,6 +6934,12 @@
           "https://www.youtube.com/watch?v=1USxshmIk_A&t=110s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-carmine-overlords.png",
+        "row": 2
       }
     },
     {
@@ -6577,7 +6990,13 @@
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
       },
-      "continuityBeforeStaticV7": "season_1"
+      "continuityBeforeStaticV7": "season_1",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-carmine-overlords.png",
+        "row": 3
+      }
     },
     {
       "id": "hz_hatchet",
@@ -6627,7 +7046,13 @@
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
       },
-      "continuityBeforeStaticV7": "season_1"
+      "continuityBeforeStaticV7": "season_1",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-overlord-fringe.png",
+        "row": 0
+      }
     },
     {
       "id": "hz_shok_wav",
@@ -6657,6 +7082,12 @@
           "https://hazbinhotel.com/products/hazbin-hotel-trading-cards-shok-wav-binder"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-overlord-fringe.png",
+        "row": 1
       }
     },
     {
@@ -6704,6 +7135,12 @@
           "https://www.youtube.com/watch?v=D4VOQAHN6oM&t=44s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-overlord-fringe.png",
+        "row": 2
       }
     },
     {
@@ -6732,6 +7169,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0&t=86s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-overlord-fringe.png",
+        "row": 3
       }
     },
     {
@@ -6760,6 +7203,12 @@
           "https://www.youtube.com/watch?v=GIp3E_O_1DA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-season2-network.png",
+        "row": 0
       }
     },
     {
@@ -6858,6 +7307,12 @@
         "runtimeSelectable": false,
         "primaryIncarnation": "Melissa · tenue de mannequin S1",
         "sourceIdentityId": "hz_melissa"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-season2-network.png",
+        "row": 1
       }
     },
     {
@@ -6886,6 +7341,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0&t=120s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-season2-network.png",
+        "row": 2
       }
     },
     {
@@ -6912,6 +7373,12 @@
         "notes": "Portrait historique présent ; scène primaire lisible de cette incarnation non qualifiée dans cet audit.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-season2-network.png",
+        "row": 3
       }
     },
     {
@@ -6940,6 +7407,12 @@
           "https://www.youtube.com/watch?v=GIp3E_O_1DA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-city-names-a.png",
+        "row": 0
       }
     },
     {
@@ -6966,6 +7439,12 @@
         "notes": "Portrait historique présent ; scène primaire lisible de cette incarnation non qualifiée dans cet audit.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-city-names-a.png",
+        "row": 1
       }
     },
     {
@@ -6992,6 +7471,12 @@
         "notes": "Portrait historique présent ; scène primaire lisible de cette incarnation non qualifiée dans cet audit.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-city-names-a.png",
+        "row": 2
       }
     },
     {
@@ -7018,6 +7503,12 @@
         "notes": "Portrait historique présent ; scène primaire lisible de cette incarnation non qualifiée dans cet audit.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-city-names-a.png",
+        "row": 3
       }
     },
     {
@@ -7044,6 +7535,10 @@
         "notes": "La fiche source précise « mentioned only, never shown ». L’absence de portrait ne prouve pas un fichier perdu et ne permet pas d’inventer une apparence canon.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": false,
+        "reason": "Référence visuelle et rangée d’atlas indisponibles."
       }
     },
     {
@@ -7078,6 +7573,12 @@
           "https://www.youtube.com/watch?v=c56SWmqnU5E"
         ],
         "register": "docs/standalone/production-v8/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-city-names-b.png",
+        "row": 0
       }
     },
     {
@@ -7104,6 +7605,12 @@
         "notes": "Portrait historique présent ; scène primaire lisible de cette incarnation non qualifiée dans cet audit.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-city-names-b.png",
+        "row": 1
       }
     },
     {
@@ -7130,6 +7637,12 @@
         "notes": "Portrait historique présent ; scène primaire lisible de cette incarnation non qualifiée dans cet audit.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-city-names-b.png",
+        "row": 2
       }
     },
     {
@@ -7156,6 +7669,12 @@
         "notes": "Portrait historique présent ; scène primaire lisible de cette incarnation non qualifiée dans cet audit.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-city-names-b.png",
+        "row": 3
       }
     },
     {
@@ -7182,6 +7701,12 @@
         "notes": "Entrée future/semi-canon du catalogue ; aucune incarnation complète officielle qualifiée pour une production canon actuelle.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-angel-family.png",
+        "row": 0
       }
     },
     {
@@ -7208,6 +7733,12 @@
         "notes": "Entrée future/semi-canon du catalogue ; aucune incarnation complète officielle qualifiée pour une production canon actuelle.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-angel-family.png",
+        "row": 1
       }
     },
     {
@@ -7298,6 +7829,12 @@
         "runtimeSelectable": false,
         "primaryIncarnation": "Crymini · modèle historique 2017",
         "sourceIdentityId": "hz_crymini"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-angel-family.png",
+        "row": 2
       }
     },
     {
@@ -7324,6 +7861,12 @@
         "notes": "Entrée explicitement pilote/legacy ; une base future doit conserver cette incarnation, sans fusion avec la série actuelle.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-angel-family.png",
+        "row": 3
       }
     },
     {
@@ -7350,6 +7893,12 @@
         "notes": "Entrée explicitement pilote/legacy ; une base future doit conserver cette incarnation, sans fusion avec la série actuelle.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-eldritch-legacy.png",
+        "row": 0
       }
     },
     {
@@ -7376,6 +7925,12 @@
         "notes": "Entrée explicitement pilote/legacy ; une base future doit conserver cette incarnation, sans fusion avec la série actuelle.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-eldritch-legacy.png",
+        "row": 1
       }
     },
     {
@@ -7402,6 +7957,12 @@
         "notes": "Entrée explicitement pilote/legacy ; une base future doit conserver cette incarnation, sans fusion avec la série actuelle.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-eldritch-legacy.png",
+        "row": 2
       }
     },
     {
@@ -7428,6 +7989,12 @@
         "notes": "Entrée explicitement pilote/legacy ; une base future doit conserver cette incarnation, sans fusion avec la série actuelle.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-eldritch-legacy.png",
+        "row": 3
       }
     },
     {
@@ -7465,6 +8032,12 @@
         "status": "verified_gallery_static",
         "reference": "Concept attribué à Vivienne Medrano, 2019 ; reproduction secondaire inspectée. Le rôle de Roo dans la série et les théories sur Eve/Lilith ne sont pas établis par cette image.",
         "fullDetailedCombatModelStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-legacy-history.png",
+        "row": 0
       }
     },
     {
@@ -7502,6 +8075,12 @@
         "status": "verified_gallery_static",
         "reference": "The Story of Hell, ouverture S1 : silhouette assise d’Eve à gauche de l’arbre. La scène officielle atteste cette incarnation narrative, sans établir de modèle détaillé actuel.",
         "fullDetailedCombatModelStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-legacy-history.png",
+        "row": 1
       }
     },
     {
@@ -7531,7 +8110,13 @@
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
       },
-      "continuityBeforeStaticV7": "pilot_legacy"
+      "continuityBeforeStaticV7": "pilot_legacy",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-legacy-history.png",
+        "row": 2
+      }
     },
     {
       "id": "hz_female_victim",
@@ -7560,7 +8145,13 @@
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
       },
-      "continuityBeforeStaticV7": "pilot_legacy"
+      "continuityBeforeStaticV7": "pilot_legacy",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-legacy-history.png",
+        "row": 3
+      }
     },
     {
       "id": "hz_the_killer",
@@ -7589,6 +8180,12 @@
           "https://www.youtube.com/watch?v=SiEdVUI2s84&t=236s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-human-history.png",
+        "row": 0
       }
     },
     {
@@ -7617,6 +8214,12 @@
           "https://www.youtube.com/watch?v=BqhHYxM2sQo"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-human-history.png",
+        "row": 1
       }
     },
     {
@@ -7645,6 +8248,12 @@
           "https://www.youtube.com/watch?v=GJQpBUcKhTk&t=92s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-human-history.png",
+        "row": 2
       }
     },
     {
@@ -7673,6 +8282,12 @@
           "https://www.youtube.com/watch?v=GJQpBUcKhTk&t=92s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-human-history.png",
+        "row": 3
       }
     },
     {
@@ -7701,6 +8316,12 @@
           "https://www.youtube.com/watch?v=GJQpBUcKhTk&t=92s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-human-crossovers.png",
+        "row": 0
       }
     },
     {
@@ -7729,6 +8350,12 @@
           "https://www.youtube.com/watch?v=GJQpBUcKhTk&t=98s"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-human-crossovers.png",
+        "row": 1
       }
     },
     {
@@ -7755,6 +8382,12 @@
         "notes": "Portrait historique présent ; scène primaire lisible de cette incarnation non qualifiée dans cet audit.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-human-crossovers.png",
+        "row": 2
       }
     },
     {
@@ -7783,6 +8416,12 @@
           "https://www.youtube.com/watch?v=xEGWKXwUb54"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-human-crossovers.png",
+        "row": 3
       }
     },
     {
@@ -7811,6 +8450,12 @@
           "https://www.youtube.com/watch?v=GIp3E_O_1DA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-tertiary-locals-a.png",
+        "row": 0
       }
     },
     {
@@ -7839,6 +8484,12 @@
           "https://www.youtube.com/watch?v=GIp3E_O_1DA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-tertiary-locals-a.png",
+        "row": 1
       }
     },
     {
@@ -7868,6 +8519,12 @@
           "https://www.youtube.com/watch?v=9sVoglgJjRg"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-tertiary-locals-a.png",
+        "row": 2
       }
     },
     {
@@ -7896,6 +8553,12 @@
           "https://www.youtube.com/watch?v=GIp3E_O_1DA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-tertiary-locals-a.png",
+        "row": 3
       }
     },
     {
@@ -7924,6 +8587,12 @@
           "https://www.youtube.com/watch?v=WQb3QOdO6is"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-tertiary-locals-b.png",
+        "row": 0
       }
     },
     {
@@ -7952,6 +8621,12 @@
           "https://www.youtube.com/watch?v=0BEt1xCSBG0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-tertiary-locals-b.png",
+        "row": 1
       }
     },
     {
@@ -7989,6 +8664,12 @@
         "status": "verified_gallery_static",
         "reference": "Hazbin Hotel PILOT, séquence 666 News vers 680 s : cyclope à tête compacte, épaules grises, gants blancs et geste pointé.",
         "fullDetailedCombatModelStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-tertiary-locals-b.png",
+        "row": 2
       }
     },
     {
@@ -8015,6 +8696,12 @@
         "notes": "Entrée explicitement pilote/legacy ; une base future doit conserver cette incarnation, sans fusion avec la série actuelle.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/hazbin/sheets/hazbin-tertiary-locals-b.png",
+        "row": 3
       }
     },
     {
@@ -8093,7 +8780,13 @@
           "staticReadyOnly": true,
           "defaultBaseUnchanged": true
         }
-      ]
+      ],
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-core.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_moxxie",
@@ -8272,6 +8965,12 @@
           "https://www.youtube.com/watch?v=4kJXWQWW-og&t=130s"
         ],
         "register": "docs/standalone/production-v14/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-core.png",
+        "row": 1
       }
     },
     {
@@ -8350,7 +9049,13 @@
           "staticReadyOnly": true,
           "defaultBaseUnchanged": true
         }
-      ]
+      ],
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-core.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_loona",
@@ -8432,7 +9137,13 @@
           "staticReadyOnly": true,
           "defaultBaseUnchanged": true
         }
-      ]
+      ],
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-core.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_stolas",
@@ -8452,7 +9163,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Portails/pétrification avant retrait des pouvoirs dans Mastermind.",
       "proposedKit": "Deux incarnations distinctes; ne pas donner la magie ancienne à l'état déchu.",
-      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène"
+      "loreEvidence": "Identité primaire; capacités et visuels à valider par scène",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-allies.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_octavia",
@@ -8472,7 +9189,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée; adolescente, arcs familiaux.",
       "proposedKit": "Séquences narratives et protection d'objectif; pas duel par défaut.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-allies.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_fizzarolli",
@@ -8492,7 +9215,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Prothèses extensibles; pas expert martial établi.",
       "proposedKit": "Esquives et longue portée; kit explicitement adapté.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-allies.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_verosika",
@@ -8512,7 +9241,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée; capacités à documenter.",
       "proposedKit": "Mobilité scénique; statut de charme non supposé efficace sur tous.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-allies.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_asmodeus",
@@ -8532,7 +9267,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité de Péché repérée; pouvoirs à documenter.",
       "proposedKit": "Profil boss et Versus séparés; aucun effet sexuel explicite.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-powers.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_beelzebub",
@@ -8552,7 +9293,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité de Péché repérée.",
       "proposedKit": "Défi de mobilité; effets et transformation à relever.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-powers.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_striker",
@@ -8572,7 +9319,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Armes et queue préhensile.",
       "proposedKit": "Duels de précision; corde et équipement validés par épisode.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-powers.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_stella",
@@ -8599,6 +9352,12 @@
         "notes": "Refus historique hb_stella-ready conservé. Aucune génération V7 de cette identité.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-powers.png",
+        "row": 3
       }
     },
     {
@@ -8619,7 +9378,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Boss de mafia avec renforts; armes à valider.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-extended.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_vortex",
@@ -8639,7 +9404,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Déguisement humain rapporté.",
       "proposedKit": "Protecteur proposé; techniques à relever avant implémentation.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-extended.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_sallie_may",
@@ -8659,7 +9430,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Athlétisme; l'arme d'arcade ne prouve pas un arsenal réel.",
       "proposedKit": "Kit rural à étudier; ne pas présenter la tronçonneuse comme preuve canon.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-extended.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_andrealphus",
@@ -8679,7 +9456,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Glace et constructions glacées.",
       "proposedKit": "Piliers, surfaces gelées et hydre comme phase de boss.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-extended.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_paimon",
@@ -8699,7 +9482,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Archives Goetia; pouvoirs à documenter.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-origins.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_barbie_wire",
@@ -8719,7 +9508,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Déguisement via cristal; distinguer l'objet de capacités innées.",
       "proposedKit": "Mobilité et mêlée; transitions humains/démons comme cosmétiques.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-origins.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_cash_buckzo",
@@ -8739,7 +9534,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Associé au cirque; passé de Blitzø.",
       "proposedKit": "Séquences d'archives et contrats; pas de boss inventé.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-origins.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_wally_wackford",
@@ -8759,7 +9560,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Boutique et contrats secondaires.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-origins.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_mammon",
@@ -8780,7 +9587,13 @@
       "loreFacts": "Identité de Péché repérée.",
       "proposedKit": "Trois attaques abstraites du moteur, route de trois duels et finition partagée ; statistiques de jeu, aucun nouveau pouvoir canon.",
       "loreEvidence": "Repérage secondaire; validation primaire requise",
-      "runtime": "Oui"
+      "runtime": "Oui",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-rivals.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_chazwick_thurman",
@@ -8800,7 +9613,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Archive de campagne; aucun kit complet justifié.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-rivals.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_glitz",
@@ -8820,7 +9639,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Duo scénique; techniques distinctes de Glam à étudier.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-rivals.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_glam",
@@ -8840,7 +9665,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Duo scénique; différencier silhouette et rôle de Glitz.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "dedicated",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-rivals.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_cletus",
@@ -8860,7 +9691,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité C.H.E.R.U.B repérée.",
       "proposedKit": "Duel d'équipe; profil avec et sans mecha séparé.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-celestial.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_collin",
@@ -8880,7 +9717,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité C.H.E.R.U.B repérée.",
       "proposedKit": "Soutien mobile; compétences à vérifier par scène.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-celestial.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_keenie",
@@ -8900,7 +9743,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Invocation d'arbalète et flèches.",
       "proposedKit": "Archère aérienne; munitions et startup équilibrés.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-celestial.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_vassago",
@@ -8920,7 +9769,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée; capacités à vérifier.",
       "proposedKit": "Scénarios politiques Goetia; kit suspendu.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-celestial.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_robo_fizz",
@@ -8940,7 +9795,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée; robot distinct de Fizzarolli.",
       "proposedKit": "Boss de scène; pièces mécaniques et phases à documenter.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-operatives.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_agent_one",
@@ -8960,7 +9821,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité D.H.O.R.K.S repérée.",
       "proposedKit": "Équipement scientifique et renforts, à valider.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-operatives.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_agent_two",
@@ -8980,7 +9847,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité D.H.O.R.K.S repérée.",
       "proposedKit": "Synergie tactique avec Agent One; équipement à relever.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-operatives.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_satan",
@@ -9000,7 +9873,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité distincte de Lucifer.",
       "proposedKit": "Tribunal narratif; boss optionnel proposé, non événement canon.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-operatives.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_joe",
@@ -9020,7 +9899,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Épreuve de ranch; aucune magie déduite de force physique.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-powers-and-kin.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_lin",
@@ -9040,7 +9925,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Épreuve de ranch et dialogues.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-powers-and-kin.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_leviathan",
@@ -9105,6 +9996,12 @@
         "requestId": "6c5b900a-d3ec-42a2-8d28-849189c5e253",
         "register": "docs/standalone/production-v9/delivery-register.json",
         "attemptRegister": "docs/standalone/production-v9/refused-attempts.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-powers-and-kin.png",
+        "row": 2
       }
     },
     {
@@ -9170,6 +10067,12 @@
         "requestId": "2449b8fb-a6a0-428f-846e-a54f2a924981",
         "register": "docs/standalone/production-v9/delivery-register.json",
         "attemptRegister": "docs/standalone/production-v9/refused-attempts.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-powers-and-kin.png",
+        "row": 3
       }
     },
     {
@@ -9190,7 +10093,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Antagoniste associé au One Star Wonder; capacités à horodater.",
       "proposedKit": "Boss psychologique; effets lisibles et mode visuel réduit.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-hauntings.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_mrs_mayberry",
@@ -9210,7 +10119,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Contrats scénarisés et conséquences.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-hauntings.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_martha",
@@ -9230,7 +10145,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée; formes à séparer par période.",
       "proposedKit": "Boss de contrat humain; arme et état post-mortem à vérifier.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-hauntings.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_tilla",
@@ -9320,6 +10241,12 @@
         "runtimePlayable": false,
         "coverage": "narrative_bust_only",
         "fullBodyBaseStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-hauntings.png",
+        "row": 3
       }
     },
     {
@@ -9411,6 +10338,12 @@
         "inGameChecked": true,
         "browserReport": "docs/standalone/production-v9/browser-qa.json",
         "browserScope": "gallery_preview_only"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-legacies.png",
+        "row": 0
       }
     },
     {
@@ -9437,6 +10370,12 @@
         "notes": "Refus historique hb_loopty_goopty-ready conservé. Aucune génération V7 de cette identité.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-legacies.png",
+        "row": 1
       }
     },
     {
@@ -9457,7 +10396,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Objectif scénarisé; aucun duel standard.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-legacies.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_deerie",
@@ -9483,6 +10428,12 @@
         "notes": "Refus historique hb_deerie-ready conservé. Aucune génération V7 de cette identité.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-legacies.png",
+        "row": 3
       }
     },
     {
@@ -9503,7 +10454,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-underworld.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_arick_burnz",
@@ -9550,6 +10507,12 @@
           "https://www.youtube.com/watch?v=rRymSi8SmqA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-underworld.png",
+        "row": 1
       }
     },
     {
@@ -9570,7 +10533,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-underworld.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_yogirt",
@@ -9590,7 +10559,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-underworld.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_emberlynn_pinkle",
@@ -9641,6 +10616,12 @@
           "https://media.tenor.com/rCBAYM92lxkAAAAe/helluva-boss-emberlynn-pinkle.png"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-humans.png",
+        "row": 0
       }
     },
     {
@@ -9692,6 +10673,12 @@
           "https://sharkrobot.com/cdn/shop/files/BarbieKendraPin2.png?height=666&v=1777319206"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-humans.png",
+        "row": 1
       }
     },
     {
@@ -9739,6 +10726,12 @@
           "https://www.youtube.com/watch?v=5DV4IIKwqRI"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-humans.png",
+        "row": 2
       }
     },
     {
@@ -9829,6 +10822,12 @@
         "runtimePlayable": false,
         "coverage": "narrative_bust_only",
         "fullBodyBaseStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-humans.png",
+        "row": 3
       }
     },
     {
@@ -9923,6 +10922,12 @@
         "runtimeSelectable": false,
         "primaryIncarnation": "Loo Loo · mascotte S1",
         "sourceIdentityId": "hb_loo_loo"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-rides.png",
+        "row": 0
       }
     },
     {
@@ -9970,6 +10975,12 @@
           "https://www.youtube.com/watch?v=8zyGQquL8VM"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-rides.png",
+        "row": 1
       }
     },
     {
@@ -9998,6 +11009,12 @@
           "https://www.youtube.com/watch?v=rRymSi8SmqA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-rides.png",
+        "row": 2
       }
     },
     {
@@ -10018,7 +11035,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Monture liée à Striker; identité repérée.",
       "proposedKit": "Phase montée indépendante; jamais simple recolor de combattant.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-rides.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_muffy",
@@ -10038,7 +11061,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-nightlife.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_dr_somna",
@@ -10058,7 +11087,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-nightlife.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_vikki",
@@ -10146,6 +11181,12 @@
         "runtimePlayable": false,
         "coverage": "narrative_bust_only",
         "fullBodyBaseStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-nightlife.png",
+        "row": 2
       }
     },
     {
@@ -10247,6 +11288,12 @@
         "runtimeSelectable": false,
         "primaryIncarnation": "Gigi · Queen Bee S1",
         "sourceIdentityId": "hb_gigi"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-secondary-nightlife.png",
+        "row": 3
       }
     },
     {
@@ -10350,6 +11397,12 @@
         "runtimeSelectable": false,
         "primaryIncarnation": "Russ · Queen Bee S1",
         "sourceIdentityId": "hb_russ"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-friends-and-foes.png",
+        "row": 0
       }
     },
     {
@@ -10370,7 +11423,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-friends-and-foes.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_ralphie",
@@ -10390,7 +11449,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Identité repérée.",
       "proposedKit": "Rencontre de contrat; équipement documenté avant combat.",
-      "loreEvidence": "Repérage secondaire; validation primaire requise"
+      "loreEvidence": "Repérage secondaire; validation primaire requise",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-friends-and-foes.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_catfish_monster",
@@ -10410,7 +11475,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-friends-and-foes.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_elder_jaws",
@@ -10430,7 +11501,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-greed-and-ghosts.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_bethany_ghostfucker",
@@ -10477,6 +11554,12 @@
           "https://www.youtube.com/watch?v=5DV4IIKwqRI"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-greed-and-ghosts.png",
+        "row": 1
       }
     },
     {
@@ -10524,6 +11607,12 @@
           "https://www.youtube.com/watch?v=GisSNuVpbkM"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-greed-and-ghosts.png",
+        "row": 2
       }
     },
     {
@@ -10544,7 +11633,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-greed-and-ghosts.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_brennon_ragers",
@@ -10572,6 +11667,12 @@
           "https://www.youtube.com/watch?v=4J0xFUyz1nw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-stars-and-strays.png",
+        "row": 0
       }
     },
     {
@@ -10619,6 +11720,12 @@
           "https://www.youtube.com/watch?v=4J0xFUyz1nw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-stars-and-strays.png",
+        "row": 1
       }
     },
     {
@@ -10647,6 +11754,12 @@
           "https://www.youtube.com/watch?v=lYu1ysDULwA"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-stars-and-strays.png",
+        "row": 2
       }
     },
     {
@@ -10686,6 +11799,12 @@
         "status": "verified_gallery_static",
         "reference": "Motif entier du produit officiel Creator Collection d’Amanda Heard ; incarnation graphique de produit dérivé, non modèle d’épisode.",
         "fullDetailedCombatModelStillMissing": false
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-stars-and-strays.png",
+        "row": 3
       }
     },
     {
@@ -10738,7 +11857,13 @@
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
       },
-      "continuityBeforeStaticV7": "specials"
+      "continuityBeforeStaticV7": "specials",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-targets-a.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_gerardo_velazquez",
@@ -10785,6 +11910,12 @@
           "https://www.youtube.com/watch?v=pngogrW4iC4"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-targets-a.png",
+        "row": 1
       }
     },
     {
@@ -10832,6 +11963,12 @@
           "https://www.youtube.com/watch?v=-1b7uCyONb0"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-targets-a.png",
+        "row": 2
       }
     },
     {
@@ -10860,6 +11997,12 @@
           "https://www.youtube.com/watch?v=52_V04weeC4"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-targets-a.png",
+        "row": 3
       }
     },
     {
@@ -10888,6 +12031,12 @@
           "https://www.youtube.com/watch?v=52_V04weeC4"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-targets-b.png",
+        "row": 0
       }
     },
     {
@@ -10935,6 +12084,12 @@
           "https://www.youtube.com/watch?v=dlThyclyHtw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-targets-b.png",
+        "row": 1
       }
     },
     {
@@ -10982,6 +12137,12 @@
           "https://www.youtube.com/watch?v=dlThyclyHtw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-targets-b.png",
+        "row": 2
       }
     },
     {
@@ -11010,6 +12171,12 @@
           "https://www.youtube.com/watch?v=4obZtz2jEmo"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-targets-b.png",
+        "row": 3
       }
     },
     {
@@ -11038,6 +12205,12 @@
           "https://www.youtube.com/watch?v=LPzQl8gwulw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-locals.png",
+        "row": 0
       }
     },
     {
@@ -11085,6 +12258,12 @@
           "https://www.youtube.com/watch?v=LPzQl8gwulw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-locals.png",
+        "row": 1
       }
     },
     {
@@ -11135,6 +12314,12 @@
         "status": "verified_gallery_static",
         "reference": "HELLUVA SHORTS 11, Barbie’s Bad Day, Vivziepop. Références officielles natives 320 × 180 ; portrait limité aux parties visibles.",
         "fullDetailedCombatModelStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-locals.png",
+        "row": 2
       }
     },
     {
@@ -11185,6 +12370,12 @@
         "status": "verified_gallery_static",
         "reference": "HELLUVA SHORTS 11, Barbie’s Bad Day, Vivziepop. Références officielles natives 320 × 180 ; portrait limité aux parties visibles.",
         "fullDetailedCombatModelStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-locals.png",
+        "row": 3
       }
     },
     {
@@ -11205,7 +12396,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-verosika-crew-a.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_apple",
@@ -11225,7 +12422,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-verosika-crew-a.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_kat",
@@ -11245,7 +12448,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-verosika-crew-a.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_milky",
@@ -11265,7 +12474,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-verosika-crew-a.png",
+        "row": 3
+      }
     },
     {
       "id": "hb_kiki",
@@ -11285,7 +12500,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-verosika-crew-b.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_josh",
@@ -11305,7 +12526,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-verosika-crew-b.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_stolas_family_butler",
@@ -11374,7 +12601,13 @@
         "deliveredImageFiles": 0,
         "retryAfterRefusal": false
       },
-      "currentStaticCoverage": "Premier candidat exclu pour mauvaise identité. Correction fondée sur pin officiel refusée par générateur ; aucune relance après refus. Aucun portrait ni base entière de cette identité livré. Le portrait du grand Mister Butler appartient à une identité distincte."
+      "currentStaticCoverage": "Premier candidat exclu pour mauvaise identité. Correction fondée sur pin officiel refusée par générateur ; aucune relance après refus. Aucun portrait ni base entière de cette identité livré. Le portrait du grand Mister Butler appartient à une identité distincte.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-verosika-crew-b.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_mister_butler",
@@ -11464,6 +12697,12 @@
         "runtimePlayable": false,
         "coverage": "narrative_bust_only",
         "fullBodyBaseStillMissing": true
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-verosika-crew-b.png",
+        "row": 3
       }
     },
     {
@@ -11492,6 +12731,12 @@
           "https://www.youtube.com/watch?v=el_PChGfJN8"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-family-fallout.png",
+        "row": 0
       }
     },
     {
@@ -11539,6 +12784,12 @@
           "https://www.youtube.com/watch?v=el_PChGfJN8"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-family-fallout.png",
+        "row": 1
       }
     },
     {
@@ -11567,6 +12818,12 @@
           "https://www.youtube.com/watch?v=5DV4IIKwqRI"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-family-fallout.png",
+        "row": 2
       }
     },
     {
@@ -11595,6 +12852,12 @@
           "https://www.youtube.com/watch?v=5DV4IIKwqRI"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-family-fallout.png",
+        "row": 3
       }
     },
     {
@@ -11642,6 +12905,12 @@
           "https://www.youtube.com/watch?v=4J0xFUyz1nw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-turning-points.png",
+        "row": 0
       }
     },
     {
@@ -11668,6 +12937,12 @@
         "notes": "Alias de hz_travis, traité par root avec la qualification Hazbin. Aucun dessin HB séparé et aucun double incrément d’identité.",
         "references": [],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-turning-points.png",
+        "row": 1
       }
     },
     {
@@ -11696,6 +12971,12 @@
           "https://www.youtube.com/watch?v=1ZFseYPmkAk"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-turning-points.png",
+        "row": 2
       }
     },
     {
@@ -11724,6 +13005,12 @@
           "https://www.youtube.com/watch?v=kpnwRg268FQ"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-turning-points.png",
+        "row": 3
       }
     },
     {
@@ -11771,6 +13058,12 @@
           "https://www.youtube.com/watch?v=pngogrW4iC4"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-witnesses.png",
+        "row": 0
       }
     },
     {
@@ -11799,6 +13092,12 @@
           "https://www.youtube.com/watch?v=4obZtz2jEmo"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-witnesses.png",
+        "row": 1
       }
     },
     {
@@ -11846,6 +13145,12 @@
           "https://www.youtube.com/watch?v=LPzQl8gwulw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-witnesses.png",
+        "row": 2
       }
     },
     {
@@ -11893,6 +13198,12 @@
           "https://www.youtube.com/watch?v=LPzQl8gwulw"
         ],
         "register": "docs/standalone/production-v7/delivery-register.json"
+      },
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-shorts-witnesses.png",
+        "row": 3
       }
     },
     {
@@ -11913,7 +13224,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-cherub-staff.png",
+        "row": 0
+      }
     },
     {
       "id": "hb_bea_cherub",
@@ -11933,7 +13250,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-cherub-staff.png",
+        "row": 1
+      }
     },
     {
       "id": "hb_beau_cherub",
@@ -11953,7 +13276,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-cherub-staff.png",
+        "row": 2
+      }
     },
     {
       "id": "hb_honey_cherub",
@@ -11973,7 +13302,13 @@
       "validation": "Fiche/asset existant ne signifie pas combattant livré.",
       "loreFacts": "Fiche existante non revalidée scène par scène.",
       "proposedKit": "À définir selon capacités attestées et rôle retenu.",
-      "loreEvidence": "Inventaire du dépôt; validation primaire à faire."
+      "loreEvidence": "Inventaire du dépôt; validation primaire à faire.",
+      "versus": {
+        "selectable": true,
+        "kit": "exhibition",
+        "sheet": "/assets/sprites/helluva/sheets/helluva-cherub-staff.png",
+        "row": 3
+      }
     }
   ],
   "techniques": [
