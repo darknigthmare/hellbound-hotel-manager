@@ -10,6 +10,7 @@ import {
   Play,
   RotateCcw,
   Sparkles,
+  Swords,
 } from 'lucide-react';
 import {
   HOTEL_PROLOGUE,
@@ -185,6 +186,10 @@ export function HotelOpening({
               <Play size={18} fill="currentColor" aria-hidden="true" />
               {titleActionLabel(onboarding)}
             </button>
+            <a className="hotel-opening-action" href="/combat.html">
+              <Swords size={18} aria-hidden="true" />
+              Infernal Versus · Fighting game
+            </a>
             {onboarding.phase === 'complete' && (
               <button
                 type="button"

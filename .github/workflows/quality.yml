@@ -11,7 +11,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
 
     steps:
       - name: Check out repository
@@ -28,6 +28,32 @@ jobs:
 
       - name: Type-check, test and build
         run: npm run qa
+
+      - name: Install isolated browser test driver
+        run: npm install --prefix "$RUNNER_TEMP/versus-browser" --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.62.1
+
+      - name: Exercise both game entry points and the fight setup in Chrome
+        env:
+          NODE_PATH: ${{ runner.temp }}/versus-browser/node_modules
+        run: node scripts/check-versus-distribution.mjs
+
+      - name: Upload browser screenshots
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: infernal-versus-browser
+          path: versus-browser-evidence/
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Downloadable fighting game
+        uses: actions/upload-artifact@v4
+        with:
+          name: infernal-versus-playable
+          path: dist-combat/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
 
       - name: Package verified standalone transfer parts
         id: standalone_transfer
