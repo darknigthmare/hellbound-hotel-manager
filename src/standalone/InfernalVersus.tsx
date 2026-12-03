@@ -14,6 +14,7 @@ import '../styles/theme.css';
 import '../styles/pentagram-arena.css';
 import './infernal-versus.css';
 import './marquee.css';
+import { FighterStance } from './FighterStance';
 import { SelectionSteps, navigateSelectionGrid } from './selection-navigation';
 import { STORY_ROUTES, storyAvailable } from './campaign';
 import { GLOBAL_CAMPAIGN, campaignAvailable } from './campaign-global';
@@ -394,7 +395,8 @@ export function InfernalVersus() {
             {displayedRoster.length === 0 && <p className="iv-empty">{mode === 'story' && playableRoster.length === 0 ? 'Aucune chronique complète avec ces filtres. Élargissez les univers ou les saisons pour retrouver les adversaires nécessaires.' : 'Aucun combattant ne correspond à cette recherche.'}</p>}
           </section>
           <aside className="iv-panel iv-match-card"><p className="iv-eyebrow">{activeSide === 'one' ? 'JOUEUR 1' : mode === 'local' ? 'JOUEUR 2' : 'ADVERSAIRE'}</p>
-            <FighterArt key={selectedId} id={selectedId} outfit={worn?.id} className="iv-selected-portrait" />
+            {worn ? <img className="iv-selected-portrait" src={worn.ready} alt={worn.name} />
+              : <FighterStance key={selectedId} id={selectedId} reducedMotion={save.options.reducedMotion} />}
             <h2>{selected.character.name}</h2><p>{selected.profile.style}</p>
             {selected.kitKind === 'exhibition' && <small>Ce personnage utilise les techniques communes d’exposition.</small>}
             {outfits.length > 0 && <><label>Tenue de {selected.character.name}<select value={worn?.id ?? ''} onChange={event => chooseCostume(event.target.value)}><option value="">Tenue habituelle</option>{outfits.filter(outfit => getContentAccess(save, 'costume', outfit.id, { mode }).selectable).map(outfit => <option key={outfit.id} value={outfit.id}>{outfit.name}</option>)}</select></label>{worn && <small>{worn.appearance}</small>}

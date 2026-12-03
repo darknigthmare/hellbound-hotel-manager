@@ -154,6 +154,7 @@ describe('Infernal Versus application flow', () => {
     expect(screen.queryByRole('button', { name: 'Lancer le combat' })).toBeNull();
     click(/J2 · Blitzø/);
     click(/Charlie Morningstar\s*HAZBIN/);
+    expect(document.querySelector<HTMLElement>('.iv-stance-preview')?.style.backgroundImage).toContain('/movement/');
     click('Choisir l’arène');
     expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Choisissez votre arène' }));
     expect(screen.queryByLabelText('Choix du combattant')).toBeNull();
