@@ -79,6 +79,7 @@ try {
     check(`${label}: locked costume explains its win requirement`, (await page.getByRole('status').innerText()).includes('1 duel'));
     check(`${label}: locked costume is not equipped`, await page.getByRole('combobox', { name: /Tenue de Blitzø/ }).inputValue() === '');
     await capture(page.locator('.iv-match-card'), 'costume-seal');
+    await activate(page.getByRole('button', { name: 'Choisir l’arène', exact: true }));
     const gates = page.getByRole('button', { name: /Portes célestes.*À débloquer/ });
     await activate(gates);
     check(`${label}: locked stage thumbnail loads`, await gates.locator('img').evaluate(image => image.complete && image.naturalWidth > 0));

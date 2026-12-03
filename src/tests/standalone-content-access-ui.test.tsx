@@ -45,6 +45,7 @@ describe('content access from selection to match', () => {
     expect(lucifer.getAttribute('aria-disabled')).toBe('true');
     fireEvent.click(lucifer);
     expect(screen.getByRole('status').textContent).toContain('Terminer la chronique de Charlie');
+    click('Choisir l’arène');
     const gates = screen.getByRole('button', { name: /Portes célestes.*À débloquer/ });
     fireEvent.click(gates);
     expect(screen.getByRole('status').textContent).toContain('5 duels');
@@ -57,6 +58,7 @@ describe('content access from selection to match', () => {
     render(<InfernalVersus />);
     click(/DOJO/);
     click(/Lucifer.*HAZBIN/);
+    click('Choisir l’arène');
     click('Paradis · Portes célestes');
     click('Lancer le combat');
     expect(runtime.last.fighterOne.id).toBe('lucifer');
@@ -66,6 +68,7 @@ describe('content access from selection to match', () => {
     expect(saved().stats.wins).toBe(0);
     click(/VERSUS CPU/);
     expect(screen.getByRole('button', { name: /Lucifer.*HAZBIN.*À débloquer/ }).getAttribute('aria-disabled')).toBe('true');
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last.fighterOne.id).not.toBe('lucifer');
     expect(runtime.last.stage.id).not.toBe('hh-heaven-gates');
@@ -80,6 +83,7 @@ describe('content access from selection to match', () => {
     click(/Blitzø\s*HELLUVA/);
     expect(screen.getByText(/Votre tenue préférée reste enregistrée/)).toBeTruthy();
     expect(screen.getByRole('button', { name: /Bodyguard.*À débloquer/ }).getAttribute('aria-disabled')).toBe('true');
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last.costumeOne).toBeUndefined();
     expect(saved().wardrobe?.one?.hb_blitzo).toBe('hb_blitzo-bodyguard-looloo');
@@ -92,6 +96,7 @@ describe('content access from selection to match', () => {
     render(<InfernalVersus />);
     click(/VERSUS CPU/);
     click(/Blitzø\s*HELLUVA/);
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last.costumeOne).toBe('hb_blitzo-bodyguard-looloo');
   });
@@ -128,6 +133,7 @@ describe('content access from selection to match', () => {
     expect(screen.getByRole('button', { name: /BOSS RUSH/ }).getAttribute('aria-disabled')).toBe('true');
     click(/VERSUS CPU/);
     expect(screen.getByRole('button', { name: /Lucifer.*HAZBIN.*À débloquer/ }).getAttribute('aria-disabled')).toBe('true');
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last.fighterOne.id).toBe('charlie');
   });

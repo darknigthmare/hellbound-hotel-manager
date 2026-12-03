@@ -8,11 +8,13 @@ import { usePentagramCombatSoundtrack } from '../components/usePentagramCombatSo
 import { buildCombatantDefinition } from '../lib/pentagram-fighters';
 import { getPentagramStage, type PentagramStageId } from '../lib/pentagram-stages';
 import type { CombatState } from '../lib/pentagram-combat';
-import { STANDALONE_BOSS_IDS, STANDALONE_FIGHTER_IDS, STANDALONE_ROSTER, STANDALONE_TIMELINE, getStandaloneFighter, getStandalonePortrait } from './roster';
+import { STANDALONE_BOSS_IDS, STANDALONE_FIGHTER_IDS, STANDALONE_ROSTER, STANDALONE_TIMELINE, getStandaloneFighter, getStandalonePortrait, getStandaloneReadyArt } from './roster';
 import { applyMatchResult, buildRun, buildCampaignRun, getAvailableStandaloneStages, getRunEncounter, exportSave, importSave, loadSave, retryRun, saveProgress, MAX_IMPORT_LENGTH, type RunMode, type StandaloneMode, type StandaloneOptions, type StandaloneRun, type StandaloneSave } from './progression';
 import '../styles/theme.css';
 import '../styles/pentagram-arena.css';
 import './infernal-versus.css';
+import './marquee.css';
+import { SelectionSteps, navigateSelectionGrid } from './selection-navigation';
 import { STORY_ROUTES, storyAvailable } from './campaign';
 import { GLOBAL_CAMPAIGN, campaignAvailable } from './campaign-global';
 import { NarrativeArt, RunInterlude } from './RunInterlude';
@@ -22,7 +24,7 @@ import { ReserveGallery } from './ReserveGallery';
 import { contentAccessPresentation, getContentAccess, newlyEarnedContent, type ContentAccess } from './content-access';
 import { ContentSeal } from './ContentSeal';
 
-type Screen = 'home' | 'setup' | 'campaign' | 'interlude' | 'fight' | 'codex' | 'gallery' | 'options';
+type Screen = 'home' | 'setup' | 'stages' | 'campaign' | 'interlude' | 'fight' | 'codex' | 'gallery' | 'options';
 interface Match { id: string; one: string; two: string; mode: StandaloneMode; stageId: PentagramStageId; allowSeasonTwo: boolean; runIndex?: number; costumeOne?: string; costumeTwo?: string }
 const MODES = [
   { id: 'versus', title: 'Duel infernal', label: 'VERSUS CPU', description: 'Choisissez librement les deux combattants et votre arène.', icon: Swords },
@@ -48,6 +50,14 @@ function Portrait({ id, className = '' }: { id: string; className?: string }) {
   return src && !failed
     ? <img className={className} src={src} alt="" loading="lazy" onError={() => setFailed(true)} />
     : <span className={`iv-portrait-fallback ${className}`} aria-hidden="true">{getStandaloneFighter(id)?.character.name.slice(0, 2) ?? '?'}</span>;
+}
+
+function FighterArt({ id, outfit, className }: { id: string; outfit?: string; className?: string }) {
+  const src = getInfernalCostume(id, outfit)?.ready ?? getStandaloneReadyArt(id);
+  const [failedSrc, setFailedSrc] = useState('');
+  return src && src !== failedSrc
+    ? <img className={className} src={src} alt="" onError={() => setFailedSrc(src)} />
+    : <Portrait id={id} key={id} className={className} />;
 }
 
 export function InfernalVersus() {
@@ -104,7 +114,7 @@ export function InfernalVersus() {
 
   useEffect(() => {
     mainRef.current?.scrollTo?.({ top: 0 });
-    if (screen !== 'fight') titleRef.current?.focus();
+    if (screen !== 'fight') titleRef.current?.focus({ preventScroll: true });
   }, [screen]);
 
   const updateSave = useCallback((next: StandaloneSave) => {
@@ -242,6 +252,7 @@ export function InfernalVersus() {
     if (!candidates.some(fighter => fighter.character.id === oneId)) setOneId((candidates[0] ?? eligibleRoster[0]).character.id);
     if (!accessible.some(fighter => fighter.character.id === twoId)) setTwoId((accessible[1] ?? accessible[0]).character.id);
     setSlot('one');
+    setQuery('');
     setMode(nextMode);
     setNotice('');
     setScreen(nextMode === 'campaign' ? 'campaign' : 'setup');
@@ -273,12 +284,21 @@ export function InfernalVersus() {
       setNotice('Sauvegarde vérifiée. Confirmez son import ci-dessous.');
     } catch (error) { setPendingImport(null); setNotice(error instanceof Error ? error.message : 'Sauvegarde incompatible.'); }
   };
+  const chooseStage = () => {
+    setNotice('');
+    setScreen('stages');
+  };
+  const editFighters = () => {
+    setNotice('');
+    setScreen('setup');
+  };
+  const secondLabel = mode === 'local' ? 'J2' : mode === 'training' ? 'Mannequin' : 'CPU';
   const run = save.run;
   const narrativeVisible = !run || canShowNarrative(run);
   const campaignIntroArt = campaignAvailable(eligibleIds, narrativeFilters)
     ? globalCampaignIllustration(GLOBAL_CAMPAIGN.id, GLOBAL_CAMPAIGN.version, 'intro', narrativeFilters) : undefined;
 
-  return <div className="iv-app" data-reduced-motion={save.options.reducedMotion}>
+  return <div className="iv-app" data-screen={screen} data-reduced-motion={save.options.reducedMotion}>
     <a className="iv-skip" href="#infernal-main">Aller au contenu</a>
     <header className="iv-header">
       <button className="iv-brand" onClick={() => setScreen('home')} disabled={screen === 'fight'} aria-label="Hellbound, accueil">
@@ -286,7 +306,7 @@ export function InfernalVersus() {
         <span>HELLBOUND<small>INFERNAL VERSUS</small></span>
       </button>
       {screen !== 'fight' && <nav aria-label="Navigation principale">
-        <button aria-current={screen === 'home' || screen === 'setup' || screen === 'campaign' ? 'page' : undefined} onClick={() => setScreen('home')}><Gamepad2 size={17} /> Jouer</button>
+        <button aria-current={screen === 'home' || screen === 'setup' || screen === 'stages' || screen === 'campaign' ? 'page' : undefined} onClick={() => setScreen('home')}><Gamepad2 size={17} /> Jouer</button>
         <button aria-current={screen === 'codex' ? 'page' : undefined} onClick={() => setScreen('codex')}><BookOpen size={17} /> Combattants</button>
         <button aria-current={screen === 'gallery' ? 'page' : undefined} onClick={() => setScreen('gallery')}><Sparkles size={17} /> Galerie</button>
         <button aria-current={screen === 'options' ? 'page' : undefined} onClick={() => setScreen('options')}><Settings size={17} /> Options</button>
@@ -299,16 +319,17 @@ export function InfernalVersus() {
 
       {screen === 'home' && <>
         <section className="iv-hero">
+          <span className="iv-marquee-lights" aria-hidden="true" />
           <div className="iv-hero-content">
-            <p className="iv-eyebrow"><Sparkles size={15} /> LE RING N’ATTEND PLUS QUE VOUS</p>
-            <h1 ref={titleRef} tabIndex={-1}>Tous les démons<br /><em>ont leurs rivaux.</em></h1>
-            <p className="iv-hero-copy">Les résidents de l’hôtel et les figures de Helluva Boss se retrouvent dans l’arène. Choisissez votre camp. Faites monter la tension.</p>
-            <button className="iv-primary" onClick={() => openSetup('versus')}>Entrer dans l’arène <ArrowRight size={18} /></button>
+            <p className="iv-eyebrow">HAZBIN HOTEL × HELLUVA BOSS</p>
+            <h1 ref={titleRef} tabIndex={-1}>Infernal<br /><em>Versus</em></h1>
+            <p className="iv-hero-copy">Charlie ouvre le bal. Blitzø accepte le contrat. À vous de composer l’affiche du prochain duel.</p>
+            <button className="iv-primary" data-iv-action="versus" onClick={() => openSetup('versus')}>Entrer dans l’arène <ArrowRight size={18} /></button>
             <div className="iv-hero-facts"><span><strong>{STANDALONE_ROSTER.filter(fighter => getContentAccess(save, 'fighter', fighter.character.id).selectable).length}</strong> combattants{save.options.progressionEnabled ? ' disponibles' : ''}</span><span><strong>{availableStages.filter(arena => getContentAccess(save, 'stage', arena.id).selectable).length}</strong> arènes disponibles</span><span><strong>{MODES.filter(item => getContentAccess(save, 'mode', item.id).selectable).length}</strong> modes{save.options.progressionEnabled ? ' disponibles' : ''}</span></div>
           </div>
-          <div className="iv-hero-cast" aria-hidden="true"><Portrait id="charlie" /><Portrait id="hb_blitzo" /><span>LET’S MAKE<br />A SCENE.</span></div>
+          <div className="iv-hero-cast" aria-hidden="true"><FighterArt id="charlie" /><FighterArt id="hb_blitzo" /></div>
         </section>
-        <div className="iv-section-heading"><div><p className="iv-eyebrow">À VOUS DE CHOISIR</p><h2>Votre prochaine confrontation</h2></div><span>Clavier & commandes tactiles</span></div>
+        <div className="iv-section-heading"><div><h2>Modes de jeu</h2></div><span>Clavier & commandes tactiles</span></div>
         <section className="iv-mode-grid" aria-label="Modes de jeu">{MODES.map(item => {
           const access = getContentAccess(save, 'mode', item.id, { mode: item.id });
           return <button className={`iv-mode ${!access.selectable ? 'iv-content-locked' : ''}`} key={item.id} aria-disabled={!access.selectable || undefined} onClick={() => openSetup(item.id)}><item.icon size={24} /><span className="iv-eyebrow">{item.label}</span><strong>{item.title}</strong><p>{item.description}</p>{!access.selectable ? <ContentSeal access={access} /> : <ArrowRight className="iv-mode-arrow" size={18} />}</button>;
@@ -350,27 +371,32 @@ export function InfernalVersus() {
 
       {screen === 'setup' && <>
         <button className="iv-back" onClick={() => setScreen('home')}><ArrowLeft size={16} /> Modes de jeu</button>
-        <div className="iv-section-heading"><div><p className="iv-eyebrow">PRÉPAREZ LA RENCONTRE</p><h1 ref={titleRef} tabIndex={-1}>{modeTitle(mode)}</h1></div><span>Exhibition • 2 manches gagnantes</span></div>
+        <div className="iv-section-heading"><div><p className="iv-eyebrow">{modeTitle(mode)}</p><h1 ref={titleRef} tabIndex={-1}>Choisissez vos combattants</h1></div>
+          {!isRunMode(mode) && <button className="iv-primary" data-iv-action="confirm-fighters" onClick={chooseStage}>Choisir l’arène <ArrowRight size={18} /></button>}
+        </div>
+        {!isRunMode(mode) && <SelectionSteps step="fighters" />}
         <div className="iv-setup-layout">
-          <section className="iv-picker"><div className="iv-filter-row"><label>Univers<select value={franchise} onChange={event => updateFranchise(event.target.value)}><option value="all">Les deux univers</option><option>Hazbin Hotel</option><option>Helluva Boss</option></select></label><label>Contenu<select value={scope} onChange={event => updateFranchise(franchise, event.target.value)}><option value="all">Saisons 1 et 2</option><option value="season_1">Saison 1 uniquement</option></select></label><label>Rechercher<input value={query} onChange={event => setQuery(event.target.value)} placeholder="Nom, style…" /></label></div>
+          <section className="iv-picker"><div className="iv-filter-row"><label>Univers<select value={franchise} onChange={event => updateFranchise(event.target.value)}><option value="all">Les deux univers</option><option>Hazbin Hotel</option><option>Helluva Boss</option></select></label><label>Contenu<select value={scope} onChange={event => updateFranchise(franchise, event.target.value)}><option value="all">Toutes les incarnations</option><option value="season_1">Saison 1 uniquement</option></select></label><label>Rechercher<input value={query} onChange={event => setQuery(event.target.value)} placeholder="Nom, style…" /></label></div>
             <div className="iv-slot-switch" role="group" aria-label="Côté à sélectionner"><button aria-pressed={slot === 'one'} onClick={() => setSlot('one')}>J1 · {selectedOne.character.name}</button>{!isRunMode(mode) && <button aria-pressed={slot === 'two'} onClick={() => setSlot('two')}>{mode === 'local' ? 'J2' : mode === 'training' ? 'Mannequin' : 'CPU'} · {selectedTwo.character.name}</button>}</div>
             {save.options.progressionEnabled && <p className="iv-small">Sceaux de progression actifs. Sélectionnez un sceau pour lire sa condition. Le dojo prête tous les contenus ; les adversaires et lieux imposés par un récit restent disponibles.</p>}
-            <div className="iv-roster-grid" aria-label="Choix du combattant">{displayedRoster.map(fighter => {
+            <div className="iv-roster-grid" role="group" aria-label="Choix du combattant" onKeyDown={navigateSelectionGrid}>{displayedRoster.map(fighter => {
               const access = getContentAccess(save, 'fighter', fighter.character.id, { mode });
               const presentation = contentAccessPresentation(access, fighter.character.name);
-              return <button className={`iv-fighter-tile ${!access.selectable ? 'iv-content-locked' : ''} ${presentation.silhouette ? 'iv-content-silhouette' : ''} ${access.selectable && fighter.character.id === oneId ? 'is-one' : ''} ${access.selectable && !isRunMode(mode) && fighter.character.id === twoId ? 'is-two' : ''}`} key={fighter.character.id} aria-disabled={!access.selectable || undefined} onClick={() => {
+              return <button className={`iv-fighter-tile ${!access.selectable ? 'iv-content-locked' : ''} ${presentation.silhouette ? 'iv-content-silhouette' : ''} ${access.selectable && fighter.character.id === oneId ? 'is-one' : ''} ${access.selectable && !isRunMode(mode) && fighter.character.id === twoId ? 'is-two' : ''}`} key={fighter.character.id} data-franchise={fighter.franchise} data-fighter-id={fighter.character.id} aria-disabled={!access.selectable || undefined} onClick={() => {
                 if (!access.selectable) { explainAccess(access, fighter.character.name); return; }
                 if (slot === 'one' || isRunMode(mode)) setOneId(fighter.character.id); else setTwoId(fighter.character.id);
               }} aria-pressed={access.selectable && fighter.character.id === (slot === 'one' || isRunMode(mode) ? oneId : twoId)}>
                 {presentation.showImage ? <Portrait id={fighter.character.id} /> : <span className="iv-secret-emblem" aria-hidden="true">✦</span>}
+                {access.selectable && (fighter.character.id === oneId || (!isRunMode(mode) && fighter.character.id === twoId)) && <span aria-hidden="true" className="iv-side-tag">{fighter.character.id === oneId ? (!isRunMode(mode) && oneId === twoId ? `J1 / ${secondLabel}` : 'J1') : secondLabel}</span>}
                 <strong>{presentation.name}</strong><small>{fighter.franchise === 'Hazbin Hotel' ? 'HAZBIN' : 'HELLUVA'}</small>{!access.selectable && <ContentSeal access={access} compact />}
               </button>;
             })}</div>
             {displayedRoster.length === 0 && <p className="iv-empty">{mode === 'story' && playableRoster.length === 0 ? 'Aucune chronique complète avec ces filtres. Élargissez les univers ou les saisons pour retrouver les adversaires nécessaires.' : 'Aucun combattant ne correspond à cette recherche.'}</p>}
           </section>
           <aside className="iv-panel iv-match-card"><p className="iv-eyebrow">{activeSide === 'one' ? 'JOUEUR 1' : mode === 'local' ? 'JOUEUR 2' : 'ADVERSAIRE'}</p>
-            {worn ? <img className="iv-selected-portrait" src={worn.ready} alt={worn.name} /> : <Portrait id={selectedId} key={selectedId} className="iv-selected-portrait" />}
+            <FighterArt key={selectedId} id={selectedId} outfit={worn?.id} className="iv-selected-portrait" />
             <h2>{selected.character.name}</h2><p>{selected.profile.style}</p>
+            {selected.kitKind === 'exhibition' && <small>Ce personnage utilise les techniques communes d’exposition.</small>}
             {outfits.length > 0 && <><label>Tenue de {selected.character.name}<select value={worn?.id ?? ''} onChange={event => chooseCostume(event.target.value)}><option value="">Tenue habituelle</option>{outfits.filter(outfit => getContentAccess(save, 'costume', outfit.id, { mode }).selectable).map(outfit => <option key={outfit.id} value={outfit.id}>{outfit.name}</option>)}</select></label>{worn && <small>{worn.appearance}</small>}
               <div className="iv-costume-locks">{outfits.filter(outfit => !getContentAccess(save, 'costume', outfit.id, { mode }).selectable).map(outfit => {
                 const access = getContentAccess(save, 'costume', outfit.id, { mode });
@@ -386,17 +412,35 @@ export function InfernalVersus() {
             {mode === 'training' && <label>Mannequin<select value={trainingGuard ? 'guard' : 'idle'} onChange={event => setTrainingGuard(event.target.value === 'guard')}><option value="idle">Immobile</option><option value="guard">Garde permanente</option></select></label>}
             {mode === 'story' && playableRoster.length > 0 && <p><strong>{STORY_ROUTES[oneId]?.title}</strong></p>}
             {isRunMode(mode) && <p className="iv-small">{mode === 'story' ? 'Trois combats scénarisés. Les filtres conservent les histoires dont tous les adversaires sont disponibles.' : mode === 'tournament' ? 'Le tirage utilise les combattants des filtres sélectionnés. Une défaite vous élimine de la coupe.' : 'Le parcours utilise le filtre d’univers et alterne les arènes.'} {run?.status === 'active' && 'Démarrer remplacera le parcours en cours.'}</p>}
-            <button className="iv-primary" onClick={startMatch} disabled={mode === 'story' && !storyAvailable(oneId, eligibleIds, narrativeFilters)}>{isRunMode(mode) ? 'Démarrer le parcours' : 'Lancer le combat'} <Swords size={18} /></button>
+            {isRunMode(mode) && <button className="iv-primary" onClick={startMatch} disabled={mode === 'story' && !storyAvailable(oneId, eligibleIds, narrativeFilters)}>Démarrer le parcours <Swords size={18} /></button>}
           </aside>
         </div>
-        {!isRunMode(mode) && <section className="iv-stage-section"><div className="iv-section-heading"><h2>Choisissez votre arène</h2><span>{selectedStage.name}</span></div><label className="iv-check"><input type="checkbox" checked={allowSeasonThree} onChange={event => changeOption('allowSeasonThree', event.target.checked)} /> Autoriser les décors et créations de saison 3</label><div className="iv-stage-grid">{availableStages.map(arena => {
+      </>}
+
+      {screen === 'stages' && <section className="iv-stage-section">
+        <button className="iv-back" onClick={editFighters}><ArrowLeft size={16} /> Modifier les combattants</button>
+        <div className="iv-section-heading"><div><p className="iv-eyebrow">{modeTitle(mode)}</p><h1 ref={titleRef} tabIndex={-1}>Choisissez votre arène</h1></div></div>
+        <SelectionSteps step="arena" />
+        <div className="iv-stage-showcase">
+          <div className="iv-versus-bill" role="group" aria-label="Affiche du duel">
+            <figure><FighterArt id={oneId} outfit={visibleCostumeId(oneId, 'one', scope === 'all', mode)} /><figcaption><small>J1</small><strong>{selectedOne.character.name}</strong></figcaption></figure>
+            <b aria-hidden="true">VS</b>
+            <figure><FighterArt id={twoId} outfit={visibleCostumeId(twoId, 'two', scope === 'all', mode)} /><figcaption><small>{secondLabel}</small><strong>{selectedTwo.character.name}</strong></figcaption></figure>
+          </div>
+          <figure className="iv-stage-preview" key={selectedStage.id}>
+            <img src={selectedStage.imagePath} style={{ objectPosition: selectedStage.imagePosition }} alt="" />
+            <figcaption><small>{selectedStage.district}</small><strong>{selectedStage.name}</strong></figcaption>
+          </figure>
+        </div>
+        <div className="iv-stage-actions"><button className="iv-primary" data-iv-action="start-fight" onClick={startMatch}>Lancer le combat <Swords size={18} /></button></div>
+        <label className="iv-check"><input type="checkbox" checked={allowSeasonThree} onChange={event => changeOption('allowSeasonThree', event.target.checked)} /> Autoriser les décors et créations de saison 3</label><div className="iv-stage-grid" role="group" aria-label="Choix de l’arène" onKeyDown={navigateSelectionGrid}>{availableStages.map(arena => {
           const access = getContentAccess(save, 'stage', arena.id, { mode });
           const presentation = contentAccessPresentation(access, arena.name);
-          return <button className={!access.selectable ? 'iv-content-locked' : undefined} key={arena.id} aria-disabled={!access.selectable || undefined} onClick={() => { if (access.selectable) setStageId(arena.id); else explainAccess(access, arena.name); }} aria-pressed={access.selectable && selectedStage.id === arena.id}>
+          return <button className={!access.selectable ? 'iv-content-locked' : undefined} key={arena.id} data-stage-id={arena.id} aria-disabled={!access.selectable || undefined} onClick={() => { if (access.selectable) setStageId(arena.id); else explainAccess(access, arena.name); }} aria-pressed={access.selectable && selectedStage.id === arena.id}>
             {presentation.showImage ? <img src={arena.thumbnailPath} alt="" loading="lazy" /> : <span className="iv-secret-emblem" aria-hidden="true">✦</span>}<span>{presentation.name}</span>{!access.selectable && <ContentSeal access={access} />}
           </button>;
-        })}</div></section>}
-      </>}
+        })}</div>
+      </section>}
 
       {screen === 'interlude' && run && <RunInterlude run={run} allowSeasonTwo={scope === 'all'} titleRef={titleRef} onHome={exitMatch} onFight={() => launchRun(run)} />}
 
@@ -408,12 +452,12 @@ export function InfernalVersus() {
 
       {screen === 'codex' && <>
         <p className="iv-eyebrow">IDENTITÉS & TECHNIQUES</p><h1 ref={titleRef} tabIndex={-1}>Les combattants</h1><p className="iv-lead">{STANDALONE_ROSTER.length} profils sélectionnables. Les techniques, statistiques et confrontations sont des adaptations d’exhibition.</p>
-        <label className="iv-codex-filter">Contenu du carnet<select value={scope} onChange={event => updateFranchise(franchise, event.target.value)}><option value="all">Saisons 1 et 2</option><option value="season_1">Saison 1 uniquement</option></select></label>
+        <label className="iv-codex-filter">Contenu du carnet<select value={scope} onChange={event => updateFranchise(franchise, event.target.value)}><option value="all">Toutes les incarnations</option><option value="season_1">Saison 1 uniquement</option></select></label>
         <NarrativeCollection save={save} allowSeasonTwo={scope === 'all'} />
         <div className="iv-codex-grid">{STANDALONE_ROSTER.filter(fighter => scope === 'all' || fighter.spoiler === 'season_1').map(fighter => <article className="iv-panel iv-dossier" key={fighter.character.id}>
           <Portrait id={fighter.character.id} />
           <div><p className="iv-eyebrow">{fighter.franchise}</p><h2>{fighter.character.name}</h2><p>{fighter.profile.style}</p>
-            <ul><li>{fighter.profile.basicMove}</li><li>{fighter.profile.heavyMove}</li><li>{fighter.profile.specialMove}</li>{fighter.profile.signature && <li>{INFERNAL_SIGNATURES[fighter.profile.signature].name} · signature</li>}<li>Dernier Acte · {INFERNAL_FINISHES[fighter.character.id]?.title}</li></ul>
+            <ul><li>{fighter.profile.basicMove}</li><li>{fighter.profile.heavyMove}</li><li>{fighter.profile.specialMove}</li>{fighter.profile.signature && <li>{INFERNAL_SIGNATURES[fighter.profile.signature].name} · signature</li>}{INFERNAL_FINISHES[fighter.character.id] && <li>Dernier Acte · {INFERNAL_FINISHES[fighter.character.id].title}</li>}</ul>
             <small>{fighter.profile.evidence === 'onscreen' ? 'Gestes inspirés de l’écran' : fighter.profile.evidence === 'motif' ? 'Kit inspiré des motifs du personnage' : 'Kit de simulation, capacités peu documentées'}. Référence : {fighter.source}. {fighter.character.id === 'hb_stolas' && 'Incarnation avant Mastermind.'}</small>
             <StoryDossier fighterId={fighter.character.id} allowSeasonTwo={scope === 'all'} />
           </div>
