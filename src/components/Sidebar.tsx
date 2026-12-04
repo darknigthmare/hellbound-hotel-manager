@@ -57,11 +57,13 @@ interface MenuItem {
 interface MenuSection {
   label: string;
   items: MenuItem[];
+  standaloneFight?: boolean;
 }
 
 const getMenuSections = (helluvaEnabled: boolean): MenuSection[] => [
   {
     label: 'Playable campaign',
+    standaloneFight: true,
     items: [
       { id: 'shift', label: 'Hotel Shift', icon: Gamepad2, badge: 'LIVE' },
       { id: 'arena', label: 'Pentagram Arena', icon: Swords, badge: '2.5D' }
@@ -142,7 +144,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         return;
       }
       if (event.key !== 'Tab' || !sidebarRef.current) return;
-      const focusable = Array.from(sidebarRef.current.querySelectorAll<HTMLButtonElement>('button:not(:disabled)'));
+      const focusable = Array.from(sidebarRef.current.querySelectorAll<HTMLElement>('button:not(:disabled), a[href]'));
       if (focusable.length === 0) return;
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
@@ -208,6 +210,12 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 </button>
               );
             })}
+            {section.standaloneFight && (
+              <a className="sidebar-link-btn" href="/combat.html">
+                <Gamepad2 size={18} aria-hidden="true" />
+                <span>Infernal Versus · Fighting game</span>
+              </a>
+            )}
           </div>
         ))}
       </nav>

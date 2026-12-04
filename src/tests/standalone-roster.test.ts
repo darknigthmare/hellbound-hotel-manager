@@ -4,18 +4,23 @@ import ts from 'typescript';
 import { describe, expect, it } from 'vitest';
 import { HAZBIN_DIRECTORY_PROFILES } from '../data/hazbin-directory';
 import { HELLUVA_CHARACTERS } from '../expansions/helluva-boss/data';
-import { getCharacterSpriteAsset, getCombatSpriteAsset, HAZBIN_SUPPLEMENTAL_ANIMATION_BANKS } from '../lib/character-sprites';
+import { CHARACTER_SPRITES, HELLUVA_CHARACTER_SPRITES, getCharacterSpriteSheet, getCharacterSpriteAsset, getCombatSpriteAsset, HAZBIN_SUPPLEMENTAL_ANIMATION_BANKS } from '../lib/character-sprites';
 import { STANDALONE_BOSS_IDS, STANDALONE_FIGHTER_IDS, STANDALONE_ROSTER, HELLUVA_COMBAT_PROFILES } from '../standalone/roster';
-import { FIGHTER_PROFILES } from '../lib/pentagram-fighters';
+import { getInfernalCostume, costumePose } from '../lib/infernal-appearances';
+import { isReserveCombatAppearance, reserveAssets, reserveSpoilerScope } from '../lib/infernal-reserve';
+import { createCombatState, getCombatMoveInfo, resolveCombatAttack, stepCombat } from '../lib/pentagram-combat';
+import { getCombatAnimationFrame } from '../lib/pentagram-animation';
+import { buildCombatantDefinition, FIGHTER_PROFILES } from '../lib/pentagram-fighters';
 
 const hazbinIds = ['charlie', 'vaggie', 'angeldust', 'alastor', 'husk', 'niffty', 'sirpentious', 'lucifer', 'cherribomb', 'vox', 'valentino', 'velvette', 'adam', 'emily', 'sera', 'lute', 'carmilla', 'rosie', 'zestial', 'zeezi', 'baxter', 'abel', 'hz_mimzy', 'hz_katie_killjoy', 'hz_tom_trench'];
 const helluvaIds = ['hb_blitzo', 'hb_moxxie', 'hb_millie', 'hb_loona', 'hb_stolas', 'hb_striker', 'hb_verosika', 'hb_fizzarolli', 'hb_asmodeus', 'hb_beelzebub', 'hb_crimson', 'hb_andrealphus', 'hb_sallie_may', 'hb_stella', 'hb_mammon', 'hb_vortex', 'hb_glitz', 'hb_glam'];
 
 describe('standalone exhibition roster', () => {
-  it('offers exactly 25 authored Hazbin and 18 explicitly authored Helluva kits', () => {
-    expect(STANDALONE_ROSTER.filter(fighter => fighter.franchise === 'Hazbin Hotel').map(fighter => fighter.character.id).sort()).toEqual([...hazbinIds].sort());
-    expect(STANDALONE_ROSTER.filter(fighter => fighter.franchise === 'Helluva Boss').map(fighter => fighter.character.id).sort()).toEqual([...helluvaIds].sort());
-    expect(new Set(STANDALONE_FIGHTER_IDS).size).toBe(43);
+  it('registers each installed combat atlas row once and keeps individually authored kits', () => {
+    const expectedIds = [...Object.keys(CHARACTER_SPRITES), ...Object.keys(HELLUVA_CHARACTER_SPRITES)];
+    expect([...STANDALONE_FIGHTER_IDS].sort()).toEqual(expectedIds.sort());
+    expect(new Set(STANDALONE_FIGHTER_IDS).size).toBe(STANDALONE_FIGHTER_IDS.length);
+    expect(STANDALONE_FIGHTER_IDS).toEqual(expect.arrayContaining([...hazbinIds, ...helluvaIds]));
     expect(Object.keys(HELLUVA_COMBAT_PROFILES).sort()).toEqual([...helluvaIds].sort());
     for (const fighter of STANDALONE_ROSTER) {
       const source = fighter.franchise === 'Hazbin Hotel'
@@ -79,9 +84,77 @@ describe('standalone exhibition roster', () => {
     expect(getCombatSpriteAsset('not-a-fighter')).toBeUndefined();
   });
 
-  it('keeps support identities, children and simulation originals outside the standalone roster', () => {
-    for (const id of ['hb_octavia', 'hz_keekee', 'hz_fat_nuggets', 'hz_frank_egg_boi', 'sim_applicant_marlow', 'sim_applicant_ember']) expect(STANDALONE_FIGHTER_IDS).not.toContain(id);
-    for (const id of STANDALONE_BOSS_IDS) expect(STANDALONE_FIGHTER_IDS).toContain(id);
+  it('plays every atlas row on both sides through movement, a landed strike and a rendered hit reaction', () => {
+    const neutral = { left: false, right: false, guard: false };
+    const closeIn = { one: { ...neutral, right: true }, two: { ...neutral, left: true } };
+    const released = { one: neutral, two: neutral };
+    for (const [index, left] of STANDALONE_ROSTER.entries()) {
+      const right = STANDALONE_ROSTER[(index + 1) % STANDALONE_ROSTER.length];
+      const one = buildCombatantDefinition(left.character, left.profile);
+      const two = buildCombatantDefinition(right.character, right.profile);
+      let inRange = createCombatState(one, two);
+      for (let second = 0; second < 3; second++) inRange = stepCombat(inRange, closeIn, 1_000, one, two);
+
+      for (const side of ['one', 'two'] as const) {
+        const attackingLeft = side === 'one';
+        const attacker = attackingLeft ? left : right;
+        const defender = attackingLeft ? right : left;
+        const context = attacker.character.id + ' (' + side + ') vs ' + defender.character.id;
+        const attackSprite = getCombatSpriteAsset(attacker.character.id)!;
+        const hitSprite = getCombatSpriteAsset(defender.character.id)!;
+        const move = getCombatMoveInfo(attackingLeft ? one : two, 'light');
+        const started = resolveCombatAttack(inRange, side, 'light', one, two);
+        const contact = stepCombat(started, released, move.startupMs + 1, one, two);
+        expect(attackingLeft ? contact.hpTwo : contact.hpOne, context).toBeLessThan(100);
+        expect(attackingLeft ? contact.hpOne : contact.hpTwo, context).toBe(100);
+        expect(contact.log[0].text, context).toContain(attacker.character.name + ' lands ' + move.name);
+
+        const attackFrame = getCombatAnimationFrame(
+          attackingLeft ? contact.actionOne : contact.actionTwo,
+          attackingLeft ? contact.actionMsOne : contact.actionMsTwo,
+          { animationSetId: attackSprite.animationSetId, actionDurationMs: move.actionMs },
+        );
+        const reaction = getCombatAnimationFrame(
+          attackingLeft ? contact.actionTwo : contact.actionOne,
+          attackingLeft ? contact.actionMsTwo : contact.actionMsOne,
+          { animationSetId: hitSprite.animationSetId, actionDurationMs: move.hitstunMs, hitAttack: 'light' },
+        );
+        expect(attackFrame, context).toMatchObject({ clip: 'light', bank: 'offense', column: 1 });
+        expect(reaction, context).toMatchObject({ clip: 'hit', bank: 'reaction', column: 2 });
+        expect(getCharacterSpriteSheet(attackSprite, attackFrame.bank), context).toBe(attackSprite.animationSheets.offense);
+        expect(getCharacterSpriteSheet(hitSprite, reaction.bank), context).toBe(hitSprite.animationSheets.reaction);
+      }
+    }
+  });
+
+  it('uses the shared exhibition kit for additional cast, preserving identity and chronology', () => {
+    const members = new Map(STANDALONE_ROSTER.map(fighter => [fighter.character.id, fighter]));
+    for (const id of ['hb_octavia', 'hz_keekee', 'hz_fat_nuggets', 'hz_frank_egg_boi', 'hb_vassago']) {
+      const fighter = members.get(id)!;
+      expect(fighter.kitKind).toBe('exhibition');
+      expect(fighter.profile.evidence).toBe('simulation');
+      expect(buildCombatantDefinition(fighter.character, fighter.profile).name).toBe(fighter.character.name);
+    }
+    expect(members.get('hz_roo')?.spoiler).toBe('season_2');
+    expect(members.get('sim_applicant_marlow')?.character.canonStatus).toBe('simulation_au');
+    expect(members.get('sim_applicant_ember')?.character.canonStatus).toBe('simulation_au');
+    expect(members.has('hz_tiffany_titfucker')).toBe(false);
+    for (const id of STANDALONE_BOSS_IDS) expect(members.has(id)).toBe(true);
+  });
+
+  it('resolves each reserve combat appearance for its owner while preserving static frames and spoiler scope', () => {
+    for (const asset of reserveAssets.filter(isReserveCombatAppearance)) {
+      const id = asset.sourceIdentityId!;
+      const outfit = getInfernalCostume(id, asset.id)!;
+      expect(STANDALONE_FIGHTER_IDS).toContain(id);
+      expect(outfit.ready).toBe('/' + asset.export.replace(/^public\//, ''));
+      expect(outfit.spoilerTier).toBe(reserveSpoilerScope(asset));
+      expect(existsSync(resolve(process.cwd(), asset.export))).toBe(true);
+      expect(costumePose(outfit, 'special', null, false)).toBe(outfit.ready);
+    }
+    expect(getInfernalCostume('hz_melissa', 'hz_melissa-model-s1-base')).toBeDefined();
+    expect(getInfernalCostume('hb_vassago', 'hz_melissa-model-s1-base')).toBeUndefined();
+    expect(getInfernalCostume('hz_eve', 'hz_eve-storybook-seated-silhouette')).toBeUndefined();
   });
 
   it('has no runtime import path into hotel persistence or cloud account code', () => {

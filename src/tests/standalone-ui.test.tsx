@@ -148,12 +148,41 @@ describe('Infernal Versus application flow', () => {
     expect(runtime.last!.timeline.spoilerLevel).toBe('season_1');
   });
 
+  it('keeps both sides on the bill when browsing different universes', () => {
+    render(<InfernalVersus />);
+    click(/VERSUS CPU/);
+    fireEvent.change(screen.getByLabelText('Univers'), { target: { value: 'Hazbin Hotel' } });
+    click(/Alastor\s*HAZBIN/);
+    click(/CPU · Blitzø/);
+    fireEvent.change(screen.getByLabelText('Univers'), { target: { value: 'Helluva Boss' } });
+    click(/Millie\s*HELLUVA/);
+    click('Choisir l’arène');
+    expect(screen.getByLabelText('Affiche du duel').textContent).toContain('Alastor');
+    click('Lancer le combat');
+    expect([runtime.last!.fighterOne.id, runtime.last!.fighterTwo.id]).toEqual(['alastor', 'hb_millie']);
+  });
+
   it('supports local mirror matches and counts separate rematches only once each', () => {
     render(<InfernalVersus />);
     click(/2 JOUEURS/);
+    expect(screen.queryByRole('button', { name: 'Lancer le combat' })).toBeNull();
     click(/J2 · Blitzø/);
     click(/Charlie Morningstar\s*HAZBIN/);
+    expect(document.querySelector<HTMLElement>('.iv-stance-preview')?.style.backgroundImage).toContain('/movement/');
+    click('Choisir l’arène');
+    expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Choisissez votre arène' }));
+    expect(screen.queryByLabelText('Choix du combattant')).toBeNull();
+    const bar = screen.getByRole('button', { name: 'Last Call Bar' });
+    bar.focus();
+    fireEvent.keyDown(bar, { key: 'Home' });
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Hazbin Hotel Lobby' }));
+    fireEvent.click(bar);
+    click('Modifier les combattants');
+    expect(screen.getByRole('button', { name: /J2 · Charlie Morningstar/ }).getAttribute('aria-pressed')).toBe('true');
+    click('Choisir l’arène');
+    expect(screen.getByRole('button', { name: 'Last Call Bar' }).getAttribute('aria-pressed')).toBe('true');
     click('Lancer le combat');
+    expect(runtime.last!.stage.id).toBe('hotel-bar');
     expect(runtime.last!.matchMode).toBe('local');
     expect(runtime.last!.fighterOne.id).toBe(runtime.last!.fighterTwo.id);
     click('Fixture win');
@@ -204,6 +233,7 @@ describe('Infernal Versus application flow', () => {
     expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Options & progression' }));
     click('Jouer');
     click(/DOJO/);
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last!.training).toBe(true);
     click('Fixture win');
@@ -357,6 +387,7 @@ describe('guide integration and narrative compatibility', () => {
     expect(screen.queryByRole('heading', { name: 'Mammon' })).toBeNull();
     click('Modes de jeu');
     click(/VERSUS CPU/);
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last!.fighterOne.id).not.toBe('hb_mammon');
     expect(runtime.last!.timeline.spoilerLevel).toBe('season_1');
@@ -407,8 +438,9 @@ describe('guide integration and narrative compatibility', () => {
     fireEvent.change(screen.getByLabelText('Présentation des décors'), { target: { value: 'static' } });
     view.unmount();
     render(<InfernalVersus />);
-    expect(screen.getByText('combattants', { selector: 'span' }).querySelector('strong')?.textContent).toBe('43');
+    expect(screen.getByText('combattants', { selector: 'span' }).querySelector('strong')?.textContent).toBe(String(STANDALONE_FIGHTER_IDS.length));
     click(/VERSUS CPU/);
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last!.stagePresentation).toBe('static');
   });
@@ -435,6 +467,7 @@ describe('guide integration and narrative compatibility', () => {
     localStorage.setItem(STANDALONE_STORAGE_KEY, original);
     const view = render(<InfernalVersus />);
     click(/VERSUS CPU/);
+    click('Choisir l’arène');
     const option = screen.getByLabelText('Autoriser les décors et créations de saison 3') as HTMLInputElement;
     expect(option.checked).toBe(false);
     expect(screen.queryByRole('button', { name: /Australie · Désert S3/ })).toBeNull();
@@ -455,6 +488,7 @@ describe('guide integration and narrative compatibility', () => {
     view.unmount();
     render(<InfernalVersus />);
     click(/VERSUS CPU/);
+    click('Choisir l’arène');
     expect((screen.getByLabelText('Autoriser les décors et créations de saison 3') as HTMLInputElement).checked).toBe(true);
     click(/Australie · Désert S3/);
     click('Lancer le combat');
@@ -474,6 +508,7 @@ describe('guide integration and narrative compatibility', () => {
     click(/Moxxie\s*HELLUVA/);
     expect((screen.getByLabelText('Tenue de Moxxie') as HTMLSelectElement).value).toBe('hb_moxxie-moxxine');
     expect(screen.getByText(/la même illustration reste affichée pendant toutes les actions/)).toBeTruthy();
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last!.costumeOne).toBe('hb_moxxie-moxxine');
   });
@@ -487,6 +522,7 @@ describe('guide integration and narrative compatibility', () => {
     expect(screen.queryByRole('option', { name: 'Moxxine · illustration statique' })).toBeNull();
     expect(screen.queryByRole('img', { name: 'Moxxine · illustration statique' })).toBeNull();
     expect(saved().wardrobe?.one?.hb_moxxie).toBe('hb_moxxie-moxxine');
+    click('Choisir l’arène');
     click('Lancer le combat');
     expect(runtime.last!.costumeOne).toBeUndefined();
     click('Fixture quit');

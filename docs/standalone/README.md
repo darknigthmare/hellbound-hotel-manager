@@ -1,9 +1,31 @@
 # Hellbound — Infernal Versus
 
-Mode combat autonome de Hellbound Hotel Manager. Depuis Pentagram Arena, ouvrez **Infernal Versus**. L’entrée Web directe est `/combat.html`.
+## Jouer depuis l’hôtel ou lancer le jeu de combat seul
+
+Dans le jeu de base, **Infernal Versus** est accessible dès l’écran titre, depuis la navigation de l’hôtel et dans Pentagram Arena. Sur un hébergement commun, l’adresse directe est `/combat.html`. Le paquet autonome ouvre son propre `index.html` à la racine du site. Il utilise la sauvegarde locale `hellbound_infernal_versus_v1`. Les navigateurs isolent cette sauvegarde par origine. L’export et l’import des Options permettent de transférer la progression entre deux hébergements.
+
+En **Versus**, **Duel local** ou **Entraînement**, choisissez les deux combattants et leurs tenues, confirmez la sélection, prévisualisez l’arène, puis lancez le duel. Vous pouvez revenir aux personnages pour changer l’affiche. La campagne, les chroniques et les autres parcours conservent les adversaires ou les lieux prévus par leur scénario ou leur rotation. Le hall de l’hôtel et la réception I.M.P. composent le fond du menu. L’enseigne, les projecteurs et les entrées de Charlie et Blitzø suivent le réglage de réduction des mouvements.
+
+### Registre des combattants au 3 décembre 2026
+
+| Dans la sélection | Nombre | Contenu |
+| --- | ---: | --- |
+| Entrées Hazbin Hotel | 100 | Rangées d’atlas du répertoire, dont Marlow Glass et Ember Vale, créations de la simulation. |
+| Entrées Helluva Boss | 108 | Rangées d’atlas des personnages de la série et des courts répertoriés. |
+| Profils de combat individuels | 45 | Les 43 profils déjà jouables et les deux profils individuels de Marlow et Ember. |
+| Entrées avec le kit commun d’exhibition | 163 | Leur propre rangée de sprites et les techniques communes de la simulation. |
+| Arènes enregistrées | 51 | La saison autorisée et les règles de progression déterminent les décors disponibles. |
+| Apparences statiques de réserve raccordées | 78 | 75 dessins de personnages, soutiens ou ennemis et trois costumes, chacun rattaché à son porteur. |
+| Chroniques individuelles et Derniers Actes personnalisés | 43 | Le roster étendu utilise ces contenus lorsqu’ils existent. |
+
+Les **208 entrées jouables** comprennent les deux incarnations de Travis, chacune avec son identifiant et sa rangée. Tiffany reste dans le répertoire documentaire en attente d’une référence exploitable et d’un sprite. Les filtres d’univers, de saison et de progression déterminent quelles entrées apparaissent. Les apparences de réserve utilisent une illustration fixe pendant les actions du moteur.
+
+Le [plan d’extension](extension-plan.json) détaille chaque chemin d’atlas, chaque indice de rangée (à partir de zéro) et le type de kit dans `roster[].versus`. La sélection courante est décrite dans `meta.currentRuntime`. Les relevés techniques des versions antérieures figurent dans `meta.runtimeHistory`. La comparaison visuelle de chaque pose avec les références des séries reste à effectuer.
+
+Le contrôle **Quality gate** de la PR construit également le classeur `INFERNAL_VERSUS_BIBLE_COMBAT.xlsx` dans l’artifact **infernal-versus-bible**. Il ajoute deux feuilles à la Bible V17, **Accès et sélection** et **Roster en combat**. Le [générateur](build-versus-roster-workbook.py) réutilise le packer du projet et vérifie le contenu exporté et la préservation des 72 feuilles et 81 tableaux historiques. Il se lance aussi avec `python3 docs/standalone/build-versus-roster-workbook.py /chemin/de/sortie`.
 
 <!-- V17_CURRENT_START -->
-## État courant — 27 novembre 2026, production statique V17
+## Historique — 27 novembre 2026, production statique V17
 
 **Quatre accessoires sont intégrés à la galerie ; production, CI, transfert, recette navigateur et Bible V17 sont vérifiés. Drive est mis à jour à l’identique.** Le raccordement des images est publié au commit [`2a7c956`](https://github.com/darknigthmare/hellbound-hotel-manager/commit/2a7c956ceedfb4f3a845af67c621290f7fd41654), dans la [PR nº 8](https://github.com/darknigthmare/hellbound-hotel-manager/pull/8). Les sections historiques ci-dessous concernent leurs versions respectives.
 

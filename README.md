@@ -20,7 +20,11 @@ The application deliberately separates two kinds of information:
 
 ## Infernal Versus standalone
 
-The fighting game opens at `/combat.html` and has its own progression and saves. Its current delivery, artwork counts, Excel bible and validation evidence are indexed in [the standalone documentation](docs/standalone/README.md). The [combat guide and its two extensions](docs/standalone/COMBAT_GUIDES.md) distinguish implemented features from planned taunts, team mechanics, bonus stages and external supporter rights.
+Choose **Infernal Versus · Fighting game** on the hotel title screen or in its navigation, or open `/combat.html` directly. The fighting game has its own progression and saves.
+
+To play only Infernal Versus, download the **infernal-versus-playable** ZIP from a successful **Quality gate** run and extract it. From the folder that contains `index.html`, run `python3 -m http.server 8000 --bind 127.0.0.1` (Windows: `py -m http.server 8000 --bind 127.0.0.1`) and open `http://127.0.0.1:8000/`. The same folder can be served at the root of a static web host. Developers can build it from source with `npm ci` and `npm run build:standalone`; the output is `dist-combat/`.
+
+Its current delivery, artwork counts, Excel bible and validation evidence are indexed in [the standalone documentation](docs/standalone/README.md). The [combat guide and its two extensions](docs/standalone/COMBAT_GUIDES.md) distinguish implemented features from planned taunts, team mechanics, bonus stages and external supporter rights.
 
 ## Requirements and commands
 

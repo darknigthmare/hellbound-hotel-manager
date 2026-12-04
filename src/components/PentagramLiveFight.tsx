@@ -344,7 +344,8 @@ export function PentagramLiveFight({
   ) => {
     if (training) return;
     if (!previousCombat.active || nextCombat.active) return;
-    if (infernalRules && canOfferFinish(nextCombat)) {
+    const winnerId = nextCombat.matchWinner === 'one' ? fighterOne.id : fighterTwo.id;
+    if (infernalRules && INFERNAL_FINISHES[winnerId] && canOfferFinish(nextCombat)) {
       cinematicMsRef.current = 0;
       setAnimationClockMs(0);
       setFightPhase('finish-window');
@@ -355,7 +356,7 @@ export function PentagramLiveFight({
     } else {
       setFightPhase('results');
     }
-  }, [beginCinematic, infernalRules, setFightPhase, training]);
+  }, [beginCinematic, fighterOne.id, fighterTwo.id, infernalRules, setFightPhase, training]);
 
   useEffect(() => {
     if (!training && combat.matchWinner && !reportedMatchRef.current) {

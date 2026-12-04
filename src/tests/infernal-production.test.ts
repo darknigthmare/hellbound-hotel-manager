@@ -27,8 +27,9 @@ describe('Infernal Versus production assets', () => {
       expect(existsSync(join(process.cwd(), 'public', path)), path).toBe(true);
     }
   });
-  it('has an individual finish for every eligible fighter, only after a deciding KO', () => {
-    expect(Object.keys(INFERNAL_FINISHES).sort()).toEqual([...STANDALONE_FIGHTER_IDS].sort());
+  it('keeps individual finishers associated with roster members and limits them to a deciding KO', () => {
+    expect(Object.keys(INFERNAL_FINISHES)).toHaveLength(43);
+    expect(STANDALONE_FIGHTER_IDS).toEqual(expect.arrayContaining(Object.keys(INFERNAL_FINISHES)));
     for (const finish of Object.values(INFERNAL_FINISHES)) {
       if (finish.impactSprite) expect(existsSync(join(process.cwd(), 'public', finish.impactSprite))).toBe(true);
     }
