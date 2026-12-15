@@ -283,3 +283,13 @@ Référence CQC : `darknigthmare/shadow-codec-ops/public/cqc`, head `42279c1c884
 Le classeur V3 compte 29 feuilles ; ses formules sont recalculées et contrôlées indépendamment, et les onze feuilles historiques sont conservées à l’octet. La validation de la bible contrôle la couverture des combattants, les adversaires, arènes, références, quatre slots de moves et trois temps de chaque fin. Les contrôles de données et les revues statiques ne constituent pas une certification visuelle 1:1 en jeu.
 
 La livraison prolonge la [PR nº 8](https://github.com/darknigthmare/hellbound-hotel-manager/pull/8). Les rapports [H](DELIVERY_WAVE_H_2026-11-25.md), [G](DELIVERY_WAVE_G_2026-11-25.md), [F](DELIVERY_WAVE_F_2026-11-24.md), [D](DELIVERY_WAVE_D_2026-11-24.md), [C](DELIVERY_WAVE_C_2026-11-24.md) et des lots antérieurs restent des archives datées. Leurs chiffres ne décrivent pas la version courante.
+
+
+## Audit franchise — 15 décembre 2026
+
+- [Inventaire général](FRANCHISE_COVERAGE_AUDIT_2026-12-15.md)
+- [Variantes, techniques et arènes](FRANCHISE_COVERAGE_VARIANTS_STAGES_2026-12-15.md)
+- [Épisodes, continuité et sources](FRANCHISE_COVERAGE_EPISODES_2026-12-15.md)
+- [Générateur Excel de couverture](build-franchise-coverage-workbook.py) : `python3 docs/standalone/build-franchise-coverage-workbook.py /chemin/de/sortie`.
+
+Le générateur vise 83 feuilles, dont 74 préservées, et neuf onglets d’audit (811 lignes hors en-têtes). Son exécution complète et sa validation Excel restent à effectuer. Les registres historiques ne certifient ni exhaustivité canonique ni fidélité 1:1.
