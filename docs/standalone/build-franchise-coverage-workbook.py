@@ -27,6 +27,7 @@ def main():
     data = []
     def add(name, key, headers, rows):
         rows = [tuple("" if v is None else str(v) for v in row) for row in rows]
+        assert all(len(row) == len(headers) for row in rows), name
         data.append((name, key, headers, rows, [32] * len(headers), 55))
     add("Audit synthèse", "AuditCoverageSummary", ["Indicateur","Valeur","Qualification"], [
         ("Identités",len(plan["roster"]),"Registre documentaire"),
