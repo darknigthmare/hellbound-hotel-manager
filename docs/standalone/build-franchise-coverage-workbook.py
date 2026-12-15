@@ -45,6 +45,20 @@ def main():
     add("Audit techniques","AuditCoverageMoves",["ID","Porteur","Nom","Statut","Preuve"],[(x["id"],x.get("fighter"),x.get("name"),x.get("status"),x.get("evidence")) for x in plan["techniques"]])
     add("Audit parcours","AuditCoverageRoutes",["ID","Titre","Type","Casting","Statut"],[(x["id"],x["title"],x["kind"],x.get("cast"),x.get("status")) for x in plan["campaigns"]])
     add("Audit sources","AuditCoverageSources",["ID","Type","Titre","Date ou chemin","Qualification","URL"],plan["sources"])
+    # Read the supplemental annex as a separate documentary register.
+    specials = (HERE / "FRANCHISE_COVERAGE_SPECIALS_2026-12-15.md").read_text(encoding="utf-8")
+    supplemental = []
+    candidates = []
+    for line in specials.splitlines():
+        if not line.startswith("| "):
+            continue
+        cells = [v.strip() for v in line.strip("|").split("|")]
+        if cells[0].startswith(("HB-SHORT-", "HH-PILOT", "HB-PILOT", "MV-")):
+            supplemental.append(cells if len(cells) == 4 else [cells[0], cells[1], "", cells[2]])
+        elif cells[0] == "Eddie":
+            candidates.append(cells)
+    add("Audit productions spéciales","AuditCoverageSpecials",["ID","Production","Cibles","Statut"],supplemental)
+    add("Audit candidats absents","AuditCoverageCandidates",["Nom","Rapprochement","Action"],candidates)
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -55,7 +69,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 83
+        assert result["finalSheetCount"] == 85
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
