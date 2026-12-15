@@ -1,0 +1,29 @@
+name: Franchise coverage workbook
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - 'docs/standalone/**'
+      - 'art/infernal-versus/production/reserve-assets.json'
+      - '.github/workflows/franchise-coverage.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  workbook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify coverage workbook
+        run: python3 docs/standalone/build-franchise-coverage-workbook.py "$RUNNER_TEMP/franchise-coverage"
+      - name: Upload verified workbook and report
+        uses: actions/upload-artifact@v4
+        with:
+          name: infernal-versus-franchise-coverage
+          path: ${{ runner.temp }}/franchise-coverage/
+          if-no-files-found: error
+          retention-days: 30
