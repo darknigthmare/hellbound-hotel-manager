@@ -1,0 +1,69 @@
+"""Build the coverage edition without rewriting historical worksheet parts."""
+import argparse
+import importlib.util
+import json
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
+import xml.etree.ElementTree as ET
+
+HERE = Path(__file__).resolve().parent
+def load(name):
+    spec = importlib.util.spec_from_file_location(name, HERE / (name + ".py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output_directory", type=Path)
+    out = parser.parse_args().output_directory.resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    plan = json.loads((HERE / "extension-plan.json").read_text(encoding="utf-8"))
+    reserve = json.loads((HERE.parents[1] / "art/infernal-versus/production/reserve-assets.json").read_text(encoding="utf-8"))
+    coverage = json.loads((HERE / "ASSET_COVERAGE.json").read_text(encoding="utf-8"))
+    data = []
+    def add(name, key, headers, rows):
+        rows = [tuple("" if v is None else str(v) for v in row) for row in rows]
+        data.append((name, key, headers, rows, [32] * len(headers), 55))
+    add("Audit synthèse", "AuditCoverageSummary", ["Indicateur","Valeur","Qualification"], [
+        ("Identités",len(plan["roster"]),"Registre documentaire"),
+        ("Sélection",plan["meta"]["currentRuntime"]["fighters"],"Déclaré runtime"),
+        ("Kits génériques",plan["meta"]["currentRuntime"]["sharedExhibitionRows"],"À individualiser"),
+        ("Réserve",len(reserve["assets"]),"Statique ou archive selon fiche"),
+        ("Arènes",plan["meta"]["currentRuntime"]["stages"],"Déclaré runtime"),
+        ("Fidélité 1:1","Non certifiée","Revue visuelle nécessaire")])
+    add("Audit identités","AuditCoverageIdentities",["ID","Nom","Univers","Continuité","Canon","Rôle","Sélection","Kit","Atlas","Rangée","Référence"],[
+        (x["id"],x["name"],x["franchise"],x["continuity"],x["canon"],x["role"],x.get("versus",{}).get("selectable"),x.get("versus",{}).get("kit"),x.get("versus",{}).get("sheet"),x.get("versus",{}).get("row"),x.get("reference")) for x in plan["roster"]])
+    add("Audit réserve","AuditCoverageReserve",["ID","Nom","Type","Statut","Export","Fidélité"],[(x["id"],x["name"],x["kind"],x.get("runtimeStatus"),x.get("export"),x.get("fidelityOneToOneCertified")) for x in reserve["assets"]])
+    add("Audit variantes","AuditCoverageVariants",["ID","Porteur","Nom","Type","Statut","Référence","Reste"],[(x["id"],x["fighter"],x["name"],x["type"],x["status"],x.get("reference"),x.get("currentStaticCoverage",x.get("requirements"))) for x in plan["variants"]])
+    add("Audit arènes historiques","AuditCoverageStages",["ID","Nom","Statut","ID moteur","Asset"],[(x["id"],x["name"],x["status"],x.get("runtimeId"),x.get("asset")) for x in plan["stages"]])
+    add("Audit effets","AuditCoverageEffects",["Porteur","ID","Image","Comportement"],[(x["fighter"],x["id"],x["image"],x["behavior"]) for x in coverage["attackEffects"]])
+    add("Audit techniques","AuditCoverageMoves",["ID","Porteur","Nom","Statut","Preuve"],[(x["id"],x.get("fighter"),x.get("name"),x.get("status"),x.get("evidence")) for x in plan["techniques"]])
+    add("Audit parcours","AuditCoverageRoutes",["ID","Titre","Type","Casting","Statut"],[(x["id"],x["title"],x["kind"],x.get("cast"),x.get("status")) for x in plan["campaigns"]])
+    add("Audit sources","AuditCoverageSources",["ID","Type","Titre","Date ou chemin","Qualification","URL"],plan["sources"])
+    base = load("build-versus-roster-workbook")
+    with TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        subprocess.run([sys.executable,str(HERE / "build-versus-roster-workbook.py"),str(tmp)],check=True)
+        donor = tmp / "audit.xlsx"
+        base.donor(donor,data)
+        target = out / "INFERNAL_VERSUS_BIBLE_COVERAGE.xlsx"
+        report = out / "coverage-workbook-check.json"
+        subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
+        result = json.loads(report.read_text(encoding="utf-8"))
+        assert result["finalSheetCount"] == 83
+        assert result["preservedWorksheetXmlParts"] == 74
+        assert result["addedSheets"] == [x[0] for x in data]
+        with ZipFile(target) as book:
+            ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+            for index, (_,_,headers,rows,_,_) in enumerate(data,75):
+                root = ET.fromstring(book.read(f"xl/worksheets/sheet{index}.xml"))
+                actual = [tuple("".join(c.itertext()) for c in row) for row in root.find(ns+"sheetData")]
+                assert actual == [tuple(headers),*rows], index
+    print(target)
+
+if __name__ == "__main__":
+    main()
