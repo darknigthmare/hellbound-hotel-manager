@@ -1,0 +1,23 @@
+# Annexe 29 — Effets et projectiles : associations historiques
+
+Une association visuelle ne certifie pas une entité projectile indépendante. Vérifier le moteur avant de déclarer une absence.
+
+| Porteur | ID | Image | Comportement déclaré | Contrôle |
+|---|---|---|---|---|
+| cherribomb | cherri-bomb | /assets/vfx/infernal-versus/cherri-bomb.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| hb_moxxie | moxxie-bullet | /assets/vfx/infernal-versus/moxxie-bullet.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| hb_andrealphus | andrealphus-ice | /assets/vfx/infernal-versus/andrealphus-ice.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| vox | vox-electric | /assets/vfx/infernal-versus/vox-electric.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| sirpentious | sirpentious-ray | /assets/vfx/infernal-versus/sirpentious-ray.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| alastor | alastor-shadow | /assets/vfx/infernal-versus/alastor-shadow.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| husk | husk-card | /assets/vfx/infernal-versus/husk-card.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| adam | adam-light | /assets/vfx/infernal-versus/adam-light.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| hb_stolas | stolas-portal | /assets/vfx/infernal-versus/stolas-portal.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| hb_asmodeus | asmodeus-smoke | /assets/vfx/infernal-versus/asmodeus-smoke.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| hb_beelzebub | beelzebub-ribbon | /assets/vfx/infernal-versus/beelzebub-ribbon.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| velvette | velvette-arrow | /assets/vfx/infernal-versus/velvette-arrow.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| valentino | valentino-smoke | /assets/vfx/infernal-versus/valentino-smoke.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| angeldust | moxxie-bullet | /assets/vfx/infernal-versus/moxxie-bullet.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| hb_blitzo | moxxie-bullet | /assets/vfx/infernal-versus/moxxie-bullet.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| hb_striker | moxxie-bullet | /assets/vfx/infernal-versus/moxxie-bullet.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
+| hb_striker | striker-lasso | /assets/vfx/infernal-versus/striker-lasso.webp | Visual overlay of existing attack timing and reach; no independent projectile physics or additional damage. | Vérifier entité, trajectoire, collision, durée et impact selon le type |
