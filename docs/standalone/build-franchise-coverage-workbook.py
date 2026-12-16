@@ -202,6 +202,8 @@ def main():
         if line.startswith("| HH-") or line.startswith("| HB-"):
             legacy_rows.append([v.strip() for v in line.strip("|").split("|")])
     add("Audit continuités historiques","AuditCoverageLegacy",["ID","Production","Continuité","Cibles"],legacy_rows)
+    reference_rows = [(x["id"],x["name"],x["franchise"],x.get("continuity"),x.get("canon"),x.get("reference"),x.get("source"),"Épisode explicite" if re.search(r"\bS\d+\s*E\s*\d+|\bepisode\s*\d+|\bépisode\s*\d+",x.get("reference",""),re.I) else "Référence à préciser") for x in plan["roster"]]
+    add("Audit précision références","AuditCoverageReferencePrecision",["ID","Nom","Univers","Continuité","Canon","Référence","Source","Précision"],reference_rows)
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -212,7 +214,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 107
+        assert result["finalSheetCount"] == 108
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
