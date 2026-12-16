@@ -22,3 +22,26 @@ Liste de recherche proposée à partir des épisodes connus, non revue sur image
 | HB | Moxxie childhood home interior | Exes and Oohs | Pas de mention exacte |
 | HB | Emberlynn bedroom | Mission: Weeaboo-boo | Pas de mention exacte |
 | HB | Antarctica research station | Mission: Antarctica | Pas de mention exacte |
+
+## Rapprochements sémantiques proposés
+
+| Candidat | Arène voisine ou alias potentiel |
+|---|---|
+| Rosie's Emporium | cannibal-town-square |
+| Consent nightclub | aucun rapprochement évident |
+| Valentino film studio | vee-broadcast-studio (lieu distinct à vérifier) |
+| Hotel guest bedroom | hotel-lobby / hotel-bar (pièce distincte) |
+| Heaven zoo | heaven-court / hh-heaven-gates (lieu distinct) |
+| Lucifer residence | aucun rapprochement évident |
+| Blitzø apartment | blitz-sinsmas-dream-s2 (vision, non équivalent) |
+| Stolas bedroom | stolas-palace (pièce distincte) |
+| Harvest Moon Festival arena | wrath-ranch (festival à distinguer) |
+| Loo Loo Land funhouse | looloo-land (sous-zone) |
+| Loopty Goopty laboratory | aucun rapprochement évident |
+| Camp lake | unhappy-campers-boathouse-s2 (extérieur distinct) |
+| Hollywood television studio | seeing-stars-overlook (lieu distinct) |
+| Human hospital | sloth-hospital (autre lieu) |
+| Greed city streets | aucun rapprochement évident |
+| Moxxie childhood home interior | crimson-mansion / crimson-dining-room-s2 (doublon possible) |
+| Emberlynn bedroom | aucun rapprochement évident |
+| Antarctica research station | aucun rapprochement évident |
