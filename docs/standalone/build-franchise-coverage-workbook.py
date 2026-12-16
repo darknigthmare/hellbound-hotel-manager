@@ -252,6 +252,8 @@ def main():
     add("Production équipements","AuditCoverageEquipmentProduction",["ID","Nom","Type","Cadrage","Statut","Contrôle"],[(x["id"],x["name"],x["kind"],x.get("frameCoverage"),x.get("runtimeStatus"),"Échelle; articulations; collision; phases" if x["kind"]=="machine" else "Trajectoire; collision; impact; disparition" if x["kind"]=="projectile" else "Pivot; porteur; pose; collision si applicable") for x in reserve["assets"] if x["kind"] in ("machine","projectile","prop")])
     add("Production projectiles","AuditCoverageProjectileProduction",["Porteur","ID","Image","Attaques","Comportement","Partage","Contrôle"],[(x["fighter"],x["id"],x["image"],", ".join(x["attacks"]),x["behavior"],sum(y["image"]==x["image"] for y in coverage["attackEffects"]),"Entité; trajectoire; collision; durée; impact selon type") for x in coverage["attackEffects"]])
     add("Production poses individuelles","AuditCoverageIndividualPoseGaps",["ID","Personnage","Pose non déclarée","Banque potentielle"],[(x["id"],x["name"],k,x.get("animationBanks",{}).get({"ready":"movement","guard":"reaction","lightContact":"offense","hit":"reaction"}[k])) for x in coverage["fighters"] for k in ("ready","guard","lightContact","hit") if not x.get("individual",{}).get(k)])
+    add("Production illustrations récit","AuditCoverageStoryIllustrationGaps",["ID","Personnage","Illustration non déclarée"],[(x["id"],x["name"],k) for x in coverage["fighters"] for k in ("intro","rival","ending") if not x.get("story",{}).get(k)])
+    add("Production poses finishers","AuditCoverageFinisherPoseGaps",["ID","Personnage","Pose dédiée","Accessoire séparé"],[(x["id"],x["name"],x.get("finisherKeyPose"),x.get("separatedFinishProp")) for x in coverage["fighters"] if not x.get("finisherKeyPose")])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -262,7 +264,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 125
+        assert result["finalSheetCount"] == 127
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
