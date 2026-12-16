@@ -93,6 +93,15 @@ def main():
         stage_rows.append((ident,name,match["id"] if match else "", "Rapproché" if match else "Déclaré moteur, fiche historique absente"))
     add("Audit arènes moteur","AuditCoverageRuntimeStages",["ID moteur","Nom","ID historique","Statut"],stage_rows)
     add("Audit arènes non raccordées","AuditCoverageUnmappedStages",["ID","Nom","Statut","Asset"],[(x["id"],x["name"],x["status"],x.get("asset")) for x in plan["stages"] if x["id"] not in matched])
+    equipment = (HERE / "FRANCHISE_COVERAGE_EQUIPMENT_2026-12-16.md").read_text(encoding="utf-8")
+    targets = []
+    for line in equipment.splitlines():
+        if line.startswith("| "):
+            cells = [v.strip() for v in line.strip("|").split("|")]
+            if cells[0].startswith(("VEH-", "MNT-", "MEC-", "WPN-")):
+                targets.append(cells)
+    add("Audit équipements présents","AuditCoverageEquipment",["ID","Nom","Type","Statut","Export"],[(x["id"],x["name"],x["kind"],x["runtimeStatus"],x["export"]) for x in reserve["assets"] if x["kind"] in ("machine","projectile","prop")])
+    add("Audit véhicules et arsenal","AuditCoverageEquipmentTargets",["ID","Nom","Source indicative","Type","État"],targets)
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -103,7 +112,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 90
+        assert result["finalSheetCount"] == 92
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
