@@ -141,6 +141,7 @@ def main():
         ("hb_glitz","Fallback poses clés","P1"),
         ("hb_glam","Fallback poses clés et attaque individuelle non déclarée","P1"),
         ("carmilla","Costume cheveux lâchés : crouch non déclaré","P1")])
+    add("Audit kits à individualiser","AuditCoverageKitBacklog",["ID","Nom","Univers","Importance","Rôle","Kit proposé","Priorité proposée"],[(x["id"],x["name"],x["franchise"],x["tier"],x["role"],x.get("proposedKit"),"P1" if x["tier"]=="Secondaire" else "P2") for x in plan["roster"] if x.get("versus",{}).get("kit")=="exhibition"])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -151,7 +152,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 98
+        assert result["finalSheetCount"] == 99
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
