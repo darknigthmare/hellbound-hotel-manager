@@ -233,6 +233,7 @@ def main():
             members = [x for x in plan["roster"] if x["franchise"]==e["franchise"] and re.search(pattern,x.get("reference",""),re.I)]
         episode_rows.append((e["id"],e["title"],len(members),", ".join(x["id"] for x in members),", ".join(x["name"] for x in members)))
     add("Audit casting épisodes","AuditCoverageEpisodeCast",["ID","Épisode","Nombre","Identités","Noms"],episode_rows)
+    add("Audit variantes à produire","AuditCoverageVariantBacklog",["ID","Personnage","Variante","Type","Référence","Exigences","Priorité"],[(x["id"],x["fighter"],x["name"],x["type"],x.get("reference"),x.get("requirements"),x.get("priority")) for x in plan["variants"] if x["status"]=="À produire"])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -243,7 +244,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 114
+        assert result["finalSheetCount"] == 115
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
