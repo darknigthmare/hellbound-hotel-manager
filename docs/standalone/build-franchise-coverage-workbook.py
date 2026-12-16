@@ -196,6 +196,12 @@ def main():
             image_rows.append((path,0,0,"En-tête PNG invalide"))
     add("Audit dimensions atlas","AuditCoverageAtlasDimensions",["Chemin","Largeur","Hauteur","Contrôle"],image_rows)
     print("Physical asset audit: invalid atlas headers =",sum(row[3]!="En-tête PNG valide" for row in image_rows))
+    legacy_doc = (HERE / "FRANCHISE_COVERAGE_LEGACY_2026-12-16.md").read_text(encoding="utf-8")
+    legacy_rows = []
+    for line in legacy_doc.splitlines():
+        if line.startswith("| HH-") or line.startswith("| HB-"):
+            legacy_rows.append([v.strip() for v in line.strip("|").split("|")])
+    add("Audit continuités historiques","AuditCoverageLegacy",["ID","Production","Continuité","Cibles"],legacy_rows)
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -206,7 +212,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 106
+        assert result["finalSheetCount"] == 107
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
