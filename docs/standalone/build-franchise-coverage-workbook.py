@@ -123,6 +123,24 @@ def main():
     add("Audit factions ennemies","AuditCoverageFactions",["Groupe","ID","Nom","Kit","Cibles"],faction_rows)
     add("Audit ennemis réserve","AuditCoverageEnemyReserve",["ID","Nom","Type","Statut","Identité","Export"],[(x["id"],x["name"],x["kind"],x["runtimeStatus"],x.get("sourceIdentityId",""),x.get("export","")) for x in reserve["assets"] if x["kind"] in ("enemy_base","support_base")])
     add("Audit incarnations livrées","AuditCoverageIncarnations",["ID","Nom","Asset","Continuité","Statut","Cycles","Fidélité certifiée","Export"],[(x["id"],x["name"],a["assetId"],a.get("continuity"),a.get("runtimeStatus"),a.get("animationCycles"),"Oui" if a.get("fidelityOneToOneCertified") else "Non",a.get("export")) for x in plan["roster"] for a in x.get("staticIncarnations",[])])
+    wardrobe_doc = (HERE / "FRANCHISE_COVERAGE_WARDROBE_2026-12-16.md").read_text(encoding="utf-8")
+    wardrobe_rows = []
+    for line in wardrobe_doc.splitlines():
+        if line.startswith("| "):
+            cells = [v.strip() for v in line.strip("|").split("|")]
+            if cells[0] != "Identité":
+                wardrobe_rows.append((*cells, "Identité présente" if cells[0] in roster else "Identité à vérifier"))
+    assert len(wardrobe_rows) == len({(x[0],x[1]) for x in wardrobe_rows})
+    add("Audit garde robe moteur","AuditCoverageWardrobe",["ID","Costume","Couverture","Origine","Rapprochement"],wardrobe_rows)
+    add("Audit lacunes poses","AuditCoveragePoseGaps",["ID","Lacune","Priorité proposée"],[
+        ("hb_stella","Portrait historique de remplacement","P0"),
+        ("hz_katie_killjoy","Fallback poses clés","P1"),
+        ("hz_tom_trench","Fallback poses clés","P1"),
+        ("hb_mammon","Fallback poses clés","P1"),
+        ("hb_vortex","Fallback poses clés","P1"),
+        ("hb_glitz","Fallback poses clés","P1"),
+        ("hb_glam","Fallback poses clés et attaque individuelle non déclarée","P1"),
+        ("carmilla","Costume cheveux lâchés : crouch non déclaré","P1")])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -133,7 +151,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 96
+        assert result["finalSheetCount"] == 98
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
