@@ -170,6 +170,16 @@ def main():
             missing_files.append((path,status,size))
     add("Audit fichiers manquants","AuditCoverageMissingFiles",["Chemin","Statut","Octets"],missing_files)
     print("Physical asset audit: missing or empty paths =", len(missing_files))
+    import hashlib
+    by_hash = {}
+    for path in sorted({row[0] for row in atlas_rows} | {row[2] for row in animation_paths} | {x["export"].removeprefix("public/") for x in reserve["assets"]}):
+        p = HERE.parents[1] / "public" / path.lstrip("/")
+        if p.is_file():
+            digest = hashlib.sha256(p.read_bytes()).hexdigest()
+            by_hash.setdefault(digest, []).append(path)
+    duplicates = [(digest,len(paths),path) for digest,paths in sorted(by_hash.items()) if len(paths)>1 for path in paths]
+    add("Audit doublons binaires","AuditCoverageBinaryDuplicates",["SHA256","Nombre de chemins","Chemin"],duplicates)
+    print("Physical asset audit: identical-content groups =",sum(len(paths)>1 for paths in by_hash.values()))
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -180,7 +190,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 104
+        assert result["finalSheetCount"] == 105
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
