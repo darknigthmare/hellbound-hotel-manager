@@ -180,6 +180,22 @@ def main():
     duplicates = [(digest,len(paths),path) for digest,paths in sorted(by_hash.items()) if len(paths)>1 for path in paths]
     add("Audit doublons binaires","AuditCoverageBinaryDuplicates",["SHA256","Nombre de chemins","Chemin"],duplicates)
     print("Physical asset audit: identical-content groups =",sum(len(paths)>1 for paths in by_hash.values()))
+    import struct
+    image_rows = []
+    for path in sorted({row[0] for row in atlas_rows} | {row[2] for row in animation_paths}):
+        p = HERE.parents[1] / "public" / path.lstrip("/")
+        if not p.is_file():
+            image_rows.append((path,0,0,"Absent"))
+            continue
+        with p.open("rb") as stream:
+            header = stream.read(24)
+        if len(header)==24 and header[:8]==b"\\x89PNG\\r\\n\\x1a\\n" and header[12:16]==b"IHDR":
+            w,h = struct.unpack(">II",header[16:24])
+            image_rows.append((path,w,h,"En-tête PNG valide" if w and h else "Dimensions invalides"))
+        else:
+            image_rows.append((path,0,0,"En-tête PNG invalide"))
+    add("Audit dimensions atlas","AuditCoverageAtlasDimensions",["Chemin","Largeur","Hauteur","Contrôle"],image_rows)
+    print("Physical asset audit: invalid atlas headers =",sum(row[3]!="En-tête PNG valide" for row in image_rows))
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -190,7 +206,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 105
+        assert result["finalSheetCount"] == 106
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
