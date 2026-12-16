@@ -214,6 +214,14 @@ def main():
         members = [x for x in special_identities if row[1].casefold() in x.get("reference","").casefold()]
         short_rows.append((row[0],row[1],len(members),"; ".join(x["id"] for x in members),row[2],"Casting incomplet à vérifier"))
     add("Audit couverture des courts","AuditCoverageShortCoverage",["ID","Production","Identités spécifiques","IDs","Cibles","Statut"],short_rows)
+    campaign_rows = []
+    campaign_members = set()
+    for x in plan["campaigns"]:
+        members = [v.strip() for v in x.get("cast","").split(",") if v.strip() in roster]
+        campaign_members.update(members)
+        campaign_rows.append((x["id"],x["title"],x["kind"],x["status"],len(members),", ".join(members),x.get("acceptance")))
+    add("Audit casting campagnes","AuditCoverageCampaignCast",["ID","Titre","Type","Statut","Identités liées","Casting","Acceptation"],campaign_rows)
+    add("Audit casting non raccordé","AuditCoverageUnlinkedCast",["ID","Nom","Univers","Rôle"],[(x["id"],x["name"],x["franchise"],x["role"]) for x in plan["roster"] if x["id"] not in campaign_members])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -224,7 +232,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 111
+        assert result["finalSheetCount"] == 113
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
