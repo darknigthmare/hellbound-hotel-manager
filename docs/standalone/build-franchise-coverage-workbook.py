@@ -255,6 +255,8 @@ def main():
     add("Production illustrations récit","AuditCoverageStoryIllustrationGaps",["ID","Personnage","Illustration non déclarée"],[(x["id"],x["name"],k) for x in coverage["fighters"] for k in ("intro","rival","ending") if not x.get("story",{}).get(k)])
     add("Production poses finishers","AuditCoverageFinisherPoseGaps",["ID","Personnage","Pose dédiée","Accessoire séparé"],[(x["id"],x["name"],x.get("finisherKeyPose"),x.get("separatedFinishProp")) for x in coverage["fighters"] if not x.get("finisherKeyPose")])
     add("Audit lieux candidats","AuditCoverageLocationCandidates",["Lieu","Arène voisine ou alias potentiel"],[["Rosie's Emporium","cannibal-town-square"],["Consent nightclub","aucun rapprochement évident"],["Valentino film studio","vee-broadcast-studio (lieu distinct à vérifier)"],["Hotel guest bedroom","hotel-lobby / hotel-bar (pièce distincte)"],["Heaven zoo","heaven-court / hh-heaven-gates (lieu distinct)"],["Lucifer residence","aucun rapprochement évident"],["Blitzø apartment","blitz-sinsmas-dream-s2 (vision, non équivalent)"],["Stolas bedroom","stolas-palace (pièce distincte)"],["Harvest Moon Festival arena","wrath-ranch (festival à distinguer)"],["Loo Loo Land funhouse","looloo-land (sous-zone)"],["Loopty Goopty laboratory","aucun rapprochement évident"],["Camp lake","unhappy-campers-boathouse-s2 (extérieur distinct)"],["Hollywood television studio","seeing-stars-overlook (lieu distinct)"],["Human hospital","sloth-hospital (autre lieu)"],["Greed city streets","aucun rapprochement évident"],["Moxxie childhood home interior","crimson-mansion / crimson-dining-room-s2 (doublon possible)"],["Emberlynn bedroom","aucun rapprochement évident"],["Antarctica research station","aucun rapprochement évident"]])
+    creature_ids = {"hz_razzle","hz_dazzle","hz_keekee","hz_fat_nuggets","hz_shok_wav","hz_egg_boiz","hb_loo_loo","hb_bombproof","hb_catfish_monster","hb_elder_jaws"}
+    add("Audit créatures montures","AuditCoverageCreatureMounts",["ID","Nom","Kit","Asset","Variantes déclarées"],[(x["id"],x["name"],x.get("versus",{}).get("kit"),x.get("asset"),"; ".join(v["name"]+" ("+v["status"]+")" for v in plan["variants"] if v["fighter"]==x["id"])) for x in plan["roster"] if x["id"] in creature_ids])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -265,7 +267,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 128
+        assert result["finalSheetCount"] == 129
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
