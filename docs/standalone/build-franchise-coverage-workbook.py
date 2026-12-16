@@ -142,6 +142,14 @@ def main():
         ("hb_glam","Fallback poses clés et attaque individuelle non déclarée","P1"),
         ("carmilla","Costume cheveux lâchés : crouch non déclaré","P1")])
     add("Audit kits à individualiser","AuditCoverageKitBacklog",["ID","Nom","Univers","Importance","Rôle","Kit proposé","Priorité proposée"],[(x["id"],x["name"],x["franchise"],x["tier"],x["role"],x.get("proposedKit"),"P1" if x["tier"]=="Secondaire" else "P2") for x in plan["roster"] if x.get("versus",{}).get("kit")=="exhibition"])
+    atlas_rows = [(x["versus"]["sheet"],x["versus"]["row"],x["id"],x["name"],x["versus"]["kit"]) for x in plan["roster"] if x.get("versus",{}).get("selectable")]
+    assert len(atlas_rows) == len({(x[0],x[1]) for x in atlas_rows})
+    add("Audit atlas et rangées","AuditCoverageAtlases",["Atlas","Rangée","ID","Nom","Kit"],atlas_rows)
+    physical = []
+    for x in sorted({row[0] for row in atlas_rows}):
+        p = HERE.parents[1] / "public" / x.lstrip("/")
+        physical.append((x,"Présent" if p.is_file() else "Absent",p.stat().st_size if p.is_file() else 0))
+    add("Audit fichiers atlas","AuditCoverageAtlasFiles",["Chemin","Présence physique","Octets"],physical)
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -152,7 +160,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 99
+        assert result["finalSheetCount"] == 101
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
