@@ -59,6 +59,21 @@ def main():
             candidates.append(cells)
     add("Audit productions spéciales","AuditCoverageSpecials",["ID","Production","Cibles","Statut"],supplemental)
     add("Audit candidats absents","AuditCoverageCandidates",["Nom","Rapprochement","Action"],candidates)
+    links = {}
+    for asset in reserve["assets"]:
+        if asset.get("sourceIdentityId"):
+            links.setdefault(asset["sourceIdentityId"], []).append(asset)
+    add("Audit liens identités","AuditCoverageIdentityLinks",["ID","Nom","Univers","Kit","Réserves liées","IDs réserve"],[
+        (x["id"],x["name"],x["franchise"],x.get("versus",{}).get("kit"),len(links.get(x["id"],[])),"; ".join(a["id"] for a in links.get(x["id"],[]))) for x in plan["roster"]])
+    add("Audit banques animation","AuditCoverageAnimationBanks",["ID","Nom","Univers","Banque","Chemin déclaré","Rangée","Qualification"],[
+        (x["id"],x["name"],x["franchise"],bank,
+         x["versus"]["sheet"] if bank=="base" else "/assets/sprites/"+("hazbin" if x["franchise"]=="Hazbin Hotel" else "helluva")+"/animation/v1/"+bank+"/"+Path(x["versus"]["sheet"]).stem+"-"+bank+".png",
+         x["versus"]["row"],"Contrat de chemin, poses non inspectées")
+        for x in plan["roster"] if x.get("versus",{}).get("selectable")
+        for bank in ("base","movement","offense","reaction","taunt","jump","crouch","recoil")])
+    add("Audit cinématiques","AuditCoverageCinematics",["ID","Nom","Univers","Type","Qualification"],[
+        (x["id"],x["name"],x["franchise"],kind,"Fallback atlas principal" if x["franchise"]=="Helluva Boss" else "Banque déclarée, poses non inspectées")
+        for x in plan["roster"] if x.get("versus",{}).get("selectable") for kind in ("intro","victory","draw")])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -69,7 +84,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 85
+        assert result["finalSheetCount"] == 88
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
