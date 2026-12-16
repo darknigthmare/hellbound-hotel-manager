@@ -150,6 +150,19 @@ def main():
         p = HERE.parents[1] / "public" / x.lstrip("/")
         physical.append((x,"Présent" if p.is_file() else "Absent",p.stat().st_size if p.is_file() else 0))
     add("Audit fichiers atlas","AuditCoverageAtlasFiles",["Chemin","Présence physique","Octets"],physical)
+    animation_paths = set()
+    for x in plan["roster"]:
+        if not x.get("versus",{}).get("selectable"):
+            continue
+        collection = "hazbin" if x["franchise"] == "Hazbin Hotel" else "helluva"
+        stem = Path(x["versus"]["sheet"]).stem
+        for bank in ("movement","offense","reaction","taunt","jump","crouch","recoil"):
+            animation_paths.add((collection,bank,f"/assets/sprites/{collection}/animation/v1/{bank}/{stem}-{bank}.png"))
+    def physical_row(path):
+        p = HERE.parents[1] / "public" / path.lstrip("/")
+        return ("Présent" if p.is_file() else "Absent",p.stat().st_size if p.is_file() else 0)
+    add("Audit fichiers animation","AuditCoverageAnimationFiles",["Collection","Banque","Chemin","Présence","Octets"],[(collection,bank,path,*physical_row(path)) for collection,bank,path in sorted(animation_paths)])
+    add("Audit fichiers réserve","AuditCoverageReserveFiles",["ID","Type","Export","Présence","Octets"],[(x["id"],x["kind"],x["export"],*physical_row(x["export"].removeprefix("public/"))) for x in reserve["assets"]])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -160,7 +173,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 101
+        assert result["finalSheetCount"] == 103
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
