@@ -74,6 +74,25 @@ def main():
     add("Audit cinématiques","AuditCoverageCinematics",["ID","Nom","Univers","Type","Qualification"],[
         (x["id"],x["name"],x["franchise"],kind,"Fallback atlas principal" if x["franchise"]=="Helluva Boss" else "Banque déclarée, poses non inspectées")
         for x in plan["roster"] if x.get("versus",{}).get("selectable") for kind in ("intro","victory","draw")])
+    import re
+    source = (HERE.parents[1] / "src/lib/pentagram-stages.ts").read_text(encoding="utf-8")
+    pattern = r"""^\s{2,4}id: (['"])(.*?)\1,\s*\n(?:\s*spoilerTier: ['"][^'"]+['"],\s*\n)?\s*name: (['"])(.*?)\3,"""
+    stages = [(m[1],m[3]) for m in re.findall(pattern,source,re.M)]
+    assert len(stages) == len({x[0] for x in stages}) == plan["meta"]["currentRuntime"]["stages"]
+    aliases = {"spring-broken-beach":"human-beach","vox-office-s2":"vox-tower","sinsmas-frozen-pavilion":"hb-ice-palace","australia-desert-s3":"hb-australia","auction-glass-hall-s3":"hb-auction"}
+    historical = {x["id"]:x for x in plan["stages"]}
+    stage_rows = []
+    matched = set()
+    for ident,name in stages:
+        match = next((x for x in plan["stages"] if x.get("runtimeId")==ident or x["id"]==ident),None)
+        if not match and ident in aliases:
+            match = historical[aliases[ident]]
+            assert ident in match["asset"]
+        if match:
+            matched.add(match["id"])
+        stage_rows.append((ident,name,match["id"] if match else "", "Rapproché" if match else "Déclaré moteur, fiche historique absente"))
+    add("Audit arènes moteur","AuditCoverageRuntimeStages",["ID moteur","Nom","ID historique","Statut"],stage_rows)
+    add("Audit arènes non raccordées","AuditCoverageUnmappedStages",["ID","Nom","Statut","Asset"],[(x["id"],x["name"],x["status"],x.get("asset")) for x in plan["stages"] if x["id"] not in matched])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -84,7 +103,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 88
+        assert result["finalSheetCount"] == 90
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
