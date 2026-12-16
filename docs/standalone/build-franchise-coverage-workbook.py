@@ -238,6 +238,14 @@ def main():
     add("Audit techniques moteur","AuditCoverageTechniqueRuntime",["ID","Personnage","Technique","Slot","Statut","Runtime","Portée","Durée ms","Action"],[(x["id"],x["fighter"],x["name"],x.get("slot"),x.get("status"),x.get("runtime"),x.get("reach"),x.get("durationMs"),x.get("next")) for x in plan["techniques"]])
     documented_fighters = {x["fighter"] for x in plan["techniques"]}
     add("Audit movesets non documentés","AuditCoverageMoveDocGaps",["ID","Nom","Univers","Kit","Rôle","Proposition"],[(x["id"],x["name"],x["franchise"],x["versus"]["kit"],x.get("role"),x.get("proposedKit")) for x in plan["roster"] if x.get("versus",{}).get("selectable") and x["id"] not in documented_fighters])
+    external_doc = (HERE / "FRANCHISE_COVERAGE_EXTERNAL_CANDIDATES_2026-12-16.md").read_text(encoding="utf-8")
+    external_rows = []
+    for line in external_doc.splitlines():
+        if line.startswith("| "):
+            cells = [v.strip() for v in line.strip("|").split("|")]
+            if cells[0] != "Candidat":
+                external_rows.append((*cells,"Présent" if cells[1] else "Alias à vérifier" if cells[2] else "Candidat absent"))
+    add("Audit candidats externes","AuditCoverageExternalCandidates",["Candidat","ID exact","Correspondances partielles","Statut"],external_rows)
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -248,7 +256,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 118
+        assert result["finalSheetCount"] == 119
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
