@@ -247,6 +247,7 @@ def main():
                 external_rows.append((*cells,"Présent" if cells[1] else "Alias à vérifier" if cells[2] else "Candidat absent"))
     add("Audit candidats externes","AuditCoverageExternalCandidates",["Candidat","ID exact","Correspondances partielles","Statut"],external_rows)
     add("Audit identités historiques","AuditCoverageLegacyIdentities",["ID","Nom","Continuité","Canon","Référence"],[(x["id"],x["name"],x.get("continuity"),x.get("canon"),x.get("reference")) for x in plan["roster"] if re.search(r"pilot|legacy|concept|merchandise"," ".join(str(x.get(k,"")) for k in ("continuity","canon","reference")),re.I)])
+    add("Audit archives narratives","AuditCoverageNarrativeAssets",["ID","Nom","Cadrage","Statut","Export"],[(x["id"],x["name"],x.get("frameCoverage"),x.get("runtimeStatus"),x.get("export")) for x in reserve["assets"] if x["kind"]=="narrative_archive"])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -257,7 +258,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 120
+        assert result["finalSheetCount"] == 121
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
