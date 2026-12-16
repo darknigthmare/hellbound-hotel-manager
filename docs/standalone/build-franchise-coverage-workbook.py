@@ -122,6 +122,7 @@ def main():
     assert len(faction_rows) == 33
     add("Audit factions ennemies","AuditCoverageFactions",["Groupe","ID","Nom","Kit","Cibles"],faction_rows)
     add("Audit ennemis réserve","AuditCoverageEnemyReserve",["ID","Nom","Type","Statut","Identité","Export"],[(x["id"],x["name"],x["kind"],x["runtimeStatus"],x.get("sourceIdentityId",""),x.get("export","")) for x in reserve["assets"] if x["kind"] in ("enemy_base","support_base")])
+    add("Audit incarnations livrées","AuditCoverageIncarnations",["ID","Nom","Asset","Continuité","Statut","Cycles","Fidélité certifiée","Export"],[(x["id"],x["name"],a["assetId"],a.get("continuity"),a.get("runtimeStatus"),a.get("animationCycles"),"Oui" if a.get("fidelityOneToOneCertified") else "Non",a.get("export")) for x in plan["roster"] for a in x.get("staticIncarnations",[])])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -132,7 +133,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 95
+        assert result["finalSheetCount"] == 96
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
