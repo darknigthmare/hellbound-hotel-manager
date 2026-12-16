@@ -193,9 +193,9 @@ Audit documentaire ; pas de certification 1:1. Les statuts historiques ne sont p
 | MOVE-hb_mammon-heavy | hb_mammon | Balayage du promoteur | Ajout PR | Registre actuel du moteur partagé. Valeurs de jeu, pas niveaux de puissance canoniques. |
 | MOVE-hb_mammon-special | hb_mammon | Final du promoteur | Ajout PR | Registre actuel du moteur partagé. Valeurs de jeu, pas niveaux de puissance canoniques. |
 
-## Arènes — 51 identifiants déclarés dans le type moteur
+## Arènes — 51 déclarations moteur
 
-Le rapprochement exact des ID ne prouve pas une absence : les alias doivent être réconciliés. Cinq noms sont déclarés indirectement et restent à relever.
+Les 51 objets sont déclarés dans le code ; cinq utilisent des guillemets doubles. Les alias du registre restent à réconcilier.
 
 | ID moteur | Nom | ID registre correspondant |
 | --- | --- | --- |
@@ -205,8 +205,8 @@ Le rapprochement exact des ID ne prouve pas une absence : les alias doivent êtr
 | pentagram-rooftops | Pentagram Rooftops | pentagram-rooftops |
 | cannibal-town-square | Cannibal Town Square | cannibal-town-square |
 | carmine-industries | Carmine Industries | carmine-industries |
-| heaven-embassy | Heaven Embassy & Clock Tower | heaven-embassy |
 | vee-broadcast-studio | Vee Broadcast Studio | vee-broadcast-studio |
+| heaven-embassy | Heaven Embassy & Clock Tower | heaven-embassy |
 | imp-reception | I.M.P. · Réception | imp-office |
 | ozzies-cabaret | Ozzie’s · Cabaret | ozzies |
 | wrath-ranch | Wrath · Ranch | wrath-ranch |
@@ -229,11 +229,11 @@ Le rapprochement exact des ID ne prouve pas une absence : les alias doivent êtr
 | cash-circus | Cirque de Cash · Piste | Correspondance à vérifier |
 | ghost-hotel | One Star Wonder · Couloir | ghost-hotel |
 | apology-party | Apology Tour · Salle de fête | apology-party |
-| sloth-hospital | Nom à relever (déclaration indirecte) | sloth-hospital |
-| sinsmas-frozen-pavilion | Nom à relever (déclaration indirecte) | Correspondance à vérifier |
-| seeing-stars-overlook | Nom à relever (déclaration indirecte) | Correspondance à vérifier |
-| cherub-opera-stage | Nom à relever (déclaration indirecte) | Correspondance à vérifier |
-| dhorks-portal-chamber | Nom à relever (déclaration indirecte) | Correspondance à vérifier |
+| sloth-hospital | Sloth · Salle d’attente | sloth-hospital |
+| sinsmas-frozen-pavilion | Sinsmas · Pavillon gelé | Correspondance à vérifier |
+| seeing-stars-overlook | Seeing Stars · Belvédère | Correspondance à vérifier |
+| cherub-opera-stage | C.H.E.R.U.B. · Scène de l’opéra | Correspondance à vérifier |
+| dhorks-portal-chamber | D.H.O.R.K.S. · Chambre du portail | Correspondance à vérifier |
 | hellaverse-training | Annexe infernale · Entraînement | hellaverse-training |
 | vox-office-s2 | Vox · Bureau S2 | Correspondance à vérifier |
 | sloth-hospital-exterior | Hôpital de Sloth · Façade et parvis | Correspondance à vérifier |
