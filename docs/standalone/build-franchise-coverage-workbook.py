@@ -163,6 +163,13 @@ def main():
         return ("Présent" if p.is_file() else "Absent",p.stat().st_size if p.is_file() else 0)
     add("Audit fichiers animation","AuditCoverageAnimationFiles",["Collection","Banque","Chemin","Présence","Octets"],[(collection,bank,path,*physical_row(path)) for collection,bank,path in sorted(animation_paths)])
     add("Audit fichiers réserve","AuditCoverageReserveFiles",["ID","Type","Export","Présence","Octets"],[(x["id"],x["kind"],x["export"],*physical_row(x["export"].removeprefix("public/"))) for x in reserve["assets"]])
+    missing_files = []
+    for path in sorted({row[0] for row in atlas_rows} | {row[2] for row in animation_paths} | {x["export"].removeprefix("public/") for x in reserve["assets"]}):
+        status, size = physical_row(path)
+        if status == "Absent" or size == 0:
+            missing_files.append((path,status,size))
+    add("Audit fichiers manquants","AuditCoverageMissingFiles",["Chemin","Statut","Octets"],missing_files)
+    print("Physical asset audit: missing or empty paths =", len(missing_files))
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -173,7 +180,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 103
+        assert result["finalSheetCount"] == 104
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
