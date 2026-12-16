@@ -16,7 +16,7 @@ Groupes de conception, pas une classification canonique exhaustive. Les membres 
 | C.H.E.R.U.B. | hb_deerie | Deerie | exhibition | Unités anonymes et mechas |
 | Mafia | hb_crimson | Crimson | dedicated | Hommes de main et gardes |
 | Mafia | hb_alessio | Alessio | exhibition | Hommes de main et gardes |
-| Mafia | hb_chaz | ID à réconcilier | Non résolu | Hommes de main et gardes |
+| Mafia | hb_chazwick_thurman | Chazwick Thurman | exhibition | Hommes de main et gardes |
 | Mafia | hb_paulie_paesano | Paulie Paesano | exhibition | Hommes de main et gardes |
 | Mafia | hb_luigi_paesano | Luigi Paesano | exhibition | Hommes de main et gardes |
 | Ars Goetia | hb_stolas | Stolas | dedicated | Personnel et gardes |
