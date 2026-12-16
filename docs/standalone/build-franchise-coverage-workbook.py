@@ -222,6 +222,17 @@ def main():
         campaign_rows.append((x["id"],x["title"],x["kind"],x["status"],len(members),", ".join(members),x.get("acceptance")))
     add("Audit casting campagnes","AuditCoverageCampaignCast",["ID","Titre","Type","Statut","Identités liées","Casting","Acceptation"],campaign_rows)
     add("Audit casting non raccordé","AuditCoverageUnlinkedCast",["ID","Nom","Univers","Rôle"],[(x["id"],x["name"],x["franchise"],x["role"]) for x in plan["roster"] if x["id"] not in campaign_members])
+    episode_rows = []
+    for e in plan["campaigns"]:
+        if e["kind"] != "Archive épisode":
+            continue
+        m = re.search(r"S(\d+)E(\d+)",e["id"])
+        members = []
+        if m:
+            pattern = rf"\bS0*{int(m[1])}\s*E0*{int(m[2])}\b"
+            members = [x for x in plan["roster"] if x["franchise"]==e["franchise"] and re.search(pattern,x.get("reference",""),re.I)]
+        episode_rows.append((e["id"],e["title"],len(members),", ".join(x["id"] for x in members),", ".join(x["name"] for x in members)))
+    add("Audit casting épisodes","AuditCoverageEpisodeCast",["ID","Épisode","Nombre","Identités","Noms"],episode_rows)
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -232,7 +243,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 113
+        assert result["finalSheetCount"] == 114
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
