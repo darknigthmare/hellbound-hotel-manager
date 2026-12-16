@@ -205,6 +205,15 @@ def main():
     reference_rows = [(x["id"],x["name"],x["franchise"],x.get("continuity"),x.get("canon"),x.get("reference"),x.get("source"),"Épisode explicite" if re.search(r"\bS\d+\s*E\s*\d+|\bepisode\s*\d+|\bépisode\s*\d+",x.get("reference",""),re.I) else "Référence à préciser") for x in plan["roster"]]
     add("Audit précision références","AuditCoverageReferencePrecision",["ID","Nom","Univers","Continuité","Canon","Référence","Source","Précision"],reference_rows)
     add("Audit classification canon","AuditCoverageCanonClassification",["ID","Nom","Continuité","Référence","Canon déclaré","Action"],[(x["id"],x["name"],x.get("continuity"),x.get("reference"),x.get("canon"),"Vérifier la nature de la source et la continuité") for x in plan["roster"] if x["franchise"]=="Helluva Boss"])
+    special_identities = [x for x in plan["roster"] if x["franchise"]=="Helluva Boss" and x.get("continuity")=="specials"]
+    add("Audit identités des courts","AuditCoverageShortIdentities",["ID","Nom","Référence","Kit"],[(x["id"],x["name"],x.get("reference"),x.get("versus",{}).get("kit")) for x in special_identities])
+    short_rows = []
+    for row in supplemental:
+        if not row[0].startswith("HB-SHORT-") or row[0].endswith("+"):
+            continue
+        members = [x for x in special_identities if row[1].casefold() in x.get("reference","").casefold()]
+        short_rows.append((row[0],row[1],len(members),"; ".join(x["id"] for x in members),row[2],"Casting incomplet à vérifier"))
+    add("Audit couverture des courts","AuditCoverageShortCoverage",["ID","Production","Identités spécifiques","IDs","Cibles","Statut"],short_rows)
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -215,7 +224,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 109
+        assert result["finalSheetCount"] == 111
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
