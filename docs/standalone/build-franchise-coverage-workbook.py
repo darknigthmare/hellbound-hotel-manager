@@ -112,6 +112,16 @@ def main():
                 boss_rows.append((*cells,roster[cells[0]].get("versus",{}).get("kit","")))
     assert len(boss_rows) == 18
     add("Audit boss et phases","AuditCoverageBosses",["ID","Nom","État","Cible","Kit actuel"],boss_rows)
+    faction_doc = (HERE / "FRANCHISE_COVERAGE_FACTIONS_2026-12-16.md").read_text(encoding="utf-8")
+    faction_rows = []
+    for line in faction_doc.splitlines():
+        if line.startswith("| "):
+            cells = [v.strip() for v in line.strip("|").split("|")]
+            if cells[1] in roster:
+                faction_rows.append(cells)
+    assert len(faction_rows) == 33
+    add("Audit factions ennemies","AuditCoverageFactions",["Groupe","ID","Nom","Kit","Cibles"],faction_rows)
+    add("Audit ennemis réserve","AuditCoverageEnemyReserve",["ID","Nom","Type","Statut","Identité","Export"],[(x["id"],x["name"],x["kind"],x["runtimeStatus"],x.get("sourceIdentityId",""),x.get("export","")) for x in reserve["assets"] if x["kind"] in ("enemy_base","support_base")])
     base = load("build-versus-roster-workbook")
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -122,7 +132,7 @@ def main():
         report = out / "coverage-workbook-check.json"
         subprocess.run([sys.executable,str(HERE / "append-production-workbook.py"),str(tmp / plan["meta"]["currentRuntime"]["workbook"]["file"]),str(donor),str(target),str(report),"74",data[0][0],"rCoverageAudit"],check=True)
         result = json.loads(report.read_text(encoding="utf-8"))
-        assert result["finalSheetCount"] == 93
+        assert result["finalSheetCount"] == 95
         assert result["preservedWorksheetXmlParts"] == 74
         assert result["addedSheets"] == [x[0] for x in data]
         with ZipFile(target) as book:
