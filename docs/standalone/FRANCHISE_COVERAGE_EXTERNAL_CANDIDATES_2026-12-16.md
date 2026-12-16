@@ -29,5 +29,5 @@ Sources secondaires : https://hazbinhotel.fandom.com/wiki/Characters ; https://h
 | Salina | hz_salina | Salina |
 | Villa | hz_villa | Villa |
 | Myk the Mic Guy | hz_myk_mic_guy | Myk the Mic Guy |
-| Arick Burnz |  |  |
+| Arick Burnz | hb_arick_burnz | Arick “Burnie” Burnz (alias confirmé dans le registre) |
 | Counselor Jimmy | hb_counselor_jimmy | Counselor Jimmy |
