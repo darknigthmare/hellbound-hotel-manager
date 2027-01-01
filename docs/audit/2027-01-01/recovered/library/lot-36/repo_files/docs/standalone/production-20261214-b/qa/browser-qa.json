@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "status": "passed_with_documented_limits",
+  "method": "Chromium local, interface Dojo réelle, serveur Vite de développement ; état du jeu non injecté.",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "emulatedMobile": true
+    }
+  ],
+  "drawingsCheckedInGame": 26,
+  "staticAppearancesChecked": 19,
+  "stagesChecked": 7,
+  "mobileAppearanceIds": [
+    "adam-unmasked-s1",
+    "alastor-broken-staff-s1",
+    "hz_clara_carmine-s1-fullbody",
+    "lucifer-six-wings-battle-s1"
+  ],
+  "checksPassed": 280,
+  "captures": 93,
+  "pageErrors": [],
+  "failedHttpResponses": [],
+  "failedRequests": [],
+  "inGameCheckedIds": [
+    "adam-unmasked-s1",
+    "alastor-broken-staff-s1",
+    "alastor-room-s1",
+    "angel-six-arms-arsenal-s1e4",
+    "extermination-roof",
+    "hb_better_than_blitzo_guy-apology-s2-fullbody",
+    "hb_blitzo-cat-disguise-cherub",
+    "hb_millie-antarctica",
+    "hb_moxxie-antarctica",
+    "hb_moxxie-human-disguise-karen",
+    "hb_stolas-ozzies-formal",
+    "hb_tour_guide_guy-cherub-s1-fullbody",
+    "hb_vikki-queen-bee-s1-fullbody",
+    "hh-pentious-airship",
+    "hz_clara_carmine-s1-fullbody",
+    "hz_ethan-s1-fullbody",
+    "hz_kitty-s1-fullbody",
+    "hz_odette_carmine-s1-fullbody",
+    "hz_travis-pilot-fullbody",
+    "hz_velvette_assistant-s1-fullbody",
+    "lilith-heaven-beach-s1",
+    "lucifer-six-wings-battle-s1",
+    "lucifer-workshop-s1",
+    "rosie-emporium-s1",
+    "vaggie-battle-s1",
+    "valentino-lounge-s1"
+  ],
+  "reports": [
+    "docs/standalone/production-20261214-b/qa/desktop-new-00-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-new-01-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-new-02-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-new-03-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-new-04-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-new-05-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-new-06-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-new-07-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-00-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-01-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-02-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-03-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-04-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-05-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-06-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-07-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-08-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-09-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/desktop-prior-10-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/mobile-new-01-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/mobile-new-03-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/mobile-new-06-browser-report.json",
+    "docs/standalone/production-20261214-b/qa/mobile-new-07-browser-report.json"
+  ],
+  "visualReviews": [
+    "docs/standalone/production-20261214-b/qa/prior-visual-review.json",
+    "docs/standalone/production-20261214-b/qa/new-visual-review.json"
+  ],
+  "corrections": [
+    "Clara : dessin natif orienté gauche, inversion composée avec le côté J1/J2 sans déplacement du pivot.",
+    "Lucifer à six ailes : largeur plafonnée à 51% du conteneur de combat ; défaut de coupe mobile initial archivé.",
+    "Adam sans masque : échelle 1,45 et contact au sol explicites pour le natif presque carré.",
+    "Alastor à canne brisée : natif recadré par le générateur, compensation de ses marges dans le rendu du combat."
+  ],
+  "limitations": [
+    "Les poses livrées sont statiques ; cette recette ne valide pas de nouveaux cycles, matchs complets, techniques, finishers, réseau ou audio.",
+    "Le mobile est un viewport émulé, sans mesure sur appareil physique.",
+    "Les panoramas sont ajustés sans recadrage avec des marges colorées ; l'espace libre au-dessus demeure visible en portrait.",
+    "Les journaux page/HTTP/requête sont collectés ; les messages console ne sont pas collectés séparément par ce harnais.",
+    "Les captures portent leurs empreintes sources ; certaines précèdent les réglages ciblés Adam/Lucifer, dont les cas concernés ont été repris.",
+    "Cette validation de l'affichage ne certifie pas une fidélité artistique exacte 1:1."
+  ]
+}

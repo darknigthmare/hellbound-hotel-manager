@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "batchId": "continuation-20261214",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T10:12:19.229Z",
+  "status": "passed_with_local_coverage_limits",
+  "baseCommit": "77fc3a5925511e3bfafe19cf61b7157ad94bce7c",
+  "scope": {
+    "runtimeStages": 55,
+    "addedStages": [
+      "alastor-room-s1",
+      "valentino-lounge-s1",
+      "lilith-heaven-beach-s1",
+      "extermination-roof"
+    ],
+    "runtimeSelectionEntries": 208,
+    "reserveCombatAppearances": 89,
+    "testedChanges": [
+      "Four appended S1 arenas with contained background rendering and existing music",
+      "Existing arena rotation preserved",
+      "Chronology correction for Ethan and Velvette's assistant",
+      "Reserve appearance ownership, static pose rendering contract and spoiler scope"
+    ]
+  },
+  "checks": [
+    {
+      "name": "typecheck",
+      "command": "npm run typecheck",
+      "log": "docs/standalone/production-20261214/qa/typecheck.log",
+      "startedAt": "2026-12-14T10:06:40.141Z",
+      "exitCode": 0,
+      "status": "passed"
+    },
+    {
+      "name": "lint",
+      "command": "npm run lint",
+      "log": "docs/standalone/production-20261214/qa/lint.log",
+      "startedAt": "2026-12-14T10:06:40.142Z",
+      "exitCode": 1,
+      "status": "failed"
+    },
+    {
+      "name": "targeted-tests",
+      "command": "npx vitest run --maxWorkers=1 src/tests/pentagram-stages.test.ts src/tests/standalone-progression.test.ts src/tests/standalone-season-three.test.tsx src/tests/standalone-content-access.test.ts src/tests/standalone-roster.test.ts -t '^(?!.*resolves all portraits and eight authored combat banks).*'",
+      "log": "docs/standalone/production-20261214/qa/targeted-tests.log",
+      "startedAt": "2026-12-14T10:06:40.142Z",
+      "exitCode": 0,
+      "status": "passed"
+    },
+    {
+      "name": "lint-final",
+      "command": "npm run lint",
+      "log": "docs/standalone/production-20261214/qa/lint-final.log",
+      "startedAt": "2026-12-14T10:08:21.255Z",
+      "exitCode": 1,
+      "status": "failed"
+    },
+    {
+      "name": "build-manager-partial",
+      "command": "npm run build",
+      "log": "docs/standalone/production-20261214/qa/build-manager-partial.log",
+      "startedAt": "2026-12-14T10:08:57.532Z",
+      "exitCode": 0,
+      "status": "passed"
+    },
+    {
+      "name": "lint-verified",
+      "command": "npm run lint",
+      "log": "docs/standalone/production-20261214/qa/lint-verified.log",
+      "startedAt": "2026-12-14T10:09:28.074Z",
+      "exitCode": 137,
+      "status": "interrupted"
+    },
+    {
+      "name": "build-standalone-partial",
+      "command": "npm run build:standalone",
+      "log": "docs/standalone/production-20261214/qa/build-standalone-partial.log",
+      "startedAt": "2026-12-14T10:09:28.074Z",
+      "exitCode": 0,
+      "status": "passed"
+    },
+    {
+      "name": "standalone-integrity-partial",
+      "command": "npm run check:standalone",
+      "log": "docs/standalone/production-20261214/qa/standalone-integrity-partial.log",
+      "startedAt": "2026-12-14T10:10:27.854Z",
+      "exitCode": 0,
+      "status": "passed"
+    },
+    {
+      "name": "lint-after-build",
+      "command": "npm run lint",
+      "log": "docs/standalone/production-20261214/qa/lint-after-build.log",
+      "startedAt": "2026-12-14T10:11:04.141Z",
+      "exitCode": 0,
+      "status": "passed"
+    }
+  ],
+  "finalResults": {
+    "typecheck": "passed",
+    "lint": "passed (lint-after-build.log)",
+    "targetedTests": "38 passed, 1 intentionally skipped across 5 passing files",
+    "managerBuild": "passed with sparse public asset checkout",
+    "standaloneBuild": "passed with sparse public asset checkout",
+    "standaloneIntegrity": "passed for the partial manifest only"
+  },
+  "targetedTests": {
+    "files": [
+      "src/tests/pentagram-stages.test.ts",
+      "src/tests/standalone-progression.test.ts",
+      "src/tests/standalone-season-three.test.tsx",
+      "src/tests/standalone-content-access.test.ts",
+      "src/tests/standalone-roster.test.ts"
+    ],
+    "passed": 38,
+    "skipped": 1,
+    "excludedTest": "resolves all portraits and eight authored combat banks to actual PNGs",
+    "exclusionReason": "The local checkout intentionally does not materialize every historical combat atlas. Existing stage files and all reserve combat appearance exports required by the executed tests are present.",
+    "newTestCases": 0,
+    "existingTestsUpdated": [
+      "standalone-progression arena count 51 to 55",
+      "standalone-roster chronology assertions for hz_ethan and hz_velvette_assistant"
+    ]
+  },
+  "exportValidation": {
+    "handoff": "production/continuation-20261214/stages/handoff.json",
+    "checkedByThisTask": "All 8 public stage exports match handoff byte counts and decode fully; all 4 full images are 1672 by 941. Four native stage images visually inspected for integration.",
+    "generatedImageFidelity": "No 1:1 canon fidelity certification.",
+    "inGameReview": "Recorded separately by the browser review task."
+  },
+  "attemptNotes": [
+    "First lint attempt found 3 unused symbols in the then-in-progress workbook builder; the builder owner completed the implementation.",
+    "Second lint attempt found an empty catch block in the new browser harness; its owner replaced it with explicit capture failure reporting.",
+    "The lint-verified attempt was killed with exit 137 while the standalone build and browser work overlapped. The subsequent lint-after-build attempt completed with exit 0.",
+    "Both build outputs were removed after successful verification and preservation of the partial standalone manifest, to recover local disk space."
+  ],
+  "buildEvidence": {
+    "coverage": "docs/standalone/production-20261214/qa/partial-build-coverage.json",
+    "manifest": "docs/standalone/production-20261214/qa/partial-standalone-manifest.json",
+    "cleanup": "docs/standalone/production-20261214/qa/build-output-cleanup.json"
+  },
+  "limitations": [
+    "This is a targeted local technical check, not a full npm run qa result.",
+    "Build and SHA-256 integrity results cover only materialized files. They do not prove complete playable distribution coverage.",
+    "The full all-portraits/all-combat-bank file test remains for a complete checkout or remote CI.",
+    "Vite reports /assets/hotel_lobby.png absent from this sparse checkout and a standalone JavaScript chunk over 500 kB. Compilation succeeded; the local built archive is not offered as a complete game.",
+    "No newly authored animation cycles, complete matches or 1:1 fidelity certification are implied by static appearance tests.",
+    "Browser results are maintained separately and are not marked passed by this report."
+  ],
+  "buildCoverage": {
+    "trackedPublicFiles": 1346,
+    "materializedTrackedPublicFiles": 495,
+    "absentTrackedPublicFiles": 851,
+    "actualPublicFilesIncludingNew": 514,
+    "actualPublicBytes": 202163965,
+    "standaloneManifestFiles": 518,
+    "standaloneManifestBytes": 203438297,
+    "standaloneManifestSha256": "cda01440a5a92571dc063f2a027f474b2d85aceecb2d0cb6cfa52b975f6b7b65",
+    "fullSourceDistribution": false,
+    "limitation": "The manifest covers only the files materialized in the sparse local checkout. This does not validate all tracked public assets or a complete playable archive."
+  },
+  "sourceHashes": {
+    "src/lib/pentagram-stages.ts": "2a90ac0d6b24f52e3adc38f2ca1e72e78e1cb06312c5aa9c0fb98b826e3dbcee",
+    "src/styles/pentagram-arena.css": "b15b1ca7fbfb48586facbb4ebad50a91ad3c379d31aee2db7d04d8995fae5dd2",
+    "src/tests/standalone-progression.test.ts": "73fefd945251206a92a7940a5c5cfea58ca8b39ef5c50d8a235cf565bd08951d",
+    "src/tests/standalone-roster.test.ts": "925a3aea621fd679ba3fc70b3f72c54f81ab0a9bda23ec9f9d206b3378972e1f",
+    "src/data/hazbin-directory.ts": "b92ea9f8b2cb83e6c7131f0d9f764fe65b5ae08b42035debee8fc8a4a4dc76c7",
+    "art/infernal-versus/production/reserve-assets.json": "fef39ea28fa6eefa0f5940b594623c237c2f00718e5117554e4a9b90fa97d0d5",
+    "docs/standalone/extension-plan.json": "d179d233496addb4b83e5435282c1bfd810ccfb73d84b00f454b9516bca99948",
+    "package-lock.json": "1cf9fb66502c135d075c48f7beba3381d930e67d6a099809d0f09ed2735bbf3b",
+    "docs/standalone/production-20261214/qa/browser-review.mjs": "47f26fcac4cd09010d3b5326415700dccd16a334772c975dd7321eb5e2196597",
+    "docs/standalone/production-20261214/build-bible-20261214.mjs": "808bcc5d8ce9239fe14e3d1dcb98602c4532c71db03292034735c4022de77ad3"
+  }
+}

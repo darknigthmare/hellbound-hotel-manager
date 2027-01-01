@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "reviewer": "stages_c",
+  "scope": "Relecture supplémentaire des quatre captures desktop de combat du coordinateur ; aucune exécution navigateur ni validation mobile attribuée ici.",
+  "inGameStatusAuthority": "Coordinateur, delivery-register et workbook-qa-state finaux",
+  "observations": [
+    {
+      "stageId": "charlie-vaggie-bedroom-s1",
+      "capture": "docs/standalone/production-20261214-c/qa/desktop-stage-00-charlie-pilot-shirt-2019-reconstructed-c-stage-charlie-vaggie-bedroom-s1.png",
+      "sha256": "b841d6ba956133f3256d26d5303f5ad60e0e766d38f12758f54660602aaade78",
+      "observed": "Deux silhouettes entières ; pieds sur le premier plan libre. Mobilier placé derrière la ligne de combat. Géométrie centrale et marges latérales cohérentes. Aucun défaut concret de sol ou découpe relevé.",
+      "technicalIssueFound": false
+    },
+    {
+      "stageId": "heaven-embassy-conference-s1",
+      "capture": "docs/standalone/production-20261214-c/qa/desktop-stage-01-charlie-pilot-shirt-2019-reconstructed-c-stage-heaven-embassy-conference-s1.png",
+      "sha256": "23018051ccf24c8553d041a332840187d3430b80d98db7c41ac3cb5ef7b21d25",
+      "observed": "Deux silhouettes entières ; pieds sur le premier plan libre. Mobilier placé derrière la ligne de combat. Géométrie centrale et marges latérales cohérentes. Aucun défaut concret de sol ou découpe relevé.",
+      "technicalIssueFound": false
+    },
+    {
+      "stageId": "blitz-apartment-s2",
+      "capture": "docs/standalone/production-20261214-c/qa/desktop-stage-02-charlie-pilot-shirt-2019-reconstructed-c-stage-blitz-apartment-s2.png",
+      "sha256": "fe4d31ddbef28947291eb078be6d0009b565f3b62d3008fb05a065f2e37d5e80",
+      "observed": "Deux silhouettes entières ; pieds sur le premier plan libre. Mobilier placé derrière la ligne de combat. Géométrie centrale et marges latérales cohérentes. Aucun défaut concret de sol ou découpe relevé.",
+      "technicalIssueFound": false
+    },
+    {
+      "stageId": "stolas-library-s2",
+      "capture": "docs/standalone/production-20261214-c/qa/desktop-stage-03-charlie-pilot-shirt-2019-reconstructed-c-stage-stolas-library-s2.png",
+      "sha256": "f04a00bf3a4009a9782e8b4d31018d775d1394cf01499ef9e2db750e2528a6de",
+      "observed": "Deux silhouettes entières ; pieds sur le sol radial libre. Bibliothèque, échelle et méridienne restent en arrière-plan. Aucun défaut concret de sol ou découpe relevé.",
+      "technicalIssueFound": false
+    }
+  ],
+  "limitations": [
+    "Mobile non relu dans ce rapport.",
+    "Aucune certification de fidélité artistique1:1.",
+    "Ce rapport ajoute quatre observations visuelles, pas de nouveaux tests automatisés."
+  ],
+  "captureReconciliation": {
+    "reason": "Le run groupé a fermé au quatrième stage ; les captures de référence sont celles des quatre reprises réussies en processus distincts.",
+    "allFourCurrentFilesExist": true,
+    "allFourImagesByteIdenticalToVisuallyReviewedCaptures": true,
+    "additionalVisualReviewRequired": false,
+    "records": [
+      {
+        "stageId": "charlie-vaggie-bedroom-s1",
+        "previousCapture": "docs/standalone/production-20261214-c/qa/desktop-05-charlie-pilot-shirt-2019-reconstructed-c-stage-charlie-vaggie-bedroom-s1.png",
+        "currentCapture": "docs/standalone/production-20261214-c/qa/desktop-stage-00-charlie-pilot-shirt-2019-reconstructed-c-stage-charlie-vaggie-bedroom-s1.png",
+        "sha256Unchanged": true
+      },
+      {
+        "stageId": "heaven-embassy-conference-s1",
+        "previousCapture": "docs/standalone/production-20261214-c/qa/desktop-05-charlie-pilot-shirt-2019-reconstructed-c-stage-heaven-embassy-conference-s1.png",
+        "currentCapture": "docs/standalone/production-20261214-c/qa/desktop-stage-01-charlie-pilot-shirt-2019-reconstructed-c-stage-heaven-embassy-conference-s1.png",
+        "sha256Unchanged": true
+      },
+      {
+        "stageId": "blitz-apartment-s2",
+        "previousCapture": "docs/standalone/production-20261214-c/qa/desktop-05-charlie-pilot-shirt-2019-reconstructed-c-stage-blitz-apartment-s2.png",
+        "currentCapture": "docs/standalone/production-20261214-c/qa/desktop-stage-02-charlie-pilot-shirt-2019-reconstructed-c-stage-blitz-apartment-s2.png",
+        "sha256Unchanged": true
+      },
+      {
+        "stageId": "stolas-library-s2",
+        "previousCapture": "docs/standalone/production-20261214-c/qa/desktop-stage-03-charlie-pilot-shirt-2019-reconstructed-c-stage-stolas-library-s2.png",
+        "currentCapture": "docs/standalone/production-20261214-c/qa/desktop-stage-03-charlie-pilot-shirt-2019-reconstructed-c-stage-stolas-library-s2.png",
+        "sha256Unchanged": true
+      }
+    ]
+  }
+}

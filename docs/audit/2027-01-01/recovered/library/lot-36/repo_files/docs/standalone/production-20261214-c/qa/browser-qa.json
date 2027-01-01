@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "status": "passed_with_documented_limits",
+  "method": "Chromium local, interface Dojo réelle, serveur Vite de développement ; état du jeu non injecté.",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "emulatedMobile": true
+    }
+  ],
+  "drawingsCheckedInGame": 10,
+  "staticAppearancesChecked": 6,
+  "stagesChecked": 4,
+  "mobileAppearanceIds": [
+    "alastor-enlarged-demon-s1e5",
+    "charlie-pilot-shirt-2019-reconstructed-c",
+    "charlie-rainbow-tux-pilot",
+    "husk-pilot-2019-reconstructed-c",
+    "lucifer-horned-demon-s1",
+    "vaggie-two-wings-battle-s1"
+  ],
+  "checksPassed": 200,
+  "captures": 56,
+  "capturesExplicitlyReviewed": 33,
+  "pageErrors": [],
+  "consoleErrors": [],
+  "failedHttpResponses": [],
+  "failedRequests": [],
+  "inGameCheckedIds": [
+    "alastor-enlarged-demon-s1e5",
+    "blitz-apartment-s2",
+    "charlie-pilot-shirt-2019-reconstructed-c",
+    "charlie-rainbow-tux-pilot",
+    "charlie-vaggie-bedroom-s1",
+    "heaven-embassy-conference-s1",
+    "husk-pilot-2019-reconstructed-c",
+    "lucifer-horned-demon-s1",
+    "stolas-library-s2",
+    "vaggie-two-wings-battle-s1"
+  ],
+  "reports": [
+    "docs/standalone/production-20261214-c/qa/desktop-00-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-01-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-02-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-03-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-04-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-05-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-stage-00-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-stage-01-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-stage-02-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/desktop-stage-03-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-00-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-01-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-02-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-03-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-04-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-05-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-stage-00-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-stage-01-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-stage-02-browser-report.json",
+    "docs/standalone/production-20261214-c/qa/mobile-stage-03-browser-report.json"
+  ],
+  "visualReview": "docs/standalone/production-20261214-c/qa/visual-review.json",
+  "corrections": [
+    "Les deux reconstitutions pilote conservent continuity=pilot_legacy mais utilisent spoilerScope=season_1, compatible avec le filtre réel du vestiaire.",
+    "Vaggie deux ailes : largeur plafonnée à 44cqw après observation de pointes coupées sur mobile ; reprise finale PC et mobile réussie.",
+    "Lucifer cornu : largeur plafonnée à 51cqw ; reprise finale PC et mobile réussie.",
+    "Charlie veste de scène : nouvelle génération V2 retenue après correction de la position des boutons et réduction du pantalon/revers ; V1 exclue du runtime."
+  ],
+  "limitations": [
+    "Les poses livrées restent statiques ; aucun nouveau cycle, match complet, technique, finisher, réseau ou audio n'est validé ici.",
+    "Le mobile est un viewport émulé, sans mesure sur appareil physique.",
+    "Les panoramas sont ajustés sans recadrage avec des marges colorées.",
+    "La recette porte sur le serveur de développement. Les distributions sont compilées et leurs chemins vérifiés séparément.",
+    "Cette validation de l'affichage ne certifie pas une fidélité artistique exacte 1:1."
+  ]
+}

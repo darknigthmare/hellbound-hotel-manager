@@ -1,0 +1,906 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "scope": "Visual review of the fifteen drawings from continuation-20261214, using desktop-prior browser captures in production-20261214-b QA.",
+  "reviewer": "costumes subagent",
+  "status": "passed_with_non_blocking_observations",
+  "assetsReviewed": 15,
+  "characterOrCostumeAssetsReviewed": 11,
+  "stageAssetsReviewed": 4,
+  "capturesVisuallyReviewed": 41,
+  "blockingIssues": [],
+  "method": "Browser reports read to map screenshots to assets and stages. Both mirrored fighter sides on the light Lilith beach and dark Alastor room were visually inspected in temporary contact sheets, with complete wardrobe previews. Four complete stage captures and their full interface captures were inspected. Contact sheets cropped only the QA screenshots; production assets were not changed.",
+  "inputBrowserReports": [
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-00-browser-report.json",
+      "sha256": "28ee34c724ba9436c7b0f3f15210e1dc7b8eceaeb9fcdd8874059ba5f25c26ea",
+      "runName": "desktop-prior-00",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:37:06.900Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-01-browser-report.json",
+      "sha256": "2c4776311a12aa2f0424808b9ed1b6bc9fd7520705a2b573a3b879180219a5f1",
+      "runName": "desktop-prior-01",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:38:23.372Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-02-browser-report.json",
+      "sha256": "ec09d9ee3f2b30b605727de8fac61de02842cf1f5c99ec5feef26442e138e9ad",
+      "runName": "desktop-prior-02",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:38:34.217Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-03-browser-report.json",
+      "sha256": "4ecd16fe5be4e2b9f9592b98694ea3787b93f40706f08c1bb59e28087ee9f74d",
+      "runName": "desktop-prior-03",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:38:45.382Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-04-browser-report.json",
+      "sha256": "b633d428019dc30758f2cb0b41368e6513e5d56b1fdc1a6ef71670485f0bf97f",
+      "runName": "desktop-prior-04",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:38:57.059Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-05-browser-report.json",
+      "sha256": "2e4dc8c5f1f8c0fee79345a1375ceab22ec4fc92a591a90407cbf964470df76e",
+      "runName": "desktop-prior-05",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:39:08.082Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-06-browser-report.json",
+      "sha256": "3494f0edad18c2826e429a31fd67f9359032ed741427ee53a8788605e934a173",
+      "runName": "desktop-prior-06",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:39:19.961Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-07-browser-report.json",
+      "sha256": "f378c0125a803ec085337a6ad5dc7a9d141bbed0f1f4ad872fae6def0fa22f29",
+      "runName": "desktop-prior-07",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:39:31.040Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-08-browser-report.json",
+      "sha256": "65bb5f814443a8d081b4a6a8432defa886339a4c9297bc04d3a7897bcf0cda20",
+      "runName": "desktop-prior-08",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:39:42.298Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-09-browser-report.json",
+      "sha256": "75fc9a2741934be453593e502f93518e0bc8d63a14a20608af5b603667114d05",
+      "runName": "desktop-prior-09",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:39:54.277Z"
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-browser-report.json",
+      "sha256": "20d6f2760922e90dfec2eea9506fead665e1e2cbc1abbb5c6ec17d02202bb6c7",
+      "runName": "desktop-prior-10",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:40:25.501Z"
+    }
+  ],
+  "browserReportSummary": {
+    "checks": 130,
+    "failedChecks": 0,
+    "pageErrors": 0,
+    "failedResponses": 0,
+    "requestFailures": 0,
+    "clippedAtStageFlags": 0
+  },
+  "observedNonBlockingIssues": [
+    {
+      "assetId": "hb_better_than_blitzo_guy-apology-s2-fullbody",
+      "issue": "T-shirt lettering is horizontally mirrored for J2."
+    },
+    {
+      "assetId": "hb_stolas-ozzies-formal",
+      "issue": "Black legs and feet have reduced contrast in the dark scene and small wardrobe preview."
+    },
+    {
+      "assetIds": [
+        "alastor-room-s1",
+        "valentino-lounge-s1",
+        "lilith-heaven-beach-s1",
+        "extermination-roof"
+      ],
+      "issue": "Solid side bands remain visible because the complete stage composition is contained rather than filling the full panel width."
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "hz_kitty-s1-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-00-hz_kitty-s1-fullbody-wardrobe.png",
+          "sha256": "d4599f4111f87e14e340e400fb583966f464193e2fbb49c095faf3b21abdc650",
+          "dimensions": [
+            337,
+            737
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-00-hz_kitty-s1-fullbody-light.png",
+          "sha256": "e581faa8f620759d9bf5bfc77e01c205d1182182cff25178fc78bfff818ebee4",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-00-hz_kitty-s1-fullbody-dark.png",
+          "sha256": "aa956044e7b18aa12ec918bb6b383f6a3d00fe3824ccd2ef01ced6310c8f01db",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Coiffure, pieds et longues extrémités des manches entièrement visibles ; bonne séparation sur plage et chambre/bayou."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hz_ethan-s1-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-01-hz_ethan-s1-fullbody-wardrobe.png",
+          "sha256": "be791929e8b860dab2d782691efd0d6afc9271b7d1a6dbe096fffb02a4ca5077",
+          "dimensions": [
+            337,
+            756
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-01-hz_ethan-s1-fullbody-light.png",
+          "sha256": "3a13df2074e2559e6255cd307f9799d4bbb18a15fa88d177dcad9368b08cc20d",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-01-hz_ethan-s1-fullbody-dark.png",
+          "sha256": "0a4c0a1c82ccdf8fe2ba6384c50a88987d7bf9c902a5322e2dd0cbd2e497fc4c",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Pointes de cheveux, oreilles, tablette, queue et chaussures entièrement visibles ; détails fins conservés à la taille de capture."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hz_velvette_assistant-s1-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-02-hz_velvette_assistant-s1-fullbody-wardrobe.png",
+          "sha256": "2a9dcb3dc2489463b9470efa6416b7e749eda642a14edc443c18bc0af477ee4d",
+          "dimensions": [
+            337,
+            756
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-02-hz_velvette_assistant-s1-fullbody-light.png",
+          "sha256": "ba46abb89675977a0088d046aec14171d3057c0fe663c77659f7b4ce07dcb52f",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-02-hz_velvette_assistant-s1-fullbody-dark.png",
+          "sha256": "10933e10a99626bdddcb1d1cbd90aaa203f838e8f9aff3fbfb7dc0341627112f",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Oreilles, téléphone, queue et chaussures entièrement visibles. Silhouette plus petite que les personnages longilignes, mais lisible sur les deux fonds."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hb_vikki-queen-bee-s1-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-03-hb_vikki-queen-bee-s1-fullbody-wardrobe.png",
+          "sha256": "89aadb55e120b93f579063d6de00daf9bae000913071e7d9a061542edfcf8ade",
+          "dimensions": [
+            337,
+            737
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-03-hb_vikki-queen-bee-s1-fullbody-light.png",
+          "sha256": "21889b1e2a7bd7f41f26f55acd25b744253e09709a11772cc38cfff02320f379",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-03-hb_vikki-queen-bee-s1-fullbody-dark.png",
+          "sha256": "a4db3ebde4f94b74d72e4f9b94ed6ec596830cc085de446371f3cc5f51560c72",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Grande boucle de coiffure, nœud, queue ronde et talons entièrement visibles, y compris dans le vestiaire."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hb_better_than_blitzo_guy-apology-s2-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-04-hb_better_than_blitzo_guy-apology-s2-fullbody-wardrobe.png",
+          "sha256": "d7a73d04c75909b5d7b68a23aa718bd62744e92e578b9e3c746f368b77202694",
+          "dimensions": [
+            337,
+            737
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-04-hb_better_than_blitzo_guy-apology-s2-fullbody-light.png",
+          "sha256": "6af594d79a65dd1b3d3ecb85b386b8f343969bca4c69364276c4387a931d985f",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-04-hb_better_than_blitzo_guy-apology-s2-fullbody-dark.png",
+          "sha256": "c200852654d46c5c1e1bfef0c7a593be707b0dc814759cfd27733a5c479f490b",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Cornes, ailes, queue, mains et pieds entièrement visibles. Pas de bord opaque autour de la silhouette."
+      ],
+      "limitations": [
+        "Le texte du tee-shirt est inversé sur J2 par le miroir horizontal de la même illustration ; limite visuelle non bloquante."
+      ]
+    },
+    {
+      "assetId": "hb_tour_guide_guy-cherub-s1-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-05-hb_tour_guide_guy-cherub-s1-fullbody-wardrobe.png",
+          "sha256": "5eb967c46bb0ddc9200edc41b8f2eccc8008c7973077fa6aeca9fc529792c772",
+          "dimensions": [
+            337,
+            737
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-05-hb_tour_guide_guy-cherub-s1-fullbody-light.png",
+          "sha256": "3847b9478be93e353b587d9011ce51846d82857c8328e4c3daa9823395144b4a",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-05-hb_tour_guide_guy-cherub-s1-fullbody-dark.png",
+          "sha256": "088ad92093fa92924fd586b8f25eb633c8bcbae074440d9295c56ed08e29f126",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Casquette, main levée et doigts, jambes et chaussures entièrement visibles sur les deux côtés et dans le vestiaire."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hb_moxxie-antarctica",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-06-hb_moxxie-antarctica-wardrobe.png",
+          "sha256": "f16a699fe5092ee45c5594cb809170366cf3e622bc73c261241785d99df7088b",
+          "dimensions": [
+            337,
+            718
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-06-hb_moxxie-antarctica-light.png",
+          "sha256": "088540d20c665ca5be6fabac14fb7c7b18ff8e6075a7f48f6bcff657f7bea911",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-06-hb_moxxie-antarctica-dark.png",
+          "sha256": "33b8ab4549d761fb2acccb16f98a4f843df2c7f3d0ab7a32b817e9454a978388",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Cornes, bonnet, sac, queue et bottes entièrement visibles ; détourage propre sur les deux fonds."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hb_millie-antarctica",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-07-hb_millie-antarctica-wardrobe.png",
+          "sha256": "a31b4b2effce89e1f9163495e06c8684eb5a4499f7ba3e285e2607304b5f24b5",
+          "dimensions": [
+            337,
+            718
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-07-hb_millie-antarctica-light.png",
+          "sha256": "4f3d8a1179166941c1492cb08af2cae98af5abd4565ed757abf51d349aae4d7d",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-07-hb_millie-antarctica-dark.png",
+          "sha256": "e86450d4400ec77ac37c980da51df9559580a7403548a3b347eceb19253c8a84",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Cornes, capuche, mains, queue et bottes entièrement visibles ; contour lisible sur les deux fonds."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hb_stolas-ozzies-formal",
+      "kind": "character_or_costume",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-08-hb_stolas-ozzies-formal-wardrobe.png",
+          "sha256": "8ce2fa4248a96854606e62d3e2c86485112d29721c9e716418b3ff156fc9e961",
+          "dimensions": [
+            337,
+            700
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-08-hb_stolas-ozzies-formal-light.png",
+          "sha256": "643b6c3150a2ea956c1768fbf845b376a6e43aff9d600dbc713ae850c33f777c",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-08-hb_stolas-ozzies-formal-dark.png",
+          "sha256": "c24f63c21acb28bfcdf1375dee8e8e4c25896c1f0b46561ec51e708f052693f5",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Coiffure, mains, pans longs, plumes et pieds à griffes restent entièrement dans les captures."
+      ],
+      "limitations": [
+        "Les pieds et jambes noirs perdent du contraste dans le fond sombre et le petit aperçu du vestiaire ; le contour reste présent et non coupé."
+      ]
+    },
+    {
+      "assetId": "hb_moxxie-human-disguise-karen",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-09-hb_moxxie-human-disguise-karen-wardrobe.png",
+          "sha256": "f1f84c5c3b3bf2acb18d01865c8365ee0c80e669b1297513083ae16752f89431",
+          "dimensions": [
+            337,
+            700
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-09-hb_moxxie-human-disguise-karen-light.png",
+          "sha256": "332b59a9be10e142f968689ad21439cce5d6000c2d135d49253a3f9369be31c4",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-09-hb_moxxie-human-disguise-karen-dark.png",
+          "sha256": "2a6d9bcc1c7392f1f85bbe28a986ee093454c258abf4a6ff11e17bbca4274f34",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Perruque haute, lunettes, sac, ourlet et petites pointes des pieds entièrement visibles ; robe rose lisible sur les deux fonds."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hb_blitzo-cat-disguise-cherub",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-hb_blitzo-cat-disguise-cherub-wardrobe.png",
+          "sha256": "b8380b06b547656e0d80b30fc9728e8c47a6cb1745f485ce7a1e36955956bcbd",
+          "dimensions": [
+            337,
+            735
+          ],
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-hb_blitzo-cat-disguise-cherub-light.png",
+          "sha256": "2ca501d6dffabe3b432e772e8d50c783057188edf01415ab573ad4c208bfb5a2",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-hb_blitzo-cat-disguise-cherub-dark.png",
+          "sha256": "b12836eab65c773b20ebe65ea1f93d6a2fb8524f513c1f3372148f1c0d52ec6f",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "wardrobePreviewComplete": true,
+        "bothMirroredCombatSidesVisible": true,
+        "fullSilhouetteContained": true,
+        "headHairEarsHornsAndFeetNotClipped": true,
+        "visibleAccessoriesNotClipped": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true,
+        "lightAndDarkBackgroundsReviewed": true
+      },
+      "observations": [
+        "Cornes, oreilles, moustaches, queue, griffes et pieds entièrement visibles ; silhouette correctement détourée et lisible."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "alastor-room-s1",
+      "kind": "stage",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-hz_kitty-s1-fullbody-stage-alastor-room-s1.png",
+          "sha256": "aa956044e7b18aa12ec918bb6b383f6a3d00fe3824ccd2ef01ced6310c8f01db",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-stage-alastor-room-s1-interface.png",
+          "sha256": "70a349416416ebc78f34549404a951c71e9df615240893303d8ca4af7855fed3",
+          "dimensions": [
+            1296,
+            1364
+          ],
+          "kind": "full-combat-interface",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "stageCompositionContained": true,
+        "fightersComplete": true,
+        "interfaceDoesNotClipFighters": true,
+        "noMissingImageObserved": true,
+        "noUnexpectedForegroundOcclusionObserved": true
+      },
+      "observations": [
+        "Composition chambre/bayou entièrement présentée ; raccord intérieur/extérieur visible, personnages lisibles des deux côtés.",
+        "Bandes latérales unies visibles à gauche et à droite : environ 165 px chacune dans la capture d’arène 1250×521, conservant la composition complète du décor."
+      ],
+      "limitations": [
+        "La présentation ne remplit pas toute la largeur du panneau ; les bandes latérales ne constituent pas une coupure de la source."
+      ]
+    },
+    {
+      "assetId": "valentino-lounge-s1",
+      "kind": "stage",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-hz_kitty-s1-fullbody-stage-valentino-lounge-s1.png",
+          "sha256": "f4ede286a2d0f26148be661bf2440e6427c094cd12df54c882bc9ddb52d7065d",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "valentino-lounge-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-stage-valentino-lounge-s1-interface.png",
+          "sha256": "08f1d41f9b72c1e9d943032bdf43cbb3300cada86764fd59aff49596b1c39a22",
+          "dimensions": [
+            1296,
+            1364
+          ],
+          "kind": "full-combat-interface",
+          "stageId": "valentino-lounge-s1"
+        }
+      ],
+      "checks": {
+        "stageCompositionContained": true,
+        "fightersComplete": true,
+        "interfaceDoesNotClipFighters": true,
+        "noMissingImageObserved": true,
+        "noUnexpectedForegroundOcclusionObserved": true
+      },
+      "observations": [
+        "Salon, arches, canapé et table lisibles dans le cadre ; interface et silhouettes ne subissent pas de coupure.",
+        "Bandes latérales unies visibles à gauche et à droite : environ 165 px chacune dans la capture d’arène 1250×521, conservant la composition complète du décor."
+      ],
+      "limitations": [
+        "La présentation ne remplit pas toute la largeur du panneau ; les bandes latérales ne constituent pas une coupure de la source."
+      ]
+    },
+    {
+      "assetId": "lilith-heaven-beach-s1",
+      "kind": "stage",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-hz_kitty-s1-fullbody-stage-lilith-heaven-beach-s1.png",
+          "sha256": "e581faa8f620759d9bf5bfc77e01c205d1182182cff25178fc78bfff818ebee4",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-stage-lilith-heaven-beach-s1-interface.png",
+          "sha256": "119445d835d99ef16c54bd2b2ad5b1ec820f44e5537031cd065e99ed6d7e5201",
+          "dimensions": [
+            1296,
+            1364
+          ],
+          "kind": "full-combat-interface",
+          "stageId": "lilith-heaven-beach-s1"
+        }
+      ],
+      "checks": {
+        "stageCompositionContained": true,
+        "fightersComplete": true,
+        "interfaceDoesNotClipFighters": true,
+        "noMissingImageObserved": true,
+        "noUnexpectedForegroundOcclusionObserved": true
+      },
+      "observations": [
+        "Plage, ciel, mer et chaise présentés dans le cadre ; bon contraste des contours sur le sable clair.",
+        "Bandes latérales unies visibles à gauche et à droite : environ 165 px chacune dans la capture d’arène 1250×521, conservant la composition complète du décor."
+      ],
+      "limitations": [
+        "La présentation ne remplit pas toute la largeur du panneau ; les bandes latérales ne constituent pas une coupure de la source."
+      ]
+    },
+    {
+      "assetId": "extermination-roof",
+      "kind": "stage",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "capturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-hz_kitty-s1-fullbody-stage-extermination-roof.png",
+          "sha256": "e3a96b9788f26b7a7f3482c37ab446d3bf7b83bff4251ddb1c6567649b3382ab",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "kind": "combat",
+          "stageId": "extermination-roof"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-prior-10-stage-extermination-roof-interface.png",
+          "sha256": "d60f7d5f944fe863ecd5c64ef09412fcb3d1d4756f806c9a1e9b5e4bd9a1a9a3",
+          "dimensions": [
+            1296,
+            1364
+          ],
+          "kind": "full-combat-interface",
+          "stageId": "extermination-roof"
+        }
+      ],
+      "checks": {
+        "stageCompositionContained": true,
+        "fightersComplete": true,
+        "interfaceDoesNotClipFighters": true,
+        "noMissingImageObserved": true,
+        "noUnexpectedForegroundOcclusionObserved": true
+      },
+      "observations": [
+        "Toit et ciel rouge présentés dans le cadre ; les personnages et leurs pieds restent complets sur la plateforme.",
+        "Bandes latérales unies visibles à gauche et à droite : environ 165 px chacune dans la capture d’arène 1250×521, conservant la composition complète du décor."
+      ],
+      "limitations": [
+        "La présentation ne remplit pas toute la largeur du panneau ; les bandes latérales ne constituent pas une coupure de la source."
+      ]
+    }
+  ],
+  "limitations": [
+    "Rendering and framing review at the captured desktop size (1440×1000 viewport); not a canon 1:1 fidelity certification.",
+    "Static idle frames only; animation cycles, attacks, moving stage edges, full matches, responsive mobile layouts and physical-device performance were not reviewed.",
+    "The two earlier stage interface duplicates in desktop-prior-00 were not separately re-reviewed; the final desktop-prior-10 stage captures were used.",
+    "Alpha cleanliness is judged at browser screenshot scale; native low-alpha pixel measurements are outside this review."
+  ],
+  "productionAssetsModified": false,
+  "newImagesGenerated": 0
+}

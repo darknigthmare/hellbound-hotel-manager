@@ -1,5 +1,9 @@
 # Audit de récupération du checkpoint V21 — 1er janvier 2027
 
+> **Mise à jour de vérification :** les 233 chemins ont depuis été ancrés dans `7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac`. Les 80 binaires ont tous été relus et leurs octets vérifiés, sans écart. Voir l’[erratum](V21_RECOVERY_VERIFICATION_ERRATUM_2027-01-01.md) et le [reçu](evidence/v21-anchored-object-verification.json). Le corps ci-dessous conserve le constat de la phase précédant cet ancrage.
+
+> **Mise à jour de vérification :** les 233 chemins ont depuis été ancrés dans `7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac`. Les 80 binaires ont tous été relus et leurs octets vérifiés, sans écart. Voir l’[erratum](V21_RECOVERY_VERIFICATION_ERRATUM_2027-01-01.md) et le [reçu](evidence/v21-anchored-object-verification.json). Le corps ci-dessous conserve le constat de la phase précédant cet ancrage.
+
 ## Résultat
 
 Le checkpoint V21 décrit bien **608 chemins et 565 blobs distincts**. La comparaison des dix branches actuelles n’en retrouve que **15 chemins prévus, correspondant à 14 blobs**, sous d’autres chemins de `master`. Aucun des 608 chemins ne possède actuellement le blob prévu à son emplacement prévu.

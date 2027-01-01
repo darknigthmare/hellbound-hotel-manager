@@ -1,0 +1,22 @@
+{
+  "reason": "Recover disk space after successful partial build and integrity checks; source files are preserved.",
+  "removedBuildOutputs": [
+    {
+      "directory": "dist",
+      "files": 570,
+      "bytes": 204048285
+    },
+    {
+      "directory": "dist-combat",
+      "files": 519,
+      "bytes": 203535864
+    }
+  ],
+  "evidenceRetained": [
+    "build-manager-partial.log",
+    "build-standalone-partial.log",
+    "standalone-integrity-partial.log",
+    "partial-standalone-manifest.json",
+    "partial-build-coverage.json"
+  ]
+}

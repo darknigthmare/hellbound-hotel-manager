@@ -1,0 +1,28 @@
+import { registerHooks } from 'node:module';
+import { existsSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+// Node strips TypeScript syntax but needs explicit extensions and type-only imports.
+// These in-memory loader adjustments preserve the runtime expressions; sources remain unchanged.
+registerHooks({
+  resolve(specifier, context, nextResolve) {
+    if (specifier.startsWith('.') && context.parentURL) {
+      const base = new URL(specifier, context.parentURL);
+      for (const suffix of ['.ts', '/index.ts']) {
+        const candidate = new URL(base.href + suffix);
+        if (existsSync(fileURLToPath(candidate))) return nextResolve(candidate.href, context);
+      }
+    }
+    return nextResolve(specifier, context);
+  },
+  load(url, context, nextLoad) {
+    if (url.endsWith('.ts')) {
+      let source = readFileSync(fileURLToPath(url), 'utf8');
+      // These imports contain interfaces/type aliases only in the inspected source.
+      source = source.replace(/import\s*\{([^}]*)\}\s*from\s*(['"])(\.\.\/types|\.\.\/\.\.\/types)\2\s*;/g,
+        (whole, names) => names.includes('type ') ? whole : whole.replace('import ', 'import type '));
+      return { format: 'module-typescript', source, shortCircuit: true };
+    }
+    return nextLoad(url, context);
+  },
+});

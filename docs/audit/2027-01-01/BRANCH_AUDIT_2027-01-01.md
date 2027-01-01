@@ -1,5 +1,7 @@
 # Audit des branches — 1er janvier 2027
 
+> **Consolidation vérifiée :** les **16 sources** historiques ont été ancrées dans le commit `7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac`. Leur SHA et leur taille correspondent aux sources. Voir le [reçu](evidence/v21-anchored-object-verification.json). Les comparaisons ci-dessous portent sur le master initial `a933259`.
+
 ## Résultat
 
 Sur les **100 chemins introduits par les cinq branches divergentes**, **76 sont identiques au même chemin sur master**, **6 sont identiques sous un autre chemin**, **3 ont été remplacés ou enrichis**, et **15 documents/snapshots n'ont pas de blob identique dans l'arbre courant de master**. Aucun des 58 fichiers d'image des deux branches de récupération n'est manquant : les **51 images V10 et 7 masters V14 sont identiques**.

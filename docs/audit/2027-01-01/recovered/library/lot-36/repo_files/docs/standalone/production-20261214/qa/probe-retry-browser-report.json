@@ -1,0 +1,322 @@
+{
+  "runName": "probe-retry",
+  "startedAt": "2026-12-14T10:10:54.799Z",
+  "target": "http://127.0.0.1:5189/combat.html",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "b592b7dff1eaa882bf440a0e736a566673b6e43d6dd4a779fbfd67258b1e2273",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "eeaefac1570f25df6173793f7d1b99f127c35d15ae039d979a09cc5a9a26aebf",
+    "src/lib/infernal-appearances.ts": "992170310be8ba3d095fb6fc5b725770f3ffe9f3a9aa138a33aa493d5c1ee9e5",
+    "src/lib/infernal-reserve.ts": "be047c8f2797d2b31d453146762491167e5f955a15f699a2f8a51975171a5423",
+    "src/lib/pentagram-stages.ts": "2a90ac0d6b24f52e3adc38f2ca1e72e78e1cb06312c5aa9c0fb98b826e3dbcee",
+    "src/lib/infernal-pose-anchors.ts": "525feecb75716361b53f4f6cfe09f3e296d26b8fabcbf7fbe242f5628d555161",
+    "src/styles/pentagram-arena.css": "b15b1ca7fbfb48586facbb4ebad50a91ad3c379d31aee2db7d04d8995fae5dd2",
+    "src/styles/infernal-authored-poses.css": "f6dbe4ef390f5ab19790d7fb6cc98cee157fa6cc7950b47e9f3ccf69137c966a",
+    "art/infernal-versus/production/reserve-assets.json": "fef39ea28fa6eefa0f5940b594623c237c2f00718e5117554e4a9b90fa97d0d5"
+  },
+  "checks": [
+    {
+      "name": "hz_kitty-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+        "/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 308.5903625488281,
+          "right": 435.126953125,
+          "y": 536.5530700683594,
+          "bottom": 834.4286804199219
+        },
+        {
+          "x": 1004.857421875,
+          "right": 1131.3940124511719,
+          "y": 536.5530700683594,
+          "bottom": 834.4286804199219
+        }
+      ]
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: lilith-heaven-beach-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: alastor-room-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+        "/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: alastor-room-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 308.5903625488281,
+          "right": 435.126953125,
+          "y": 536.5530700683594,
+          "bottom": 834.4286804199219
+        },
+        {
+          "x": 1004.857421875,
+          "right": 1131.3940124511719,
+          "y": 536.5530700683594,
+          "bottom": 834.4286804199219
+        }
+      ]
+    },
+    {
+      "name": "hz_kitty-s1-fullbody: alastor-room-s1 faces J1 right / mannequin left",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "hz_kitty-s1-fullbody",
+      "kind": "wardrobe-selection",
+      "screenshot": "probe-retry-hz_kitty-s1-fullbody-wardrobe.png"
+    },
+    {
+      "assetId": "hz_kitty-s1-fullbody",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "combat",
+      "screenshot": "probe-retry-hz_kitty-s1-fullbody-light.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 357.09375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 877.09375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5189/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 308.5903625488281,
+            "right": 435.126953125,
+            "y": 536.5530700683594,
+            "bottom": 834.4286804199219
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1004.857421875,
+            "right": 1131.3940124511719,
+            "y": 536.5530700683594,
+            "bottom": 834.4286804199219
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_kitty-s1-fullbody",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "full-combat-interface",
+      "screenshot": "probe-retry-stage-lilith-heaven-beach-s1-interface.png"
+    },
+    {
+      "assetId": "hz_kitty-s1-fullbody",
+      "stageId": "alastor-room-s1",
+      "kind": "combat",
+      "screenshot": "probe-retry-hz_kitty-s1-fullbody-dark.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 357.09375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 877.09375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5189/assets/production/continuation-20261214/stages/alastor-room-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 308.5903625488281,
+            "right": 435.126953125,
+            "y": 536.5530700683594,
+            "bottom": 834.4286804199219
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1004.857421875,
+            "right": 1131.3940124511719,
+            "y": 536.5530700683594,
+            "bottom": 834.4286804199219
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_kitty-s1-fullbody",
+      "stageId": "alastor-room-s1",
+      "kind": "full-combat-interface",
+      "screenshot": "probe-retry-stage-alastor-room-s1-interface.png"
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "completedAt": "2026-12-14T10:11:11.595Z",
+  "status": "capture_complete_pending_visual_review"
+}

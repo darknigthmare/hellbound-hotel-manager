@@ -1,5 +1,7 @@
 # Annexe bible — audit de couverture 2026-12-15
 
+> **Lecture au 1er janvier 2027 :** les compléments du 16 décembre et un classeur de 129 onglets existent. Des lots de production absents des branches actives ont aussi été retrouvés et archivés. Cet inventaire reste daté : consulter le [bilan de réconciliation](../audit/2027-01-01/README.md) avant de compter une fiche ou une ancienne lacune comme un contenu actuel manquant. Les 103 lacunes narratives du générateur correspondent notamment à un ancien registre ; 101 sont déjà raccordées au runtime.
+
 Inventaire documentaire de master, sans certification visuelle ni vérification exhaustive des épisodes. Les absences du registre ne prouvent pas une absence du dépôt. Les états historiques sont conservés séparément.
 
 ## Sources immuables

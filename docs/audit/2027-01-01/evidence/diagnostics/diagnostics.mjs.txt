@@ -1,0 +1,32 @@
+import './diagnostic-loader.mjs';
+import { writeFileSync } from 'node:fs';
+const combat = await import('./source/src/lib/pentagram-combat.ts');
+const shift = await import('./source/src/lib/hotel-shift.ts');
+const resolution = await import('./source/src/lib/hotel-shift-resolution.ts');
+const fighter = {name:'Audit',power:13,range:70,speed:70,guard:65,tensionGain:12,basicMove:'Light',heavyMove:'Heavy',specialMove:'Special',style:'balanced'};
+const neutral = {one:{left:false,right:false,guard:false},two:{left:false,right:false,guard:false}};
+const attacks = [];
+for (const posture of ['idle','jump','crouch','guard']) {
+  let state = {...combat.createCombatState(fighter,fighter),positionOne:40,positionTwo:47};
+  const inputs = structuredClone(neutral);
+  if(posture==='jump') state=combat.resolveCombatPoseAction(state,'two','jump',fighter,fighter);
+  if(posture==='crouch') inputs.two.crouch=true;
+  if(posture==='guard') inputs.two.guard=true;
+  state=combat.stepCombat(state,inputs,0,fighter,fighter);
+  const initialPosture=state.actionTwo;
+  state=combat.resolveCombatAttack(state,'one','light',fighter,fighter);
+  state=combat.stepCombat(state,inputs,250,fighter,fighter);
+  attacks.push({posture,initialPosture,hpAfter:state.hpTwo,damage:100-state.hpTwo,finalPosture:state.actionTwo});
+}
+const room={number:'101',status:'messy',repairCost:20,maintenanceNotes:'',occupantId:null,occupantIds:[]};
+const state={rooms:[room],characters:[],incidents:[],staffTasks:[],resourceLedger:[],relationships:[],gameplayMeta:{campaignDay:1,completedMilestones:[],resolvedIncidentIds:[],appliedTaskIds:[],staffFatigue:{},dailyDonationAmounts:{},dailySessionCounts:{}},reputation:{internalTrust:50,redemptionCredibility:50}};
+const inventory={clean:5};
+const first=shift.selectHotelShiftMission(state);
+const firstResult=resolution.applyHotelShiftMissionCompletion(first,state,inventory);
+state.gameplayMeta.campaignDay=2;
+room.status='messy';
+const second=shift.selectHotelShiftMission(state);
+const secondResult=resolution.applyHotelShiftMissionCompletion(second,state,inventory);
+const result={commit:'a933259a12cb393577edb5b16e6e31540c706848',method:'Native Node TypeScript execution through extension/type-only import compatibility hook; no runtime expressions edited',combatAttacks:attacks,roomRepeat:{firstMission:first.id,firstResult,secondMission:second.id,secondResult,roomStatus:room.status,remainingCleaningSupplies:inventory.clean,markers:state.gameplayMeta.completedMilestones}};
+writeFileSync(new URL('./diagnostic-results.json',import.meta.url),JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify(result,null,2));

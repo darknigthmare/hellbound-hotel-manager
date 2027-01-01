@@ -1,0 +1,800 @@
+{
+  "runName": "desktop-05",
+  "startedAt": "2026-12-14T12:53:50.238Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "57810078b1c748c25d38c6b7b9a328dbaf85ded14d83be423376b0bdff45b0de",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "a0749e7d97bf3173378d3462d5d1454a02efebf417daed91954e3a82830966cf",
+    "src/lib/infernal-pose-anchors.ts": "29ac44950e727f97866cc73ef56a6c55ebf31f8ed154fe82984e4e1c8d21bfbb",
+    "src/styles/pentagram-arena.css": "3488cfc14d39f702de7e4fb7f9516dd9c20201bdb64ef1bdd73e99aa9aa151f3",
+    "src/styles/infernal-authored-poses.css": "9ec14d1aa563bf31fe62c8a3b235bff7523db1137642d356c7a358afc8d09ac7",
+    "art/infernal-versus/production/reserve-assets.json": "963703c99ba2f75e0e4597c5fb8055cce32903f314536c8d32655400d75da48a"
+  },
+  "checks": [
+    {
+      "name": "charlie-rainbow-tux-pilot: J1 wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: Mannequin wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: requested stage lilith-heaven-beach-s1 is active",
+      "ok": true,
+      "details": "lilith-heaven-beach-s1"
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp",
+        "/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp"
+      ]
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 317.4701232910156,
+          "right": 450.4647216796875,
+          "y": 573.4748229980469,
+          "bottom": 867.3141784667969
+        },
+        {
+          "x": 989.5196533203125,
+          "right": 1122.5142517089844,
+          "y": 573.4748229980469,
+          "bottom": 867.3141784667969
+        }
+      ]
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: lilith-heaven-beach-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: J1 wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: Mannequin wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: requested stage alastor-room-s1 is active",
+      "ok": true,
+      "details": "alastor-room-s1"
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: alastor-room-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp",
+        "/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp"
+      ]
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: alastor-room-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 317.4701232910156,
+          "right": 450.4647216796875,
+          "y": 573.4748229980469,
+          "bottom": 867.3141784667969
+        },
+        {
+          "x": 989.5196533203125,
+          "right": 1122.5142517089844,
+          "y": 573.4748229980469,
+          "bottom": 867.3141784667969
+        }
+      ]
+    },
+    {
+      "name": "charlie-rainbow-tux-pilot: alastor-room-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: requested stage charlie-vaggie-bedroom-s1 is active",
+      "ok": true,
+      "details": "charlie-vaggie-bedroom-s1"
+    },
+    {
+      "name": "charlie-vaggie-bedroom-s1: selected scenery path used",
+      "ok": true,
+      "details": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-c/stages/charlie-vaggie-bedroom-s1.webp\")"
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: charlie-vaggie-bedroom-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+        "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp"
+      ]
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: charlie-vaggie-bedroom-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 334.62420654296875,
+          "right": 408.2858581542969,
+          "y": 593.6560974121094,
+          "bottom": 850.7655334472656
+        },
+        {
+          "x": 1031.6985168457031,
+          "right": 1105.3601684570312,
+          "y": 593.6560974121094,
+          "bottom": 850.7655334472656
+        }
+      ]
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: charlie-vaggie-bedroom-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: requested stage heaven-embassy-conference-s1 is active",
+      "ok": true,
+      "details": "heaven-embassy-conference-s1"
+    },
+    {
+      "name": "heaven-embassy-conference-s1: selected scenery path used",
+      "ok": true,
+      "details": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-c/stages/heaven-embassy-conference-s1.webp\")"
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: heaven-embassy-conference-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+        "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp"
+      ]
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: heaven-embassy-conference-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 334.62420654296875,
+          "right": 408.2858581542969,
+          "y": 593.6560974121094,
+          "bottom": 850.7655334472656
+        },
+        {
+          "x": 1031.6985168457031,
+          "right": 1105.3601684570312,
+          "y": 593.6560974121094,
+          "bottom": 850.7655334472656
+        }
+      ]
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: heaven-embassy-conference-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: requested stage blitz-apartment-s2 is active",
+      "ok": true,
+      "details": "blitz-apartment-s2"
+    },
+    {
+      "name": "blitz-apartment-s2: selected scenery path used",
+      "ok": true,
+      "details": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-c/stages/blitz-apartment-s2.webp\")"
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: blitz-apartment-s2 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+        "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp"
+      ]
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: blitz-apartment-s2 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 334.62420654296875,
+          "right": 408.2858581542969,
+          "y": 593.6560974121094,
+          "bottom": 850.7655334472656
+        },
+        {
+          "x": 1031.6985168457031,
+          "right": 1105.3601684570312,
+          "y": 593.6560974121094,
+          "bottom": 850.7655334472656
+        }
+      ]
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: blitz-apartment-s2 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "charlie-pilot-shirt-2019-reconstructed-c: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "charlie-rainbow-tux-pilot",
+      "kind": "wardrobe-selection",
+      "screenshot": "desktop-05-charlie-rainbow-tux-pilot-wardrobe.png"
+    },
+    {
+      "assetId": "charlie-rainbow-tux-pilot",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "combat",
+      "screenshot": "desktop-05-charlie-rainbow-tux-pilot-light.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 391.59375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 911.59375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 317.4701232910156,
+            "right": 450.4647216796875,
+            "y": 573.4748229980469,
+            "bottom": 867.3141784667969
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 989.5196533203125,
+            "right": 1122.5142517089844,
+            "y": 573.4748229980469,
+            "bottom": 867.3141784667969
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "charlie-rainbow-tux-pilot",
+      "stageId": "alastor-room-s1",
+      "kind": "combat",
+      "screenshot": "desktop-05-charlie-rainbow-tux-pilot-dark.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 391.59375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 911.59375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/alastor-room-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 317.4701232910156,
+            "right": 450.4647216796875,
+            "y": 573.4748229980469,
+            "bottom": 867.3141784667969
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 989.5196533203125,
+            "right": 1122.5142517089844,
+            "y": 573.4748229980469,
+            "bottom": 867.3141784667969
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "charlie-pilot-shirt-2019-reconstructed-c",
+      "stageId": "charlie-vaggie-bedroom-s1",
+      "kind": "combat",
+      "screenshot": "desktop-05-charlie-pilot-shirt-2019-reconstructed-c-stage-charlie-vaggie-bedroom-s1.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 391.59375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 911.59375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-c/stages/charlie-vaggie-bedroom-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 334.62420654296875,
+            "right": 408.2858581542969,
+            "y": 593.6560974121094,
+            "bottom": 850.7655334472656
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1031.6985168457031,
+            "right": 1105.3601684570312,
+            "y": 593.6560974121094,
+            "bottom": 850.7655334472656
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "charlie-pilot-shirt-2019-reconstructed-c",
+      "stageId": "charlie-vaggie-bedroom-s1",
+      "kind": "full-combat-interface",
+      "screenshot": "desktop-05-stage-charlie-vaggie-bedroom-s1-interface.png"
+    },
+    {
+      "assetId": "charlie-pilot-shirt-2019-reconstructed-c",
+      "stageId": "heaven-embassy-conference-s1",
+      "kind": "combat",
+      "screenshot": "desktop-05-charlie-pilot-shirt-2019-reconstructed-c-stage-heaven-embassy-conference-s1.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 391.59375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 911.59375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-c/stages/heaven-embassy-conference-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 334.62420654296875,
+            "right": 408.2858581542969,
+            "y": 593.6560974121094,
+            "bottom": 850.7655334472656
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1031.6985168457031,
+            "right": 1105.3601684570312,
+            "y": 593.6560974121094,
+            "bottom": 850.7655334472656
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "charlie-pilot-shirt-2019-reconstructed-c",
+      "stageId": "heaven-embassy-conference-s1",
+      "kind": "full-combat-interface",
+      "screenshot": "desktop-05-stage-heaven-embassy-conference-s1-interface.png"
+    },
+    {
+      "assetId": "charlie-pilot-shirt-2019-reconstructed-c",
+      "stageId": "blitz-apartment-s2",
+      "kind": "combat",
+      "screenshot": "desktop-05-charlie-pilot-shirt-2019-reconstructed-c-stage-blitz-apartment-s2.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 391.59375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 911.59375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-c/stages/blitz-apartment-s2.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 334.62420654296875,
+            "right": 408.2858581542969,
+            "y": 593.6560974121094,
+            "bottom": 850.7655334472656
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 564.796875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 874.78125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 503.984375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 863.984375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1031.6985168457031,
+            "right": 1105.3601684570312,
+            "y": 593.6560974121094,
+            "bottom": 850.7655334472656
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "charlie-pilot-shirt-2019-reconstructed-c",
+      "stageId": "blitz-apartment-s2",
+      "kind": "full-combat-interface",
+      "screenshot": "desktop-05-stage-blitz-apartment-s2-interface.png"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "status": "failed",
+  "failure": "page.waitForFunction: Target crashed \n    at launch (/workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-c/qa/browser-review.mjs:81:16)\n    at async file:///workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-c/qa/browser-review.mjs:130:7",
+  "failureCaptureError": "Error: page.screenshot: Target crashed \nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+}

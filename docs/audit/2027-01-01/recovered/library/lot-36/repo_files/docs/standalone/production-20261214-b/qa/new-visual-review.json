@@ -1,0 +1,1079 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "scope": "Visual review of desktop-new and final mobile-new captures for continuation-20261214-b.",
+  "reviewer": "costumes subagent",
+  "status": "passed_with_non_blocking_observations",
+  "uniqueAssetsReviewed": 11,
+  "desktopAssetsReviewed": 11,
+  "desktopCapturesVisuallyReviewed": 30,
+  "mobileCapturesVisuallyReviewed": 18,
+  "finalMobileReportRunsReviewed": [
+    "mobile-new-03",
+    "mobile-new-06",
+    "mobile-new-07"
+  ],
+  "olderMobileSnapshotReviewed": "mobile-new-01",
+  "blockingIssues": [],
+  "method": "Browser reports used to associate captures with assets. All eight desktop character/costume pairs were inspected on light and dark backgrounds plus their complete wardrobe previews. Three new stages and full interface captures were inspected on desktop and mobile. Mobile Lucifer, Adam and Alastor use final captures whose source hashes match the current code at review; Clara mobile is explicitly limited to its older snapshot. Temporary PIL contact sheets combined QA screenshots only; production assets were not changed.",
+  "inputBrowserReports": [
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-new-00-browser-report.json",
+      "sha256": "3d7efd410782ea73ff673a94d4b0a5d73837aaa99c8a95a8ea0904166ff72def",
+      "runName": "desktop-new-00",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:48:29.488Z",
+      "sourceHashMismatchesAtReview": [
+        "src/components/PentagramLiveFight.tsx",
+        "src/lib/infernal-pose-anchors.ts",
+        "src/styles/infernal-authored-poses.css",
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-new-01-browser-report.json",
+      "sha256": "c16463876fc42d6dfa625e9ab2cbff28cb585e451b315605387e4957e523c56f",
+      "runName": "desktop-new-01",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:48:41.726Z",
+      "sourceHashMismatchesAtReview": [
+        "src/components/PentagramLiveFight.tsx",
+        "src/lib/infernal-pose-anchors.ts",
+        "src/styles/infernal-authored-poses.css",
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-new-02-browser-report.json",
+      "sha256": "c7b684eacaf6e6465402aa9585d85c390f01685f0aa62f4e1d984962c540038f",
+      "runName": "desktop-new-02",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:48:53.564Z",
+      "sourceHashMismatchesAtReview": [
+        "src/components/PentagramLiveFight.tsx",
+        "src/lib/infernal-pose-anchors.ts",
+        "src/styles/infernal-authored-poses.css",
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-new-03-browser-report.json",
+      "sha256": "d675090ae8c02e4a8f51f5e8f0c672ec0f969d9ed8439813893c7c99b8bd1783",
+      "runName": "desktop-new-03",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:49:05.731Z",
+      "sourceHashMismatchesAtReview": [
+        "src/components/PentagramLiveFight.tsx",
+        "src/lib/infernal-pose-anchors.ts",
+        "src/styles/infernal-authored-poses.css",
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-new-04-browser-report.json",
+      "sha256": "93961446e357db91c8d8fd605d3e20ac0ba6e2a74dda904f3cb134a2eccfabc6",
+      "runName": "desktop-new-04",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:49:17.783Z",
+      "sourceHashMismatchesAtReview": [
+        "src/components/PentagramLiveFight.tsx",
+        "src/lib/infernal-pose-anchors.ts",
+        "src/styles/infernal-authored-poses.css",
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-new-05-browser-report.json",
+      "sha256": "f5b65d908192bb7f4169c311387b35c8af87f626187a54a403b1d62378ed0835",
+      "runName": "desktop-new-05",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:49:29.859Z",
+      "sourceHashMismatchesAtReview": [
+        "src/components/PentagramLiveFight.tsx",
+        "src/lib/infernal-pose-anchors.ts",
+        "src/styles/infernal-authored-poses.css",
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-new-06-browser-report.json",
+      "sha256": "e84a72b9cd8e697f970938b22a73d2f44c92d5c88e95777cb0272bad3d107487",
+      "runName": "desktop-new-06",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:52:27.062Z",
+      "sourceHashMismatchesAtReview": [
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-browser-report.json",
+      "sha256": "3fb793dc303e24fd23e2763e20dfa979fa7e9826e7fd3965b52317d813499470",
+      "runName": "desktop-new-07",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "completedAt": "2026-12-14T10:50:08.736Z",
+      "sourceHashMismatchesAtReview": [
+        "src/components/PentagramLiveFight.tsx",
+        "src/lib/infernal-pose-anchors.ts",
+        "src/styles/infernal-authored-poses.css",
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/mobile-new-01-browser-report.json",
+      "sha256": "f0e8cdd11f9a0739d2cebbf5eabb97871998b07b93be985ed321d246886a113f",
+      "runName": "mobile-new-01",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "completedAt": "2026-12-14T10:50:32.222Z",
+      "sourceHashMismatchesAtReview": [
+        "src/components/PentagramLiveFight.tsx",
+        "src/lib/infernal-pose-anchors.ts",
+        "src/styles/infernal-authored-poses.css",
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/mobile-new-03-browser-report.json",
+      "sha256": "741db4de5c801445ca5c2c06eb5d9f2f4b122f2813f09b14da5ae0a79f161bac",
+      "runName": "mobile-new-03",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "completedAt": "2026-12-14T10:52:37.991Z",
+      "sourceHashMismatchesAtReview": [
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/mobile-new-06-browser-report.json",
+      "sha256": "eb047a8155f6f612d1c51ec4c301d8ebee2864fd45c291c9fb704e1b3286fb98",
+      "runName": "mobile-new-06",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "completedAt": "2026-12-14T10:52:49.450Z",
+      "sourceHashMismatchesAtReview": [
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-browser-report.json",
+      "sha256": "1a3aabccdfa617e8492edfedb9b943cab1dcf1c42a00e9062afbdf6eb5125df9",
+      "runName": "mobile-new-07",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "completedAt": "2026-12-14T10:53:14.532Z",
+      "sourceHashMismatchesAtReview": [
+        "art/infernal-versus/production/reserve-assets.json"
+      ]
+    }
+  ],
+  "browserReportSummary": {
+    "checks": 150,
+    "failedChecks": 0,
+    "pageErrors": 0,
+    "failedResponses": 0,
+    "requestFailures": 0,
+    "clippedAtStageFlags": 0
+  },
+  "observedNonBlockingIssues": [
+    {
+      "assetId": "hz_travis-pilot-fullbody",
+      "issue": "Dark garment and feet have reduced contrast in the dark scene and wardrobe preview."
+    },
+    {
+      "assetId": "alastor-broken-staff-s1",
+      "issue": "Wardrobe figure is smaller because the native file has large transparent margins; arena scale is legible."
+    },
+    {
+      "assetIds": [
+        "hh-pentious-airship",
+        "lucifer-workshop-s1",
+        "rosie-emporium-s1"
+      ],
+      "issue": "Contained scenic composition leaves solid side bands on desktop and a solid upper area on mobile."
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-00-hz_odette_carmine-s1-fullbody-wardrobe.png",
+          "sha256": "cfa7799ca3be9b733f48feb2e4fd1aa568c25d087f346aa0c212cfede88249b0",
+          "dimensions": [
+            337,
+            756
+          ],
+          "platform": "desktop",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-00-hz_odette_carmine-s1-fullbody-light.png",
+          "sha256": "3401065d8d14006df8e79663c5d112ddd620766f2661e9eb5a3c3550fed6c7b4",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-00-hz_odette_carmine-s1-fullbody-dark.png",
+          "sha256": "c19f21e7d6146ed4dc5c6c7787d3ef310842e59cfc2d9813e5be3021a17847b6",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [],
+      "checks": {
+        "desktopWardrobePreviewComplete": true,
+        "desktopBothMirroredCombatSidesVisible": true,
+        "desktopFullSilhouetteContained": true,
+        "desktopLightAndDarkReviewed": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true
+      },
+      "observations": [
+        "Coiffure, lunettes, tablette, mains et pieds complets ; silhouette claire lisible sur les deux fonds."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "hz_clara_carmine-s1-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-01-hz_clara_carmine-s1-fullbody-wardrobe.png",
+          "sha256": "4ec76f6cf7490692826a8451292650ee906069c39467ef2c6cb75f42bd8c47db",
+          "dimensions": [
+            337,
+            756
+          ],
+          "platform": "desktop",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-01-hz_clara_carmine-s1-fullbody-light.png",
+          "sha256": "7eb5a7f1de4ac80cf6e2c3fd9ec21b64ac311cb83cba7edbcba5bf73955db422",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-01-hz_clara_carmine-s1-fullbody-dark.png",
+          "sha256": "ffeed8b0f6f5441f8ec04e192cf817ba43db0c40fb7ec9323ea499f61269b592",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-01-hz_clara_carmine-s1-fullbody-wardrobe.png",
+          "sha256": "df5d4d835887ea7f27f3f3972f1d0a2a07cc75eff678b57b6490a223d0a419da",
+          "dimensions": [
+            360,
+            462
+          ],
+          "platform": "mobile",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-01-hz_clara_carmine-s1-fullbody-light.png",
+          "sha256": "20cffd2257036e2be2850d1f0f232b6b0fc29af41ffaa99e1d92779d30c56814",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-01-hz_clara_carmine-s1-fullbody-dark.png",
+          "sha256": "6b219f9cc5bf2ce01cb183a023557d3cf35f799e48f88d0c86eb4db6f040e9de",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "desktopWardrobePreviewComplete": true,
+        "desktopBothMirroredCombatSidesVisible": true,
+        "desktopFullSilhouetteContained": true,
+        "desktopLightAndDarkReviewed": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true
+      },
+      "observations": [
+        "Coiffure haute, mains et bottes complètes ; aperçu de vestiaire complet et silhouette lisible sur les deux fonds."
+      ],
+      "limitations": [
+        "Mobile-new-01 possède des hashes précédents de PentagramLiveFight.tsx, infernal-pose-anchors.ts et infernal-authored-poses.css ; revue limitée à la capture effectivement vue."
+      ],
+      "mobileReview": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "completedAt": "2026-12-14T10:50:32.222Z",
+        "sourceHashMismatchesAtReview": [
+          "src/components/PentagramLiveFight.tsx",
+          "src/lib/infernal-pose-anchors.ts",
+          "src/styles/infernal-authored-poses.css",
+          "art/infernal-versus/production/reserve-assets.json"
+        ],
+        "finalRevisionCapture": false,
+        "bothBackgroundsReviewed": true,
+        "wardrobePreviewComplete": true,
+        "bothFightersFullyContained": true,
+        "notes": "Capture visuellement complète, mais issue de la révision précédant les dernières modifications de rendu ; ne constitue pas un nouveau contrôle du code final."
+      }
+    },
+    {
+      "assetId": "hz_travis-pilot-fullbody",
+      "kind": "character_or_costume",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-02-hz_travis-pilot-fullbody-wardrobe.png",
+          "sha256": "5681bfd056e6fd47bd6f2e4189ceb1363e8279ae8b85a149c4ed3e20840d2901",
+          "dimensions": [
+            337,
+            756
+          ],
+          "platform": "desktop",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-02-hz_travis-pilot-fullbody-light.png",
+          "sha256": "b9fb626358a6b1d2e434cb59f02b4021b492ad9ec7de3c3af6de9cd86612ae6c",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-02-hz_travis-pilot-fullbody-dark.png",
+          "sha256": "cf435ce5e13734f2d073cd9409855a2c282a94b7fd701c934d56a0465107db59",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [],
+      "checks": {
+        "desktopWardrobePreviewComplete": true,
+        "desktopBothMirroredCombatSidesVisible": true,
+        "desktopFullSilhouetteContained": true,
+        "desktopLightAndDarkReviewed": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true
+      },
+      "observations": [
+        "Chapeau, coiffure, bras, pans de vêtement et chaussures complets ; pas de frange alpha colorée."
+      ],
+      "limitations": [
+        "Vêtements et chaussures sombres peu contrastés dans le vestiaire et certaines zones du fond sombre, sans disparition ni coupure du contour."
+      ]
+    },
+    {
+      "assetId": "lucifer-six-wings-battle-s1",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-03-lucifer-six-wings-battle-s1-wardrobe.png",
+          "sha256": "8bf2c1d54c0d027e170ac87aaf87de92c2135f184e1e69ded740100e7dada43e",
+          "dimensions": [
+            337,
+            737
+          ],
+          "platform": "desktop",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-03-lucifer-six-wings-battle-s1-light.png",
+          "sha256": "e0ebdd2027ced8b1a20b006dd84967ad70c5ebdfe618e99845758ef28aa0c09f",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-03-lucifer-six-wings-battle-s1-dark.png",
+          "sha256": "6000c7f28d7a9c6d78eede72fd48b9b31d2e577d8184d55b598cf72ae717b68c",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-03-lucifer-six-wings-battle-s1-wardrobe.png",
+          "sha256": "e12b4c6a49d24a37933e8ebe9d21854f48590d4f7b2d5854c2fba6280fc4289a",
+          "dimensions": [
+            360,
+            474
+          ],
+          "platform": "mobile",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-03-lucifer-six-wings-battle-s1-light.png",
+          "sha256": "76ccf8eb28ae115344e6a91f9d48b0245f4147c0e6d38084408f8ed5fea59066",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-03-lucifer-six-wings-battle-s1-dark.png",
+          "sha256": "6dad7a8fd0c919bd6885a21d1341a2b61224dc6d44f7e774de837a0cb669ecbb",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "desktopWardrobePreviewComplete": true,
+        "desktopBothMirroredCombatSidesVisible": true,
+        "desktopFullSilhouetteContained": true,
+        "desktopLightAndDarkReviewed": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true
+      },
+      "observations": [
+        "Les six ailes, le chapeau, les mains et les pieds sont complets sur les deux fonds et dans le vestiaire."
+      ],
+      "limitations": [],
+      "mobileReview": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "completedAt": "2026-12-14T10:52:37.991Z",
+        "sourceHashMismatchesAtReview": [
+          "art/infernal-versus/production/reserve-assets.json"
+        ],
+        "finalRevisionCapture": false,
+        "bothBackgroundsReviewed": true,
+        "wardrobePreviewComplete": true,
+        "bothFightersFullyContained": true,
+        "notes": "Les six ailes sont complètes après correction ; marge latérale visible minimale d’environ 4,5 px au seuil alpha>16."
+      }
+    },
+    {
+      "assetId": "angel-six-arms-arsenal-s1e4",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-04-angel-six-arms-arsenal-s1e4-wardrobe.png",
+          "sha256": "0bb5149b6dfb56f486fe53ce4aa733ea3fbee854a99f18e0a43e0aa06a00ce03",
+          "dimensions": [
+            337,
+            718
+          ],
+          "platform": "desktop",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-04-angel-six-arms-arsenal-s1e4-light.png",
+          "sha256": "05b7f43ff31a1a2dfd394135dfae0d88866f6a49f7cc5de591a0849583f31a2a",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-04-angel-six-arms-arsenal-s1e4-dark.png",
+          "sha256": "c23af964a83668dc24800ac6e2888b1f6e4e3a63fd78337372051a1a430b61b1",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [],
+      "checks": {
+        "desktopWardrobePreviewComplete": true,
+        "desktopBothMirroredCombatSidesVisible": true,
+        "desktopFullSilhouetteContained": true,
+        "desktopLightAndDarkReviewed": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true
+      },
+      "observations": [
+        "Six bras et six armes distincts, tous les canons et les pieds complets. Aucun fragment magenta visible autour de la taille dans le compositing du navigateur."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "vaggie-battle-s1",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-05-vaggie-battle-s1-wardrobe.png",
+          "sha256": "c3f53309c1fcf908ec60d29f5916bdd511601d16f84aa6a6fe71159db4d9b337",
+          "dimensions": [
+            337,
+            754
+          ],
+          "platform": "desktop",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-05-vaggie-battle-s1-light.png",
+          "sha256": "0299b6f05525d88fdecb77836cc058d79faae146bd5ed102d82a91fdf9f541a7",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-05-vaggie-battle-s1-dark.png",
+          "sha256": "fd89d50b363e7e31a6bbee53df9dffb42ac794f5989045050f72c46cccc2fc91",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [],
+      "checks": {
+        "desktopWardrobePreviewComplete": true,
+        "desktopBothMirroredCombatSidesVisible": true,
+        "desktopFullSilhouetteContained": true,
+        "desktopLightAndDarkReviewed": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true
+      },
+      "observations": [
+        "Coiffure, ruban, deux extrémités de la lance et pieds complets ; détourage propre sur les deux fonds."
+      ],
+      "limitations": []
+    },
+    {
+      "assetId": "adam-unmasked-s1",
+      "kind": "character_or_costume",
+      "status": "pass",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-06-adam-unmasked-s1-wardrobe.png",
+          "sha256": "8b7aa3ad9c74a2163251dfd435855f02b1e8c531edd5d70806e0e6cf7cc07679",
+          "dimensions": [
+            337,
+            718
+          ],
+          "platform": "desktop",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-06-adam-unmasked-s1-light.png",
+          "sha256": "1ffb9ca8f4485f39b6b7f70b93e2c02c40bb703c8171bf4aaa6ddfa3c1c4123d",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-06-adam-unmasked-s1-dark.png",
+          "sha256": "dac1508ac5ccb41c9814ce01bcdc2c08cf5eb4fe04eb409d6bd94aa10eb8eea7",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-06-adam-unmasked-s1-wardrobe.png",
+          "sha256": "dd8338446ab6055f9e2f412e7204017461fa6892e32c787eeb1bf2741dd09cd8",
+          "dimensions": [
+            360,
+            456
+          ],
+          "platform": "mobile",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-06-adam-unmasked-s1-light.png",
+          "sha256": "d44445214004de91483e8c651f14c62c241079f01a74bfbd6376a8f16f1db2dd",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-06-adam-unmasked-s1-dark.png",
+          "sha256": "cc715e00c46a0b132f08d10ace4b492668b98e4699c743bfe4cd6cc800b71df6",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "desktopWardrobePreviewComplete": true,
+        "desktopBothMirroredCombatSidesVisible": true,
+        "desktopFullSilhouetteContained": true,
+        "desktopLightAndDarkReviewed": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true
+      },
+      "observations": [
+        "Captures remplacées du rapport desktop-new-06 terminé à 10:52:27Z inspectées : halo, ailes, mains et pointes de robe complets après agrandissement."
+      ],
+      "limitations": [],
+      "mobileReview": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "completedAt": "2026-12-14T10:52:49.450Z",
+        "sourceHashMismatchesAtReview": [
+          "art/infernal-versus/production/reserve-assets.json"
+        ],
+        "finalRevisionCapture": false,
+        "bothBackgroundsReviewed": true,
+        "wardrobePreviewComplete": true,
+        "bothFightersFullyContained": true,
+        "notes": "Halo, ailes et robe complets ; marge latérale visible minimale d’environ 2,3 px au seuil alpha>16, serrée mais sans coupe dans les captures finales."
+      }
+    },
+    {
+      "assetId": "alastor-broken-staff-s1",
+      "kind": "character_or_costume",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-alastor-broken-staff-s1-wardrobe.png",
+          "sha256": "5f30fe2cd7c07fe1e8fe1e39f400a3109f63102d05a645a1cc4c7eccf593ed69",
+          "dimensions": [
+            337,
+            737
+          ],
+          "platform": "desktop",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-alastor-broken-staff-s1-light.png",
+          "sha256": "c152b398a0068cd565fae05151dd2de05614d6ed652694c81281925de28a57a6",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-alastor-broken-staff-s1-dark.png",
+          "sha256": "12043765615d1ea2369f9ff65b650f685d5067e4457509febe5d458657876bd1",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-alastor-broken-staff-s1-wardrobe.png",
+          "sha256": "81ab2df1edbc1bdffae3fa1587855d3197c643105770e770c8bd38da6616ea58",
+          "dimensions": [
+            360,
+            456
+          ],
+          "platform": "mobile",
+          "kind": "wardrobe-selection",
+          "stageId": null
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-alastor-broken-staff-s1-light.png",
+          "sha256": "4f08ff61ea5678873209a705d928290f9e0e7c59bc5176fe56b9f956a63e25e6",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "lilith-heaven-beach-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-alastor-broken-staff-s1-dark.png",
+          "sha256": "1969303ebe2f84f83d05b3999acef3bbf45f2d1046617bc44d78311b5d98e5b6",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "alastor-room-s1"
+        }
+      ],
+      "checks": {
+        "desktopWardrobePreviewComplete": true,
+        "desktopBothMirroredCombatSidesVisible": true,
+        "desktopFullSilhouetteContained": true,
+        "desktopLightAndDarkReviewed": true,
+        "noOpaqueRectangleObserved": true,
+        "noConspicuousColoredAlphaFringeObserved": true
+      },
+      "observations": [
+        "Oreilles, pieds et deux fragments de canne complets. Taille en arène lisible et appuis placés dans le cadre."
+      ],
+      "limitations": [
+        "Dans le vestiaire, le personnage paraît plus petit que les autres à cause des grandes marges de son natif ; l’aperçu reste entier et identifiable."
+      ],
+      "mobileReview": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "completedAt": "2026-12-14T10:53:14.532Z",
+        "sourceHashMismatchesAtReview": [
+          "art/infernal-versus/production/reserve-assets.json"
+        ],
+        "finalRevisionCapture": false,
+        "bothBackgroundsReviewed": true,
+        "wardrobePreviewComplete": true,
+        "bothFightersFullyContained": true,
+        "notes": "Oreilles, pieds et fragments complets sur clair/sombre et dans le vestiaire."
+      }
+    },
+    {
+      "assetId": "hh-pentious-airship",
+      "kind": "stage",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-hz_odette_carmine-s1-fullbody-stage-hh-pentious-airship.png",
+          "sha256": "88bd14a43c92f11c647d194631ce01302de7f3c049269f632413b4064f82ad60",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "hh-pentious-airship"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-stage-hh-pentious-airship-interface.png",
+          "sha256": "fa509b1fbb951a2fbfab51abd714e3fd6e2c6f38dc889a91f8539b1755adab11",
+          "dimensions": [
+            1296,
+            1364
+          ],
+          "platform": "desktop",
+          "kind": "full-combat-interface",
+          "stageId": "hh-pentious-airship"
+        }
+      ],
+      "mobileCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-hz_odette_carmine-s1-fullbody-stage-hh-pentious-airship.png",
+          "sha256": "53d13f320e5e4e72a7936415a2958ea8b1fb92433a892e06039c740bfcac50bc",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "hh-pentious-airship"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-stage-hh-pentious-airship-interface.png",
+          "sha256": "b1599129a429fc5ee2ac04563a3e5ceb12fc8fde3157e8df33923e85de5ac7a3",
+          "dimensions": [
+            360,
+            1694
+          ],
+          "platform": "mobile",
+          "kind": "full-combat-interface",
+          "stageId": "hh-pentious-airship"
+        }
+      ],
+      "checks": {
+        "desktopAndMobileReviewed": true,
+        "stageCompositionContained": true,
+        "fightersComplete": true,
+        "noMissingImageObserved": true,
+        "noUnexpectedForegroundOcclusionObserved": true
+      },
+      "observations": [
+        "Passerelle, console, escalier et sol restent présentés dans le cadre.",
+        "Bandes unies latérales sur desktop ; grande zone unie au-dessus du décor sur mobile. La composition complète est conservée et les pieds restent sur le sol dessiné."
+      ],
+      "limitations": [
+        "La présentation contient le décor sans remplir toute la surface du panneau. Détails et texte plus petits sur mobile."
+      ]
+    },
+    {
+      "assetId": "lucifer-workshop-s1",
+      "kind": "stage",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-hz_odette_carmine-s1-fullbody-stage-lucifer-workshop-s1.png",
+          "sha256": "c69a814339cd5b09bd7efe96e08d794c119fb023e1c31c0eee670e04d95ebae6",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "lucifer-workshop-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-stage-lucifer-workshop-s1-interface.png",
+          "sha256": "94a9d8a61d896d335369e35231be79ae0119eee95c1f85aae8e228b526dbedef",
+          "dimensions": [
+            1296,
+            1364
+          ],
+          "platform": "desktop",
+          "kind": "full-combat-interface",
+          "stageId": "lucifer-workshop-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-hz_odette_carmine-s1-fullbody-stage-lucifer-workshop-s1.png",
+          "sha256": "c2e0c3826220a5047ed682c9d553b767c2f7ceae49cfdb0df4687a0845905f45",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "lucifer-workshop-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-stage-lucifer-workshop-s1-interface.png",
+          "sha256": "2f0b92579c5bbd66818163d6c6503891fbb82d7f4ce0fcb0eacb1eab5e1a4247",
+          "dimensions": [
+            360,
+            1694
+          ],
+          "platform": "mobile",
+          "kind": "full-combat-interface",
+          "stageId": "lucifer-workshop-s1"
+        }
+      ],
+      "checks": {
+        "desktopAndMobileReviewed": true,
+        "stageCompositionContained": true,
+        "fightersComplete": true,
+        "noMissingImageObserved": true,
+        "noUnexpectedForegroundOcclusionObserved": true
+      },
+      "observations": [
+        "Atelier, établi, outils, canards et sol restent présentés dans le cadre.",
+        "Bandes unies latérales sur desktop ; grande zone unie au-dessus du décor sur mobile. La composition complète est conservée et les pieds restent sur le sol dessiné."
+      ],
+      "limitations": [
+        "La présentation contient le décor sans remplir toute la surface du panneau. Détails et texte plus petits sur mobile."
+      ]
+    },
+    {
+      "assetId": "rosie-emporium-s1",
+      "kind": "stage",
+      "status": "pass_with_observations",
+      "visualReviewed": true,
+      "desktopCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-hz_odette_carmine-s1-fullbody-stage-rosie-emporium-s1.png",
+          "sha256": "2448b2efe2c618770260d581f26671ffceb02314bbaff197644df1aa890ea740",
+          "dimensions": [
+            1250,
+            521
+          ],
+          "platform": "desktop",
+          "kind": "combat",
+          "stageId": "rosie-emporium-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/desktop-new-07-stage-rosie-emporium-s1-interface.png",
+          "sha256": "3608dee6034cded239c17eeab9671383a00c641fef7e203c329055baaeccd170",
+          "dimensions": [
+            1296,
+            1364
+          ],
+          "platform": "desktop",
+          "kind": "full-combat-interface",
+          "stageId": "rosie-emporium-s1"
+        }
+      ],
+      "mobileCapturesReviewed": [
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-hz_odette_carmine-s1-fullbody-stage-rosie-emporium-s1.png",
+          "sha256": "317c1a62b8f8238c95c13f1332ff207247e25ac971e971267a5c3aaf8c8f9d7c",
+          "dimensions": [
+            330,
+            301
+          ],
+          "platform": "mobile",
+          "kind": "combat",
+          "stageId": "rosie-emporium-s1"
+        },
+        {
+          "path": "docs/standalone/production-20261214-b/qa/mobile-new-07-stage-rosie-emporium-s1-interface.png",
+          "sha256": "49c8fd9b738e29c0761ab78b05fca6929145ef6301b66bfb5ec4fc8955391151",
+          "dimensions": [
+            360,
+            1672
+          ],
+          "platform": "mobile",
+          "kind": "full-combat-interface",
+          "stageId": "rosie-emporium-s1"
+        }
+      ],
+      "checks": {
+        "desktopAndMobileReviewed": true,
+        "stageCompositionContained": true,
+        "fightersComplete": true,
+        "noMissingImageObserved": true,
+        "noUnexpectedForegroundOcclusionObserved": true
+      },
+      "observations": [
+        "Comptoir, rayonnages, enseigne et sol restent présentés dans le cadre.",
+        "Bandes unies latérales sur desktop ; grande zone unie au-dessus du décor sur mobile. La composition complète est conservée et les pieds restent sur le sol dessiné."
+      ],
+      "limitations": [
+        "La présentation contient le décor sans remplir toute la surface du panneau. Détails et texte plus petits sur mobile."
+      ]
+    }
+  ],
+  "limitations": [
+    "Review concerns the captured static rendering, framing and visible transparency, not canon 1:1 fidelity.",
+    "No complete matches, movement against arena edges, attack animations, input behavior or physical-device performance were tested.",
+    "Mobile coverage is restricted to the listed captures: Lucifer, Adam, Alastor, Clara snapshot and Odette within the three stage scenes. No mobile claim is made for Angel, Vaggie or Travis.",
+    "The two desktop-new-00 earlier interface captures for the previous stages were not re-reviewed here; they belong to the previous-lot stage review.",
+    "Alpha cleanliness is judged at browser screenshot scale; native low-alpha pixel measurements are outside this review."
+  ],
+  "productionAssetsModified": false,
+  "newImagesGenerated": 0
+}

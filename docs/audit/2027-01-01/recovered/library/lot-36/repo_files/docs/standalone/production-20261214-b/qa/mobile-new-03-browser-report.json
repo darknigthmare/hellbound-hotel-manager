@@ -1,0 +1,318 @@
+{
+  "runName": "mobile-new-03",
+  "startedAt": "2026-12-14T10:52:27.545Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "57810078b1c748c25d38c6b7b9a328dbaf85ded14d83be423376b0bdff45b0de",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "bd7ab8cf12bf12cbf14339d31816dc1a4a8fa0fd1ccbf4c55481639a1b775f57",
+    "src/lib/infernal-pose-anchors.ts": "29ac44950e727f97866cc73ef56a6c55ebf31f8ed154fe82984e4e1c8d21bfbb",
+    "src/styles/pentagram-arena.css": "f78b0ac2971fb4d9de01b1a2925d6f0889fb2b47cca3ce6006aa914454df7d7d",
+    "src/styles/infernal-authored-poses.css": "9ec14d1aa563bf31fe62c8a3b235bff7523db1137642d356c7a358afc8d09ac7",
+    "art/infernal-versus/production/reserve-assets.json": "f67e269277f8aef45602a8005b2fc9527f13197bf6007933485c4978badd9886"
+  },
+  "checks": [
+    {
+      "name": "lucifer-six-wings-battle-s1: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp",
+        "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp"
+      ]
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 35.126068115234375,
+          "right": 172.16819763183594,
+          "y": 731.9869537353516,
+          "bottom": 840.1666870117188
+        },
+        {
+          "x": 217.81617736816406,
+          "right": 354.8583068847656,
+          "y": 731.9869537353516,
+          "bottom": 840.1666870117188
+        }
+      ]
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: lilith-heaven-beach-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: alastor-room-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp",
+        "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp"
+      ]
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: alastor-room-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 35.126068115234375,
+          "right": 172.16819763183594,
+          "y": 731.9869537353516,
+          "bottom": 840.1666870117188
+        },
+        {
+          "x": 217.81617736816406,
+          "right": 354.8583068847656,
+          "y": 731.9869537353516,
+          "bottom": 840.1666870117188
+        }
+      ]
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: alastor-room-s1 faces J1 right / mannequin left",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "lucifer-six-wings-battle-s1",
+      "kind": "wardrobe-selection",
+      "screenshot": "mobile-new-03-lucifer-six-wings-battle-s1-wardrobe.png"
+    },
+    {
+      "assetId": "lucifer-six-wings-battle-s1",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "combat",
+      "screenshot": "mobile-new-03-lucifer-six-wings-battle-s1-light.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 562.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 862.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp",
+          "naturalSize": [
+            1536,
+            1024
+          ],
+          "imageBox": {
+            "x": 20.1484375,
+            "y": 730.359375,
+            "width": 166.671875,
+            "height": 111.109375,
+            "right": 186.8203125,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -83.3359, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 35.126068115234375,
+            "right": 172.16819763183594,
+            "y": 731.9869537353516,
+            "bottom": 840.1666870117188
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp",
+          "naturalSize": [
+            1536,
+            1024
+          ],
+          "imageBox": {
+            "x": 203.1640625,
+            "y": 730.359375,
+            "width": 166.671875,
+            "height": 111.109375,
+            "right": 369.8359375,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -83.3359, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 217.81617736816406,
+            "right": 354.8583068847656,
+            "y": 731.9869537353516,
+            "bottom": 840.1666870117188
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "lucifer-six-wings-battle-s1",
+      "stageId": "alastor-room-s1",
+      "kind": "combat",
+      "screenshot": "mobile-new-03-lucifer-six-wings-battle-s1-dark.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 562.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 862.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/alastor-room-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp",
+          "naturalSize": [
+            1536,
+            1024
+          ],
+          "imageBox": {
+            "x": 20.1484375,
+            "y": 730.359375,
+            "width": 166.671875,
+            "height": 111.109375,
+            "right": 186.8203125,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -83.3359, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 35.126068115234375,
+            "right": 172.16819763183594,
+            "y": 731.9869537353516,
+            "bottom": 840.1666870117188
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp",
+          "naturalSize": [
+            1536,
+            1024
+          ],
+          "imageBox": {
+            "x": 203.1640625,
+            "y": 730.359375,
+            "width": 166.671875,
+            "height": 111.109375,
+            "right": 369.8359375,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -83.3359, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 217.81617736816406,
+            "right": 354.8583068847656,
+            "y": 731.9869537353516,
+            "bottom": 840.1666870117188
+          },
+          "clippedAtStage": false
+        }
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "completedAt": "2026-12-14T10:52:37.991Z",
+  "status": "capture_complete_pending_visual_review"
+}

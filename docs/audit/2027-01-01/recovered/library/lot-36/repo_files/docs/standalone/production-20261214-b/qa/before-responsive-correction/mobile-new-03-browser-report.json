@@ -1,0 +1,76 @@
+{
+  "runName": "mobile-new-03",
+  "startedAt": "2026-12-14T10:50:32.753Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "bca3bd973b2fcc6d107e7833b8de2ed3e875b935e3e920c1c09dd755237ddac0",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "bd7ab8cf12bf12cbf14339d31816dc1a4a8fa0fd1ccbf4c55481639a1b775f57",
+    "src/lib/infernal-pose-anchors.ts": "98b84fb052f896fb8547a9df979c748049285095c0d5d743d4b12f626fe50596",
+    "src/styles/pentagram-arena.css": "f78b0ac2971fb4d9de01b1a2925d6f0889fb2b47cca3ce6006aa914454df7d7d",
+    "src/styles/infernal-authored-poses.css": "f6dbe4ef390f5ab19790d7fb6cc98cee157fa6cc7950b47e9f3ccf69137c966a",
+    "art/infernal-versus/production/reserve-assets.json": "f67e269277f8aef45602a8005b2fc9527f13197bf6007933485c4978badd9886"
+  },
+  "checks": [
+    {
+      "name": "lucifer-six-wings-battle-s1: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp",
+        "/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp"
+      ]
+    },
+    {
+      "name": "lucifer-six-wings-battle-s1: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": false,
+      "details": [
+        {
+          "x": 12.3143310546875,
+          "right": 195.08856201171875,
+          "y": 695.4519653320312,
+          "bottom": 839.732177734375
+        },
+        {
+          "x": 194.89581298828125,
+          "right": 377.6700439453125,
+          "y": 695.4519653320312,
+          "bottom": 839.732177734375
+        }
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "lucifer-six-wings-battle-s1",
+      "kind": "wardrobe-selection",
+      "screenshot": "mobile-new-03-lucifer-six-wings-battle-s1-wardrobe.png"
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "status": "failed",
+  "failure": "Error: lucifer-six-wings-battle-s1: lilith-heaven-beach-s1 contains both visible alpha silhouettes\n    at check (file:///workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-b/qa/browser-review.mjs:29:106)\n    at launch (file:///workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-b/qa/browser-review.mjs:105:5)\n    at async file:///workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-b/qa/browser-review.mjs:120:7"
+}

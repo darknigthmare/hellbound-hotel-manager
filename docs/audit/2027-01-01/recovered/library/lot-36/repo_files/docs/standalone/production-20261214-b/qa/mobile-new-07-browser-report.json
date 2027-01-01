@@ -1,0 +1,750 @@
+{
+  "runName": "mobile-new-07",
+  "startedAt": "2026-12-14T10:52:50.053Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "57810078b1c748c25d38c6b7b9a328dbaf85ded14d83be423376b0bdff45b0de",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "bd7ab8cf12bf12cbf14339d31816dc1a4a8fa0fd1ccbf4c55481639a1b775f57",
+    "src/lib/infernal-pose-anchors.ts": "29ac44950e727f97866cc73ef56a6c55ebf31f8ed154fe82984e4e1c8d21bfbb",
+    "src/styles/pentagram-arena.css": "f78b0ac2971fb4d9de01b1a2925d6f0889fb2b47cca3ce6006aa914454df7d7d",
+    "src/styles/infernal-authored-poses.css": "9ec14d1aa563bf31fe62c8a3b235bff7523db1137642d356c7a358afc8d09ac7",
+    "art/infernal-versus/production/reserve-assets.json": "f67e269277f8aef45602a8005b2fc9527f13197bf6007933485c4978badd9886"
+  },
+  "checks": [
+    {
+      "name": "alastor-broken-staff-s1: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "alastor-broken-staff-s1: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "alastor-broken-staff-s1: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp",
+        "/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp"
+      ]
+    },
+    {
+      "name": "alastor-broken-staff-s1: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 59.39964606353591,
+          "right": 143.76234461325967,
+          "y": 682.3363610367749,
+          "bottom": 810.6609898351174
+        },
+        {
+          "x": 246.22203038674033,
+          "right": 330.5847289364641,
+          "y": 682.3363610367749,
+          "bottom": 810.6609898351174
+        }
+      ]
+    },
+    {
+      "name": "alastor-broken-staff-s1: lilith-heaven-beach-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "alastor-broken-staff-s1: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "alastor-broken-staff-s1: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "alastor-broken-staff-s1: alastor-room-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp",
+        "/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp"
+      ]
+    },
+    {
+      "name": "alastor-broken-staff-s1: alastor-room-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 59.39964606353591,
+          "right": 143.76234461325967,
+          "y": 682.3363610367749,
+          "bottom": 810.6609898351174
+        },
+        {
+          "x": 246.22203038674033,
+          "right": 330.5847289364641,
+          "y": 682.3363610367749,
+          "bottom": 810.6609898351174
+        }
+      ]
+    },
+    {
+      "name": "alastor-broken-staff-s1: alastor-room-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: hh-pentious-airship loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: hh-pentious-airship contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 82.2618408203125,
+          "right": 118.82247924804688,
+          "y": 699.5671691894531,
+          "bottom": 838.2853698730469
+        },
+        {
+          "x": 271.1618957519531,
+          "right": 307.7225341796875,
+          "y": 699.5671691894531,
+          "bottom": 838.2853698730469
+        }
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: hh-pentious-airship faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: lucifer-workshop-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: lucifer-workshop-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 82.2618408203125,
+          "right": 118.82247924804688,
+          "y": 699.5671691894531,
+          "bottom": 838.2853698730469
+        },
+        {
+          "x": 271.1618957519531,
+          "right": 307.7225341796875,
+          "y": 699.5671691894531,
+          "bottom": 838.2853698730469
+        }
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: lucifer-workshop-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: rosie-emporium-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: rosie-emporium-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 82.2618408203125,
+          "right": 118.82247924804688,
+          "y": 677.0671691894531,
+          "bottom": 815.7853698730469
+        },
+        {
+          "x": 271.1618957519531,
+          "right": 307.7225341796875,
+          "y": 677.0671691894531,
+          "bottom": 815.7853698730469
+        }
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: rosie-emporium-s1 faces J1 right / mannequin left",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "alastor-broken-staff-s1",
+      "kind": "wardrobe-selection",
+      "screenshot": "mobile-new-07-alastor-broken-staff-s1-wardrobe.png"
+    },
+    {
+      "assetId": "alastor-broken-staff-s1",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "combat",
+      "screenshot": "mobile-new-07-alastor-broken-staff-s1-light.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 535.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 835.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp",
+          "naturalSize": [
+            1086,
+            1448
+          ],
+          "imageBox": {
+            "x": 36.8046875,
+            "y": 635.92626953125,
+            "width": 133.359375,
+            "height": 200.03125,
+            "right": 170.1640625,
+            "bottom": 835.95751953125
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 575.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 807.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -66.6797, 0)",
+          "groundAnchor": "canvas-bottom",
+          "visibleAlphaBounds16": {
+            "x": 59.39964606353591,
+            "right": 143.76234461325967,
+            "y": 682.3363610367749,
+            "bottom": 810.6609898351174
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp",
+          "naturalSize": [
+            1086,
+            1448
+          ],
+          "imageBox": {
+            "x": 219.8203125,
+            "y": 635.92626953125,
+            "width": 133.359375,
+            "height": 200.03125,
+            "right": 353.1796875,
+            "bottom": 835.95751953125
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 575.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 807.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -66.6797, 0)",
+          "groundAnchor": "canvas-bottom",
+          "visibleAlphaBounds16": {
+            "x": 246.22203038674033,
+            "right": 330.5847289364641,
+            "y": 682.3363610367749,
+            "bottom": 810.6609898351174
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "alastor-broken-staff-s1",
+      "stageId": "alastor-room-s1",
+      "kind": "combat",
+      "screenshot": "mobile-new-07-alastor-broken-staff-s1-dark.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 535.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 835.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/alastor-room-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp",
+          "naturalSize": [
+            1086,
+            1448
+          ],
+          "imageBox": {
+            "x": 36.8046875,
+            "y": 635.92626953125,
+            "width": 133.359375,
+            "height": 200.03125,
+            "right": 170.1640625,
+            "bottom": 835.95751953125
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 575.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 807.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -66.6797, 0)",
+          "groundAnchor": "canvas-bottom",
+          "visibleAlphaBounds16": {
+            "x": 59.39964606353591,
+            "right": 143.76234461325967,
+            "y": 682.3363610367749,
+            "bottom": 810.6609898351174
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp",
+          "naturalSize": [
+            1086,
+            1448
+          ],
+          "imageBox": {
+            "x": 219.8203125,
+            "y": 635.92626953125,
+            "width": 133.359375,
+            "height": 200.03125,
+            "right": 353.1796875,
+            "bottom": 835.95751953125
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 575.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 807.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -66.6797, 0)",
+          "groundAnchor": "canvas-bottom",
+          "visibleAlphaBounds16": {
+            "x": 246.22203038674033,
+            "right": 330.5847289364641,
+            "y": 682.3363610367749,
+            "bottom": 810.6609898351174
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "hh-pentious-airship",
+      "kind": "combat",
+      "screenshot": "mobile-new-07-hz_odette_carmine-s1-fullbody-stage-hh-pentious-airship.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 562.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 862.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-b/stages/hh-pentious-airship.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 54.09375,
+            "y": 693.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 152.875,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 82.2618408203125,
+            "right": 118.82247924804688,
+            "y": 699.5671691894531,
+            "bottom": 838.2853698730469
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 237.109375,
+            "y": 693.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 335.890625,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 271.1618957519531,
+            "right": 307.7225341796875,
+            "y": 699.5671691894531,
+            "bottom": 838.2853698730469
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "hh-pentious-airship",
+      "kind": "full-combat-interface",
+      "screenshot": "mobile-new-07-stage-hh-pentious-airship-interface.png"
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "lucifer-workshop-s1",
+      "kind": "combat",
+      "screenshot": "mobile-new-07-hz_odette_carmine-s1-fullbody-stage-lucifer-workshop-s1.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 562.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 862.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-b/stages/lucifer-workshop-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 54.09375,
+            "y": 693.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 152.875,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 82.2618408203125,
+            "right": 118.82247924804688,
+            "y": 699.5671691894531,
+            "bottom": 838.2853698730469
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 237.109375,
+            "y": 693.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 335.890625,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 271.1618957519531,
+            "right": 307.7225341796875,
+            "y": 699.5671691894531,
+            "bottom": 838.2853698730469
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "lucifer-workshop-s1",
+      "kind": "full-combat-interface",
+      "screenshot": "mobile-new-07-stage-lucifer-workshop-s1-interface.png"
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "rosie-emporium-s1",
+      "kind": "combat",
+      "screenshot": "mobile-new-07-hz_odette_carmine-s1-fullbody-stage-rosie-emporium-s1.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 539.8125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 839.8125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214-b/stages/rosie-emporium-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 54.09375,
+            "y": 670.796875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 152.875,
+            "bottom": 818.96875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 579.5625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 812
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 82.2618408203125,
+            "right": 118.82247924804688,
+            "y": 677.0671691894531,
+            "bottom": 815.7853698730469
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 237.109375,
+            "y": 670.796875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 335.890625,
+            "bottom": 818.96875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 579.5625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 812
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 271.1618957519531,
+            "right": 307.7225341796875,
+            "y": 677.0671691894531,
+            "bottom": 815.7853698730469
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "rosie-emporium-s1",
+      "kind": "full-combat-interface",
+      "screenshot": "mobile-new-07-stage-rosie-emporium-s1-interface.png"
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "completedAt": "2026-12-14T10:53:14.532Z",
+  "status": "capture_complete_pending_visual_review"
+}

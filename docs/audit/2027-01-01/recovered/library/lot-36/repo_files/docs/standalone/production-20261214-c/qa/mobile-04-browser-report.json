@@ -1,0 +1,329 @@
+{
+  "runName": "mobile-04",
+  "startedAt": "2026-12-14T13:01:03.074Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "57810078b1c748c25d38c6b7b9a328dbaf85ded14d83be423376b0bdff45b0de",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "a0749e7d97bf3173378d3462d5d1454a02efebf417daed91954e3a82830966cf",
+    "src/lib/infernal-pose-anchors.ts": "29ac44950e727f97866cc73ef56a6c55ebf31f8ed154fe82984e4e1c8d21bfbb",
+    "src/styles/pentagram-arena.css": "3488cfc14d39f702de7e4fb7f9516dd9c20201bdb64ef1bdd73e99aa9aa151f3",
+    "src/styles/infernal-authored-poses.css": "ff580b674165bf8269459031addf800e95a077a9046601e9c97538c8d7797da5",
+    "art/infernal-versus/production/reserve-assets.json": "963703c99ba2f75e0e4597c5fb8055cce32903f314536c8d32655400d75da48a"
+  },
+  "checks": [
+    {
+      "name": "alastor-enlarged-demon-s1e5: J1 wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: Mannequin wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: requested stage lilith-heaven-beach-s1 is active",
+      "ok": true,
+      "details": "lilith-heaven-beach-s1"
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp",
+        "/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp"
+      ]
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 58.72412109375,
+          "right": 148.91989135742188,
+          "y": 669.0943908691406,
+          "bottom": 812.6358947753906
+        },
+        {
+          "x": 241.06448364257812,
+          "right": 331.26025390625,
+          "y": 669.0943908691406,
+          "bottom": 812.6358947753906
+        }
+      ]
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: lilith-heaven-beach-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: J1 wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: Mannequin wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: requested stage alastor-room-s1 is active",
+      "ok": true,
+      "details": "alastor-room-s1"
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: alastor-room-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp",
+        "/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp"
+      ]
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: alastor-room-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 58.72412109375,
+          "right": 148.91989135742188,
+          "y": 669.0943908691406,
+          "bottom": 812.6358947753906
+        },
+        {
+          "x": 241.06448364257812,
+          "right": 331.26025390625,
+          "y": 669.0943908691406,
+          "bottom": 812.6358947753906
+        }
+      ]
+    },
+    {
+      "name": "alastor-enlarged-demon-s1e5: alastor-room-s1 faces J1 right / mannequin left",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "alastor-enlarged-demon-s1e5",
+      "kind": "wardrobe-selection",
+      "screenshot": "mobile-04-alastor-enlarged-demon-s1e5-wardrobe.png"
+    },
+    {
+      "assetId": "alastor-enlarged-demon-s1e5",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "combat",
+      "screenshot": "mobile-04-alastor-enlarged-demon-s1e5-light.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 535.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 835.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 54.09375,
+            "y": 666.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 152.875,
+            "bottom": 814.46875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 575.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 807.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 58.72412109375,
+            "right": 148.91989135742188,
+            "y": 669.0943908691406,
+            "bottom": 812.6358947753906
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 237.109375,
+            "y": 666.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 335.890625,
+            "bottom": 814.46875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 575.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 807.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 241.06448364257812,
+            "right": 331.26025390625,
+            "y": 669.0943908691406,
+            "bottom": 812.6358947753906
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "alastor-enlarged-demon-s1e5",
+      "stageId": "alastor-room-s1",
+      "kind": "combat",
+      "screenshot": "mobile-04-alastor-enlarged-demon-s1e5-dark.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 535.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 835.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/alastor-room-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 54.09375,
+            "y": 666.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 152.875,
+            "bottom": 814.46875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 575.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 807.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 58.72412109375,
+            "right": 148.91989135742188,
+            "y": 669.0943908691406,
+            "bottom": 812.6358947753906
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 237.109375,
+            "y": 666.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 335.890625,
+            "bottom": 814.46875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 575.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 807.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 241.06448364257812,
+            "right": 331.26025390625,
+            "y": 669.0943908691406,
+            "bottom": 812.6358947753906
+          },
+          "clippedAtStage": false
+        }
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "completedAt": "2026-12-14T13:01:14.726Z",
+  "status": "capture_complete_pending_visual_review"
+}

@@ -1,0 +1,318 @@
+{
+  "runName": "mobile-new-01",
+  "startedAt": "2026-12-14T10:50:21.800Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "bca3bd973b2fcc6d107e7833b8de2ed3e875b935e3e920c1c09dd755237ddac0",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "bd7ab8cf12bf12cbf14339d31816dc1a4a8fa0fd1ccbf4c55481639a1b775f57",
+    "src/lib/infernal-pose-anchors.ts": "98b84fb052f896fb8547a9df979c748049285095c0d5d743d4b12f626fe50596",
+    "src/styles/pentagram-arena.css": "f78b0ac2971fb4d9de01b1a2925d6f0889fb2b47cca3ce6006aa914454df7d7d",
+    "src/styles/infernal-authored-poses.css": "f6dbe4ef390f5ab19790d7fb6cc98cee157fa6cc7950b47e9f3ccf69137c966a",
+    "art/infernal-versus/production/reserve-assets.json": "f67e269277f8aef45602a8005b2fc9527f13197bf6007933485c4978badd9886"
+  },
+  "checks": [
+    {
+      "name": "hz_clara_carmine-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp",
+        "/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 79.46432495117188,
+          "right": 125.67156982421875,
+          "y": 696.7696533203125,
+          "bottom": 839.4429626464844
+        },
+        {
+          "x": 264.31280517578125,
+          "right": 310.5200500488281,
+          "y": 696.7696533203125,
+          "bottom": 839.4429626464844
+        }
+      ]
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: lilith-heaven-beach-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: alastor-room-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp",
+        "/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: alastor-room-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 79.46432495117188,
+          "right": 125.67156982421875,
+          "y": 696.7696533203125,
+          "bottom": 839.4429626464844
+        },
+        {
+          "x": 264.31280517578125,
+          "right": 310.5200500488281,
+          "y": 696.7696533203125,
+          "bottom": 839.4429626464844
+        }
+      ]
+    },
+    {
+      "name": "hz_clara_carmine-s1-fullbody: alastor-room-s1 faces J1 right / mannequin left",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "hz_clara_carmine-s1-fullbody",
+      "kind": "wardrobe-selection",
+      "screenshot": "mobile-new-01-hz_clara_carmine-s1-fullbody-wardrobe.png"
+    },
+    {
+      "assetId": "hz_clara_carmine-s1-fullbody",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "combat",
+      "screenshot": "mobile-new-01-hz_clara_carmine-s1-fullbody-light.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 562.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 862.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "left",
+          "mirrored": true,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 54.09375,
+            "y": 693.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 152.875,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 79.46432495117188,
+            "right": 125.67156982421875,
+            "y": 696.7696533203125,
+            "bottom": 839.4429626464844
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "left",
+          "mirrored": false,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 237.109375,
+            "y": 693.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 335.890625,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 264.31280517578125,
+            "right": 310.5200500488281,
+            "y": 696.7696533203125,
+            "bottom": 839.4429626464844
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_clara_carmine-s1-fullbody",
+      "stageId": "alastor-room-s1",
+      "kind": "combat",
+      "screenshot": "mobile-new-01-hz_clara_carmine-s1-fullbody-dark.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 30.59375,
+        "y": 562.3125,
+        "width": 328.8125,
+        "height": 300,
+        "right": 359.40625,
+        "bottom": 862.3125
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/alastor-room-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "left",
+          "mirrored": true,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 54.09375,
+            "y": 693.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 152.875,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 29.390625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 177.578125,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 79.46432495117188,
+            "right": 125.67156982421875,
+            "y": 696.7696533203125,
+            "bottom": 839.4429626464844
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "left",
+          "mirrored": false,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 237.109375,
+            "y": 693.296875,
+            "width": 98.78125,
+            "height": 148.171875,
+            "right": 335.890625,
+            "bottom": 841.46875
+          },
+          "fighterBox": {
+            "x": 212.40625,
+            "y": 602.0625,
+            "width": 148.1875,
+            "height": 232.4375,
+            "right": 360.59375,
+            "bottom": 834.5
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -49.3906, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 264.31280517578125,
+            "right": 310.5200500488281,
+            "y": 696.7696533203125,
+            "bottom": 839.4429626464844
+          },
+          "clippedAtStage": false
+        }
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "completedAt": "2026-12-14T10:50:32.222Z",
+  "status": "capture_complete_pending_visual_review"
+}

@@ -1,0 +1,310 @@
+{
+  "runName": "desktop-prior-05",
+  "startedAt": "2026-12-14T10:38:57.628Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "b592b7dff1eaa882bf440a0e736a566673b6e43d6dd4a779fbfd67258b1e2273",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "eeaefac1570f25df6173793f7d1b99f127c35d15ae039d979a09cc5a9a26aebf",
+    "src/lib/infernal-appearances.ts": "992170310be8ba3d095fb6fc5b725770f3ffe9f3a9aa138a33aa493d5c1ee9e5",
+    "src/lib/infernal-reserve.ts": "be047c8f2797d2b31d453146762491167e5f955a15f699a2f8a51975171a5423",
+    "src/lib/pentagram-stages.ts": "bd7ab8cf12bf12cbf14339d31816dc1a4a8fa0fd1ccbf4c55481639a1b775f57",
+    "src/lib/infernal-pose-anchors.ts": "525feecb75716361b53f4f6cfe09f3e296d26b8fabcbf7fbe242f5628d555161",
+    "src/styles/pentagram-arena.css": "f78b0ac2971fb4d9de01b1a2925d6f0889fb2b47cca3ce6006aa914454df7d7d",
+    "src/styles/infernal-authored-poses.css": "f6dbe4ef390f5ab19790d7fb6cc98cee157fa6cc7950b47e9f3ccf69137c966a",
+    "art/infernal-versus/production/reserve-assets.json": "fef39ea28fa6eefa0f5940b594623c237c2f00718e5117554e4a9b90fa97d0d5"
+  },
+  "checks": [
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+        "/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp"
+      ]
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 316.4610595703125,
+          "right": 437.3468933105469,
+          "y": 543.4147033691406,
+          "bottom": 822.521728515625
+        },
+        {
+          "x": 1002.6374816894531,
+          "right": 1123.5233154296875,
+          "y": 543.4147033691406,
+          "bottom": 822.521728515625
+        }
+      ]
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: lilith-heaven-beach-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: alastor-room-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+        "/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp"
+      ]
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: alastor-room-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 316.4610595703125,
+          "right": 437.3468933105469,
+          "y": 543.4147033691406,
+          "bottom": 822.521728515625
+        },
+        {
+          "x": 1002.6374816894531,
+          "right": 1123.5233154296875,
+          "y": 543.4147033691406,
+          "bottom": 822.521728515625
+        }
+      ]
+    },
+    {
+      "name": "hb_tour_guide_guy-cherub-s1-fullbody: alastor-room-s1 faces J1 right / mannequin left",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "hb_tour_guide_guy-cherub-s1-fullbody",
+      "kind": "wardrobe-selection",
+      "screenshot": "desktop-prior-05-hb_tour_guide_guy-cherub-s1-fullbody-wardrobe.png"
+    },
+    {
+      "assetId": "hb_tour_guide_guy-cherub-s1-fullbody",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "combat",
+      "screenshot": "desktop-prior-05-hb_tour_guide_guy-cherub-s1-fullbody-light.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 357.09375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 877.09375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 316.4610595703125,
+            "right": 437.3468933105469,
+            "y": 543.4147033691406,
+            "bottom": 822.521728515625
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1002.6374816894531,
+            "right": 1123.5233154296875,
+            "y": 543.4147033691406,
+            "bottom": 822.521728515625
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hb_tour_guide_guy-cherub-s1-fullbody",
+      "stageId": "alastor-room-s1",
+      "kind": "combat",
+      "screenshot": "desktop-prior-05-hb_tour_guide_guy-cherub-s1-fullbody-dark.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 357.09375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 877.09375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/alastor-room-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 316.4610595703125,
+            "right": 437.3468933105469,
+            "y": 543.4147033691406,
+            "bottom": 822.521728515625
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1002.6374816894531,
+            "right": 1123.5233154296875,
+            "y": 543.4147033691406,
+            "bottom": 822.521728515625
+          },
+          "clippedAtStage": false
+        }
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "completedAt": "2026-12-14T10:39:08.082Z",
+  "status": "capture_complete_pending_visual_review"
+}

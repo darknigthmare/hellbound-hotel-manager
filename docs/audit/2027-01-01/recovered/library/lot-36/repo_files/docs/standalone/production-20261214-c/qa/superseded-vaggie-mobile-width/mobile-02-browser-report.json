@@ -1,0 +1,82 @@
+{
+  "runName": "mobile-02",
+  "startedAt": "2026-12-14T12:57:49.202Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "57810078b1c748c25d38c6b7b9a328dbaf85ded14d83be423376b0bdff45b0de",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "a0749e7d97bf3173378d3462d5d1454a02efebf417daed91954e3a82830966cf",
+    "src/lib/infernal-pose-anchors.ts": "29ac44950e727f97866cc73ef56a6c55ebf31f8ed154fe82984e4e1c8d21bfbb",
+    "src/styles/pentagram-arena.css": "3488cfc14d39f702de7e4fb7f9516dd9c20201bdb64ef1bdd73e99aa9aa151f3",
+    "src/styles/infernal-authored-poses.css": "9ec14d1aa563bf31fe62c8a3b235bff7523db1137642d356c7a358afc8d09ac7",
+    "art/infernal-versus/production/reserve-assets.json": "963703c99ba2f75e0e4597c5fb8055cce32903f314536c8d32655400d75da48a"
+  },
+  "checks": [
+    {
+      "name": "vaggie-two-wings-battle-s1: J1 wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "vaggie-two-wings-battle-s1: Mannequin wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "vaggie-two-wings-battle-s1: requested stage lilith-heaven-beach-s1 is active",
+      "ok": true,
+      "details": "lilith-heaven-beach-s1"
+    },
+    {
+      "name": "vaggie-two-wings-battle-s1: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-c/costumes/vaggie-two-wings-battle-s1.webp",
+        "/assets/production/continuation-20261214-c/costumes/vaggie-two-wings-battle-s1.webp"
+      ]
+    },
+    {
+      "name": "vaggie-two-wings-battle-s1: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": false,
+      "details": [
+        {
+          "x": -3.17010498046875,
+          "right": 210.572998046875,
+          "y": 669.3202514648438,
+          "bottom": 812.0086059570312
+        },
+        {
+          "x": 179.411376953125,
+          "right": 393.15447998046875,
+          "y": 669.3202514648438,
+          "bottom": 812.0086059570312
+        }
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "vaggie-two-wings-battle-s1",
+      "kind": "wardrobe-selection",
+      "screenshot": "mobile-02-vaggie-two-wings-battle-s1-wardrobe.png"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "status": "failed",
+  "failure": "Error: vaggie-two-wings-battle-s1: lilith-heaven-beach-s1 contains both visible alpha silhouettes\n    at check (file:///workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-c/qa/browser-review.mjs:29:106)\n    at launch (file:///workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-c/qa/browser-review.mjs:109:5)\n    at async file:///workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-c/qa/browser-review.mjs:124:7"
+}

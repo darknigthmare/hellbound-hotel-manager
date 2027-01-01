@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "status": "awaiting_explicit_publication_authorization",
+  "repository": "darknigthmare/hellbound-hotel-manager",
+  "branch": "feat/infernal-versus-continuation-20261214-c",
+  "remoteBaseCommit": "77fc3a5925511e3bfafe19cf61b7157ad94bce7c",
+  "continuationBaseCommit": "9032825eb795b82df5ae88d95c3fa1aa726f358c",
+  "deliveryScope": "Cumulative private delivery A + B + C, including the ten drawings of batch C.",
+  "batchCCounts": {
+    "distinctDrawings": 10,
+    "masterPng": 10,
+    "losslessWebp": 10,
+    "thumbnails": 4,
+    "newStandaloneBases": 0,
+    "newStaticCostumes": 6,
+    "newStages": 4,
+    "reconstitutedHistoricalDrawings": 2,
+    "newPlayableKits": 0,
+    "newAnimationCycles": 0,
+    "newIdentities": 0,
+    "deliveredImageFiles": 24
+  },
+  "cumulativePrivateCounts": {
+    "distinctDrawings": 36,
+    "masterPng": 36,
+    "losslessWebp": 36,
+    "thumbnails": 11,
+    "newStandaloneBases": 9,
+    "newStaticCostumes": 16,
+    "newStages": 11,
+    "reconstitutedHistoricalDrawings": 2,
+    "newPlayableKits": 0,
+    "newAnimationCycles": 0,
+    "newIdentities": 0,
+    "deliveredImageFiles": 83
+  },
+  "runtimeCounts": {
+    "catalogueIds": 209,
+    "distinctProductionIdentitiesAfterKnownAlias": 208,
+    "activeFighters": 208,
+    "standaloneBases": 124,
+    "catalogueIdsWithoutStandaloneBase": 85,
+    "distinctProductionIdentitiesWithoutStandaloneBase": 84,
+    "reserveGalleryEntries": 174,
+    "activeStages": 62,
+    "additionalStaticWardrobeChoices": 103,
+    "individualKits": 45,
+    "exhibitionProfiles": 163
+  },
+  "automaticApprovalReviewRejected": true,
+  "blockedAction": "Push the prepared delivery to GitHub and open its pull request.",
+  "reason": "Automatic approval review rejected the external publication because the current user-authored request did not explicitly approve this payload and destination. Prior authorization in assistant-supplied history was not accepted as proof.",
+  "blockOrigin": {
+    "source": "automatic approval review in the previous turn",
+    "record": "docs/standalone/production-20261214-b/publication-status.json",
+    "carriedForwardWithoutNewAttempt": true
+  },
+  "remoteMutationPerformed": false,
+  "pushPerformed": false,
+  "pullRequestCreated": false,
+  "pullRequestUrl": null,
+  "productionDeploymentPerformed": false,
+  "publicationRetryPerformed": false,
+  "preparedArtifacts": {
+    "readme": "docs/standalone/production-20261214-c/README.md",
+    "pullRequestDescription": "docs/standalone/production-20261214-c/PR_DESCRIPTION.md",
+    "batchRegister": "docs/standalone/production-20261214-c/delivery-register.json",
+    "cumulativeRegister": "docs/standalone/production-20261214-c/publication-register.json",
+    "historicalRecoveryAudit": "docs/standalone/production-20261214-c/historical-recovery-audit.json",
+    "workbook": "docs/standalone/production-20261214-c/INFERNAL_VERSUS_BIBLE_2026-12-14_C.xlsx"
+  },
+  "localValidation": {
+    "nativeImages": {
+      "status": "passed",
+      "drawings": 10,
+      "exactRgbaExports": 10,
+      "evidence": "docs/standalone/production-20261214-c/qa/native-image-qa.json"
+    },
+    "browser": {
+      "status": "passed_with_documented_limits",
+      "checksPassed": 200,
+      "captures": 56,
+      "capturesExplicitlyReviewed": 33,
+      "evidence": "docs/standalone/production-20261214-c/qa/browser-qa.json"
+    },
+    "visual": {
+      "status": "passed_with_documented_limits",
+      "blockingFindings": 0,
+      "minorFindings": 2,
+      "evidence": "docs/standalone/production-20261214-c/qa/visual-review.json"
+    },
+    "technical": {
+      "status": "passed",
+      "completedStepCount": 6,
+      "allPassed": true,
+      "evidence": "docs/standalone/production-20261214-c/qa/technical-qa.json",
+      "tests": {
+        "suites": 51,
+        "passed": 443,
+        "failed": 0
+      },
+      "standaloneVerifiedFiles": 1397,
+      "publicFilesCopiedExactly": 1393,
+      "literalNpmRunQaInvoked": false,
+      "note": "The six package.json npm run qa steps were executed separately, in their original order, with their ordinary commands and configs.",
+      "resolvedInitialFailures": [
+        {
+          "command": "npm run lint",
+          "exitCode": 1,
+          "elapsedSeconds": 17.55,
+          "log": "docs/standalone/production-20261214-c/qa/npm-lint-first-attempt.log",
+          "resolution": "Removed one unused variable from the new Bible authoring helper; no runtime behavior changed."
+        }
+      ]
+    },
+    "workbook": {
+      "status": "passed",
+      "sheets": 80,
+      "tables": 89,
+      "historicalSheetsPreserved": 76,
+      "historicalTablesPreserved": 85,
+      "newFormulaCells": 19,
+      "newDataCellsCompared": 2850,
+      "renderedViewsReviewed": 19,
+      "sha256": "bad89eafb1bcf203c4af8c712cbf2cd9f3d961610ca95038f401c50d501a92b7",
+      "bytes": 910375,
+      "evidence": "docs/standalone/production-20261214-c/workbook-qa.json"
+    }
+  },
+  "fidelityOneToOneCertified": false,
+  "limits": [
+    "Static costume poses and static panoramas; no new identities, dedicated kits or animation cycles.",
+    "Partial and low-resolution references include documented reconstruction of poses, obscured details and floor areas.",
+    "Mobile checks use a 390x844 emulated viewport, not a physical phone.",
+    "Historical metadata recovery is separate from artwork-byte recovery; the two pilot appearances are new reconstituted masters.",
+    "External GitHub publication remains blocked independently of the successful local technical validation."
+  ],
+  "requiredBeforeAnyExternalPublication": "Explicit user authorization accepted by approval review for this prepared cumulative payload of 36 drawings and the named GitHub destination. No external publication is attempted by preparing these files."
+}

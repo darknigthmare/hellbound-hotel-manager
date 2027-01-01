@@ -1,0 +1,65 @@
+{
+  "status": "verified_locally",
+  "integratedIds": [
+    "charlie-pilot-shirt-2019-reconstructed-c",
+    "husk-pilot-2019-reconstructed-c",
+    "vaggie-two-wings-battle-s1",
+    "lucifer-horned-demon-s1",
+    "alastor-enlarged-demon-s1e5",
+    "charlie-rainbow-tux-pilot",
+    "charlie-vaggie-bedroom-s1",
+    "heaven-embassy-conference-s1",
+    "blitz-apartment-s2",
+    "stolas-library-s2"
+  ],
+  "inGameCheckedIds": [
+    "charlie-pilot-shirt-2019-reconstructed-c",
+    "husk-pilot-2019-reconstructed-c",
+    "vaggie-two-wings-battle-s1",
+    "lucifer-horned-demon-s1",
+    "alastor-enlarged-demon-s1e5",
+    "charlie-rainbow-tux-pilot",
+    "charlie-vaggie-bedroom-s1",
+    "heaven-embassy-conference-s1",
+    "blitz-apartment-s2",
+    "stolas-library-s2"
+  ],
+  "runtimeSummary": "Vague C : 10 dessins intégrés, 6 apparences statiques dont 2 reconstitutions historiques et 4 stages ; aucune base, identité, animation ou kit supplémentaire. Cumul des lots A/B/C : 36 dessins (9 bases, 16 costumes, 11 stages), 83 fichiers image. Runtime : 208 entrées, 45 kits propres, 163 profils d’exhibition, 62 stages, 103 apparences statiques de réserve.",
+  "coverageSummary": "124 identifiants couverts par un READY individuel ou une base entière de réserve ; 85 IDs du catalogue, soit 84 identités distinctes après l’alias Travis, restent sans cette couverture individuelle. Audit ciblé de 22 candidats cette vague, sans nouvelle base validée. Les 6 costumes ne sont pas comptés comme bases.",
+  "browserSummary": "200 contrôles réussis dans 20 runs finaux ; 56 captures, dont 33 explicitement relues. Les 6 apparences et les 4 stages ont été vus sur PC et mobile émulé. Marges de Vaggie et Lucifer corrigées ; accès aux deux pilotes corrigé par le filtre saison 1. Aucun match complet ni nouvelle animation validé.",
+  "technicalSummary": "Les six étapes standard de npm run qa exécutées séparément passent : TypeScript, ESLint, 443 tests dans 51 suites, builds manager/standalone, 1 397 empreintes de distribution. Les 1 393 fichiers publics sont copiés à l’identique. 10 nouveaux exports exacts RGBA ; zéro chemin actif ou de réserve cassé. Le premier lint a été corrigé (variable inutilisée dans le script Excel).",
+  "sourceReports": [
+    "docs/standalone/production-20261214-c/qa/native-image-qa.json",
+    "docs/standalone/production-20261214-c/qa/technical-qa.json",
+    "docs/standalone/production-20261214-c/qa/browser-qa.json",
+    "docs/standalone/production-20261214-c/qa/visual-review.json",
+    "docs/standalone/production-20261214-c/historical-recovery-audit.json",
+    "docs/standalone/ASSET_COVERAGE.json"
+  ],
+  "counts": {
+    "distinctDrawings": 10,
+    "masterPng": 10,
+    "losslessWebp": 10,
+    "thumbnails": 4,
+    "newStandaloneBases": 0,
+    "newStaticCostumes": 6,
+    "newStages": 4,
+    "reconstitutedHistoricalDrawings": 2,
+    "newPlayableKits": 0,
+    "newAnimationCycles": 0,
+    "newIdentities": 0,
+    "deliveredImageFiles": 24
+  },
+  "cumulativeCounts": {
+    "catalogueIds": 209,
+    "distinctProductionIdentitiesAfterKnownAlias": 208,
+    "activeFighters": 208,
+    "standaloneBases": 124,
+    "catalogueIdsWithoutStandaloneBase": 85,
+    "distinctProductionIdentitiesWithoutStandaloneBase": 84,
+    "reserveGalleryEntries": 174,
+    "activeStages": 62,
+    "additionalStaticWardrobeChoices": 103
+  },
+  "publicationStatus": "local_only_awaiting_explicit_publication_approval"
+}

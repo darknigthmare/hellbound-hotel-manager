@@ -1,0 +1,93 @@
+{
+  "date": "2027-01-01",
+  "commit": "a933259a12cb393577edb5b16e6e31540c706848",
+  "requestProvenance": "Dates et intitulés fournis par les résumés disponibles au parent; pièces et runtime recoupés localement. Pas de nouvelle recherche de conversations ni certification de comparaison intégrale.",
+  "rows": [
+    {
+      "request": "21 octobre 2026 — Infernal Versus autonome",
+      "status": "Implémenté dans le runtime courant",
+      "proofs": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/package.json",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/main.tsx",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/progression.ts#L7-L18",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/README.md#L3-L7"
+      ],
+      "finding": "Point d'entrée standalone, build dédié, clé locale indépendante, export/import et neuf modes présents.",
+      "limit": "Les sources prouvent l'autonomie fonctionnelle; hébergement HTTP à la racine requis, pas un double-clic file://. Ce constat ne vaut pas comparaison exhaustive du texte de la demande d'origine."
+    },
+    {
+      "request": "3 décembre 2026 — menus animés, sélection des personnages puis de l'arène",
+      "status": "Implémenté; revue ergonomique complète hors de ce sous-audit",
+      "proofs": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/InfernalVersus.tsx",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/selection-navigation.tsx",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/marquee.css",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/README.md#L5-L23"
+      ],
+      "finding": "Le flux et les sélections sont présents, avec réduction des mouvements; 208 entrées, 51 arènes et 78 apparences de réserve raccordées.",
+      "limit": "Le choix manuel d'arène concerne Versus/local/dojo; les parcours scénarisés gardent leurs adversaires/lieux. 208 entrées ne valent pas 208 kits spécifiques; costumes statiques et fallbacks persistent."
+    },
+    {
+      "request": "25 novembre 2026 — guide général et deux extensions, consolidation du 27 novembre",
+      "status": "Contenu documentaire conservé; réalisation partielle",
+      "proofs": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/COMBAT_GUIDES.md",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/guide-extensions-20261127/INFERNAL_VERSUS_EXTENSIONS_01_02.md",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/README.md#L70",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/content-access.ts#L25-L34",
+        "evidence/workbook-inspection.json"
+      ],
+      "finding": "La documentation décrit 68 rubriques et les extensions; le runtime possède sept règles optionnelles de déblocage, désactivées par défaut.",
+      "limit": "Duo, attaques combinées, extensions de taunts, nouveaux bonus et droits d'abonnement restent une description de produit, pas une livraison entièrement jouable. La présence des feuilles du classeur ne valide pas ces systèmes."
+    },
+    {
+      "request": "27 novembre 2026 — extension originale: dix personnages, vingt stages et expansion ennemis/boss",
+      "status": "Exigence ouverte; livraison complète non démontrée",
+      "proofs": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/c8619406d9cf1461c92bf1985899b6a1ea3045de/docs/PROJECT_RECONCILIATION_2026-12-31.md",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/roster.ts",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-stages.ts",
+        "evidence/runtime-coverage-results.json"
+      ],
+      "finding": "Le document de réconciliation préserve explicitement cette demande sans preuve complète de livraison. Marlow/Ember sont deux créations AU; aucun rapprochement ne justifie de compter le roster canon ou les 51 stages actuels comme l'extension originale demandée.",
+      "limit": "Ne pas déclarer dix personnages et vingt lieux originaux livrés sur la seule base de compteurs globaux. Le nombre cible d'ennemis/boss doit être extrait du texte complet, pas inventé; aucune décision de suppression de conversation sur ce point."
+    },
+    {
+      "request": "14 décembre 2026 — lots A/B/C, dont livraison C",
+      "status": "Récupérés en Library; absents du runtime master inspecté",
+      "proofs": [
+        "evidence/library-reconciliation-results.json",
+        "recovered/library/lot-36/repo_files/docs/standalone/production-20261214-c/README.md",
+        "evidence/accepted-images-83.json"
+      ],
+      "finding": "Le paquet cumulatif A+B+C documente 36 dessins et 83 fichiers image retenus; C apporte dix dessins (six apparences statiques, quatre stages). Les 83 images du cumul sont absentes du master et des branches comparées par l'audit Library.",
+      "limit": "Le paquet local annonce 62 stages après C, mais le runtime master reste à 51. Une copie en archive de préservation ne prouve pas une réintégration jouable. Les sources modifiées des ZIP doivent être portées, pas écraser le code actuel."
+    },
+    {
+      "request": "14 décembre 2026 — vague D",
+      "status": "Preuve documentaire retrouvée; images encore non récupérées",
+      "proofs": [
+        "evidence/library-reconciliation-results.json",
+        "evidence/workbook-content-readonly.json"
+      ],
+      "finding": "Le classeur D conserve les 80 feuilles C et ajoute trois feuilles. Neuf dessins D sont décrits: cinq costumes et quatre décors; leurs 22 chemins PNG/WebP/miniatures n'ont été trouvés ni dans les branches comparées ni dans les archives Library examinées.",
+      "limit": "Les empreintes revendiquées dans le classeur ne remplacent pas les fichiers. Ne pas compter D comme livré au dépôt, ni comme définitivement perdu; rechercher les originaux et garder la conversation/les pièces associées."
+    },
+    {
+      "request": "Juillet 2026 — Hellbound Hotel Manager et modules successifs",
+      "status": "Archives récupérées; continuité fonctionnelle à traiter module par module",
+      "proofs": [
+        "evidence/july-reconciliation-results.json",
+        "runtime-audit-2027-01-01.md",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/HotelShift.tsx",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/Rehabilitation.tsx",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/Resources.tsx",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/Reputation.tsx"
+      ],
+      "finding": "28 ZIP retrouvés, l'ultimate contient exactement les 27 autres. DailyOperations est remplacé par Campaign Day/Hotel Shift; la finalité RedemptionCasefile est largement intégrée. CampaignRuns, CanonGuardian, SupplyChain et MediaWar sont seulement partiellement couverts; Tauri est absent.",
+      "limit": "Absence d'ancien nom de fichier ne signifie pas absence de fonction. Ne pas réappliquer le pack global: architecture, validation, stockage et gameplay ont évolué. Le bug d'entretien répétitif RT-01 est indépendant de cette récupération."
+    }
+  ],
+  "proofPathBase": "docs/audit/2027-01-01/",
+  "publicationNote": "Les preuves relatives sous evidence/ sont les versions filtrées pour publication préparées par le rapport principal; les documents récupérés restent distincts du runtime master."
+}

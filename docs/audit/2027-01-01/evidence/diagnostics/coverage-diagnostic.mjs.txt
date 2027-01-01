@@ -1,0 +1,12 @@
+import './diagnostic-loader.mjs';
+import { writeFileSync } from 'node:fs';
+const {STANDALONE_ROSTER} = await import('./source/src/standalone/roster.ts');
+const {INFERNAL_FINISHES, FINISH_CINEMATIC_MS}=await import('./source/src/lib/infernal-finishers.ts');
+const {INFERNAL_COSTUMES, INFERNAL_ACTION_POSES}=await import('./source/src/lib/infernal-appearances.ts');
+const wardrobe=Object.values(INFERNAL_COSTUMES).flat();
+const {STORY_ROUTES}=await import('./source/src/standalone/campaign.ts');
+const {STANDALONE_STAGES}=await import('./source/src/lib/pentagram-stages.ts');
+const {reserveAssets,isReserveCombatAppearance}=await import('./source/src/lib/infernal-reserve.ts');
+const result={commit:'a933259a12cb393577edb5b16e6e31540c706848',roster:{total:STANDALONE_ROSTER.length,individual:STANDALONE_ROSTER.filter(x=>x.kitKind==='individual').length,exhibition:STANDALONE_ROSTER.filter(x=>x.kitKind==='exhibition').length,franchises:Object.fromEntries(['Hazbin Hotel','Helluva Boss'].map(y=>[y,STANDALONE_ROSTER.filter(x=>x.franchise===y).length])),signatures:STANDALONE_ROSTER.filter(x=>x.profile.signature).map(x=>({id:x.character.id,signature:x.profile.signature})),noStory:STANDALONE_ROSTER.filter(x=>!STORY_ROUTES[x.character.id]).map(x=>x.character.id)},stories:{routes:Object.keys(STORY_ROUTES).length,chapters:Object.values(STORY_ROUTES).reduce((n,x)=>n+x.chapters.length,0)},stages:{count:STANDALONE_STAGES.length},finishers:{count:Object.keys(INFERNAL_FINISHES).length,impactSprites:Object.entries(INFERNAL_FINISHES).filter(([,x])=>x.impactSprite).map(([id])=>id),durationMs:FINISH_CINEMATIC_MS},costumes:{total:wardrobe.length,staticReadyOnly:wardrobe.filter(x=>x.staticReadyOnly).length,reserveEligible:reserveAssets.filter(isReserveCombatAppearance).length},poses:{listed:Object.keys(INFERNAL_ACTION_POSES).length,keyPoseFallback:Object.entries(INFERNAL_ACTION_POSES).filter(([,x])=>x.fallbackToKeyPoses).map(([id])=>id)}};
+writeFileSync(new URL('./coverage-results.json',import.meta.url),JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify({...result,roster:{...result.roster,noStoryCount:result.roster.noStory.length,noStory:undefined}},null,2));

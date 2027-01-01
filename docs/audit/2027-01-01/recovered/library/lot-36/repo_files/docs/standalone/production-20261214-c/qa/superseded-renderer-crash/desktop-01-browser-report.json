@@ -1,0 +1,52 @@
+{
+  "runName": "desktop-01",
+  "startedAt": "2026-12-14T12:48:47.762Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "57810078b1c748c25d38c6b7b9a328dbaf85ded14d83be423376b0bdff45b0de",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "a0749e7d97bf3173378d3462d5d1454a02efebf417daed91954e3a82830966cf",
+    "src/lib/infernal-pose-anchors.ts": "29ac44950e727f97866cc73ef56a6c55ebf31f8ed154fe82984e4e1c8d21bfbb",
+    "src/styles/pentagram-arena.css": "3488cfc14d39f702de7e4fb7f9516dd9c20201bdb64ef1bdd73e99aa9aa151f3",
+    "src/styles/infernal-authored-poses.css": "9ec14d1aa563bf31fe62c8a3b235bff7523db1137642d356c7a358afc8d09ac7",
+    "art/infernal-versus/production/reserve-assets.json": "4f70fd30809c095eb150d059ee88b0849eee19ae0dc14a4554ece206f8f84cb5"
+  },
+  "checks": [
+    {
+      "name": "husk-pilot-2019-reconstructed-c: J1 wardrobe choice visible (season_1)",
+      "ok": true
+    },
+    {
+      "name": "husk-pilot-2019-reconstructed-c: Mannequin wardrobe choice visible (season_1)",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "husk-pilot-2019-reconstructed-c",
+      "kind": "wardrobe-selection",
+      "screenshot": "desktop-01-husk-pilot-2019-reconstructed-c-wardrobe.png"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "status": "failed",
+  "failure": "locator.click: Target crashed \nCall log:\n\u001b[2m  - waiting for locator('[data-iv-action=\"start-fight\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"iv-primary\" data-iv-action=\"start-fight\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n    at launch (/workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-c/qa/browser-review.mjs:78:58)\n    at async file:///workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-c/qa/browser-review.mjs:124:7",
+  "failureCaptureError": "Error: page.screenshot: Target crashed \nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+}
