@@ -1,0 +1,1243 @@
+{
+  "schemaVersion": 1,
+  "edition": "V18",
+  "date": "2026-11-27",
+  "updatedAt": "2026-11-27T08:23:02.184Z",
+  "reviewer": "/root/bible_v17 — independent of candidate generation",
+  "status": "accepted_with_documented_limits_after_two_geometry_corrections",
+  "scope": "Independent visual review of the native static-environment candidate(s) listed below. This is not a V18 delivery register or runtime acceptance report.",
+  "methodology": {
+    "comparison": "Full supplied source and native candidate opened via view_image. Source detail and correctly alpha-composited scaled previews were also displayed and inspected.",
+    "measurements": "Pixel dimensions, SHA-256 and native alpha statistics read with Pillow/NumPy. Alpha thresholds are diagnostic measurements only; the candidate's pixels were not altered.",
+    "sourceProvenance": "Supplied primary production image; source attribution was inherited from the coordinator, not independently reverified on the web.",
+    "independence": "Reviewer did not generate this candidate.",
+    "browserUsed": false,
+    "nativeSourceCropsSavedOnRequest": "Two source detail crops were saved without scaling or retouching under workbook-work-v18/review-crops after coordinator request, then reopened. No source or candidate image was modified."
+  },
+  "summary": {
+    "uniqueTargetsReviewed": 4,
+    "evaluatedCandidatesIncludingAlternatives": 7,
+    "acceptedDrawings": 4,
+    "correctionRequiredDrawings": 0,
+    "nonSelectedColorAlternatives": 1,
+    "supersededGeometryCandidates": 2
+  },
+  "assets": [
+    {
+      "id": "sloth-paw-glove-dispenser-s2",
+      "name": "Distributeur mural de gants à deux empreintes",
+      "status": "accepted_with_documented_limits",
+      "acceptedForIntegration": true,
+      "correctionRequired": false,
+      "generatedSource": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-7dd12af6-b8e8-478b-ab40-20797875ec9c.png",
+      "masterSha256": "1126ec68ebf4258c101270789d0ae1267db5c9fb71a73a1e2a1606f4b0646f1c",
+      "masterBytes": 822041,
+      "dimensions": [
+        1402,
+        1122
+      ],
+      "mode": "RGBA",
+      "source": "production/v18/environment/references/jasper-sloth-2.jpeg",
+      "sourceSha256": "df693cd0b3e24f4f2067d4c55dd06b121caf07bad90ceabe0bf0a23c2d3e7eac",
+      "sourceBytes": 374755,
+      "sourceDimensions": [
+        2500,
+        2057
+      ],
+      "sourceCropForInspection": [
+        1850,
+        1190,
+        2170,
+        1460
+      ],
+      "reviewedAt": "2026-11-27T08:08:41.631Z",
+      "reviewer": "/root/bible_v17",
+      "intendedUse": "Un accessoire statique isolé pour consultation/intégration en galerie ; aucun mécanisme interactif validé.",
+      "observations": [
+        "La bonne cible est isolée : le boîtier mural à deux empreintes situé à droite sous le rail en os. Le distributeur au pictogramme nuage n'est pas repris.",
+        "Le capot clair arrondi, les deux empreintes à trois coussinets supérieurs, le panneau rose, le flanc violet et l'ouverture ronde avec un gant gris-lilas suspendu correspondent aux caractéristiques visibles de la source.",
+        "Le contour entier du boîtier et du gant est contenu dans l'image. Aucun rail, armoire, mur, câble, texte ou ombre portée du décor n'est ajouté.",
+        "Les composites sur gris clair, fond sombre et damier montrent un détourage exploitable sans rectangle de fond opaque ni halo diffus bloquant observé.",
+        "Au seuil diagnostique alpha >= 8, la silhouette a des marges gauche/haut/droite/bas de 307/119/307/135 pixels. Aucun pixel du bord du canevas n'a d'alpha non nul."
+      ],
+      "limitations": [
+        "La projection a été régularisée : la façade est plus droite et les proportions du flanc, du sommet et des coins diffèrent de l'objet fortement incliné dans le fond.",
+        "Les coussinets des empreintes, les reflets du panneau et les contours sont plus réguliers et lisses que dans le petit motif de référence.",
+        "Le rebord de l'ouverture paraît plus épais et modelé ; les plis du gant et le profil précis de ses doigts sont interprétés à partir de la petite source. Leur correspondance exacte n'est pas certifiée.",
+        "La palette et les hautes lumières sont plus claires et propres que l'objet éclairé en situation dans le décor ; aucune fidélité colorimétrique 1:1 n'est revendiquée.",
+        "Le natif contient 8 380 pixels d'alpha 1 à 7. Le support de tout alpha non nul atteint [33,7,1346,1112] ; ces faibles pixels sont conservés sans seuillage ni nettoyage.",
+        "La majorité du corps est presque opaque, principalement alpha 253, et 1 498 pixels seulement sont exactement à alpha 255. La revue utilise la composition RGBA réelle et ne force pas l'opacité.",
+        "Cette revue ne vérifie pas d'export WebP, l'échelle en galerie, le rendu dans le moteur, l'identité d'une image précise d'épisode ou un fonctionnement de distributeur."
+      ],
+      "alpha": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 1011559,
+        "fullyOpaquePixels": 1498,
+        "partiallyTransparentPixels": 559987,
+        "lowAlpha1To7Pixels": 8380,
+        "borderNonzeroPixels": 0,
+        "borderMaxAlpha": 0,
+        "bboxesByMinimumAlpha": {
+          "1": {
+            "pixels": 561485,
+            "bbox": [
+              33,
+              7,
+              1346,
+              1112
+            ],
+            "marginsLeftTopRightBottom": [
+              33,
+              7,
+              56,
+              10
+            ]
+          },
+          "8": {
+            "pixels": 553105,
+            "bbox": [
+              307,
+              119,
+              1095,
+              987
+            ],
+            "marginsLeftTopRightBottom": [
+              307,
+              119,
+              307,
+              135
+            ]
+          },
+          "32": {
+            "pixels": 552424,
+            "bbox": [
+              309,
+              119,
+              1094,
+              987
+            ],
+            "marginsLeftTopRightBottom": [
+              309,
+              119,
+              308,
+              135
+            ]
+          },
+          "64": {
+            "pixels": 551834,
+            "bbox": [
+              309,
+              119,
+              1094,
+              986
+            ],
+            "marginsLeftTopRightBottom": [
+              309,
+              119,
+              308,
+              136
+            ]
+          },
+          "128": {
+            "pixels": 550838,
+            "bbox": [
+              309,
+              120,
+              1094,
+              986
+            ],
+            "marginsLeftTopRightBottom": [
+              309,
+              120,
+              308,
+              136
+            ]
+          },
+          "255": {
+            "pixels": 1498,
+            "bbox": [
+              311,
+              121,
+              1093,
+              985
+            ],
+            "marginsLeftTopRightBottom": [
+              311,
+              121,
+              309,
+              137
+            ]
+          }
+        }
+      },
+      "alphaDistribution": {
+        "alphaMostFrequent": [
+          {
+            "alpha": 0,
+            "pixels": 1011559
+          },
+          {
+            "alpha": 253,
+            "pixels": 444185
+          },
+          {
+            "alpha": 254,
+            "pixels": 54172
+          },
+          {
+            "alpha": 252,
+            "pixels": 44908
+          },
+          {
+            "alpha": 1,
+            "pixels": 5046
+          },
+          {
+            "alpha": 255,
+            "pixels": 1498
+          },
+          {
+            "alpha": 251,
+            "pixels": 1204
+          },
+          {
+            "alpha": 250,
+            "pixels": 893
+          },
+          {
+            "alpha": 2,
+            "pixels": 798
+          },
+          {
+            "alpha": 3,
+            "pixels": 669
+          },
+          {
+            "alpha": 4,
+            "pixels": 651
+          },
+          {
+            "alpha": 5,
+            "pixels": 601
+          }
+        ],
+        "pixelsAlpha248To255": 547857
+      },
+      "inspectedViews": {
+        "fullSourceImage": true,
+        "nativeCandidate": true,
+        "sourceDetailCrop": true,
+        "cropEnlargement": "2x nearest-neighbour, only for inspection",
+        "candidateCompositeBackgrounds": [
+          {
+            "name": "light grey",
+            "rgb": [
+              239,
+              235,
+              240
+            ]
+          },
+          {
+            "name": "dark",
+            "rgb": [
+              30,
+              22,
+              35
+            ]
+          },
+          {
+            "name": "checkerboard",
+            "rgbPairs": [
+              [
+                244,
+                242,
+                245
+              ],
+              [
+                199,
+                195,
+                205
+              ]
+            ]
+          }
+        ],
+        "previewStorage": "Composites and enlarged source crop were created only in memory and displayed for inspection. No image file was written or modified."
+      },
+      "alphaEdited": false,
+      "candidateEdited": false,
+      "rgbaExactExport": null,
+      "exportChecked": false,
+      "inGameChecked": false,
+      "gameplayChecked": false,
+      "fidelityOneToOneCertified": false
+    },
+    {
+      "id": "crimson-three-lobed-dining-chair-s2",
+      "name": "Chaise de salle à manger de Crimson à dossier trois lobes",
+      "status": "accepted_with_documented_limits",
+      "acceptedForIntegration": true,
+      "correctionRequired": false,
+      "selectedCandidateVersion": "v1",
+      "generatedSource": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-933dfa41-6a75-4122-9aac-e2cce3662fda.png",
+      "masterSha256": "48d661b69769a82df4bc5d02c28129032241a5f81a371e17eda21eed3da48727",
+      "masterBytes": 1081430,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "sources": [
+        {
+          "path": "production/v18/environment/references/jasper-crimson-206.jpg",
+          "bytes": 344285,
+          "sha256": "dd6925123a7647e718fac4c07d25def047abbd1c901b19e9c6c49ba11c8c5e9e",
+          "dimensions": [
+            2500,
+            1532
+          ],
+          "mode": "RGB"
+        },
+        {
+          "path": "production/v17/props/references/jasper-crimson-204.jpg",
+          "bytes": 488424,
+          "sha256": "f8df1851fcd23c388e86008ed2adea7ab2e9aeeb7d008b90add4b893562d4e81",
+          "dimensions": [
+            2500,
+            1532
+          ],
+          "mode": "RGB"
+        }
+      ],
+      "reviewedAt": "2026-11-27T08:12:08.446Z",
+      "reviewer": "/root/bible_v17",
+      "intendedUse": "Une chaise statique isolée pour la galerie ; aucun mobilier interactif validé.",
+      "observations": [
+        "Les deux fonds complets ont été ouverts. Le candidat représente la chaise ordinaire à dossier trois lobes, avec un lobe central plus haut, le dossier bordeaux effilé, la structure vert sombre, le coussin ovale et les pieds fins ; il ne reprend pas le fauteuil terminal à dossier fourchu.",
+        "Le dossier, l'assise et les quatre extrémités des pieds restent entièrement dans le cadre du candidat.",
+        "Les deux candidats ont été composités à leur résolution native sur fonds RGB(238,235,240) et RGB(25,28,34), puis seulement réduits pour l'affichage. Aucun halo diffus n'est visible dans ces compositions.",
+        "La V1 possède 768 399 pixels avec RGB non nul sous alpha 0. La couleur diffuse de l'aperçu du natif ne constitue donc pas un halo visible en composition RGBA réelle.",
+        "La V2 a également un détourage exploitable, mais ses bandes vertes et ses accents de pieds deviennent nettement plus vifs, ainsi que le bordeaux. La V1 garde des valeurs plus sourdes, plus proches de la palette des peintures fournies.",
+        "Le candidat V1 est retenu. La seconde génération n'apporte pas de bénéfice de détourage visible dans les composites inspectés."
+      ],
+      "limitations": [
+        "Les proportions du dossier, des lobes, du coussin et les positions précises des pieds sont régularisées. Les peintures comportent des occultations par la table et les autres chaises ; la correspondance exacte des parties masquées ne peut pas être certifiée.",
+        "La disposition et la force des bandes vertes diffèrent de l'éclairage local des références. Le reflet olive en croissant sur le coussin source n'est pas repris à l'identique.",
+        "Les coutures, épaisseurs de cadre et contours du meuble sont interprétés et plus lisses que dans les petits détails de la vue 206.",
+        "La V1 conserve 12 641 pixels d'alpha 1 à 7. Dix pixels du bord inférieur sont à alpha 1 ; aucun contour solide ne touche le bord. Le cadre alpha >= 8 est [240,89,832,1443], avec des marges gauche/haut/droite/bas de 240/89/192/93 pixels.",
+        "L'alpha maximal du natif V1 vaut 254, sans pixel exactement à 255. Aucun seuil, nettoyage ou changement d'opacité n'a été appliqué.",
+        "L'export WebP, l'échelle et la lisibilité dans le moteur ou en galerie restent à vérifier séparément. Aucune fidélité 1:1 ni construction physique complète du meuble n'est certifiée."
+      ],
+      "alpha": {
+        "range": [
+          0,
+          254
+        ],
+        "zeroPixels": 1171889,
+        "pixels1To7": 12641,
+        "pixels8To127": 3724,
+        "pixels128To247": 5989,
+        "pixels248To255": 378621,
+        "coloredPixelsUnderAlpha0": 768399,
+        "borderNonzeroPixels": 10,
+        "borderMaxAlpha": 1,
+        "bounds": {
+          "1": {
+            "pixels": 400975,
+            "bbox": [
+              75,
+              23,
+              996,
+              1536
+            ],
+            "marginsLeftTopRightBottom": [
+              75,
+              23,
+              28,
+              0
+            ]
+          },
+          "8": {
+            "pixels": 388334,
+            "bbox": [
+              240,
+              89,
+              832,
+              1443
+            ],
+            "marginsLeftTopRightBottom": [
+              240,
+              89,
+              192,
+              93
+            ]
+          },
+          "32": {
+            "pixels": 387084,
+            "bbox": [
+              240,
+              90,
+              832,
+              1442
+            ],
+            "marginsLeftTopRightBottom": [
+              240,
+              90,
+              192,
+              94
+            ]
+          },
+          "64": {
+            "pixels": 386094,
+            "bbox": [
+              241,
+              90,
+              832,
+              1442
+            ],
+            "marginsLeftTopRightBottom": [
+              241,
+              90,
+              192,
+              94
+            ]
+          },
+          "128": {
+            "pixels": 384610,
+            "bbox": [
+              241,
+              90,
+              832,
+              1442
+            ],
+            "marginsLeftTopRightBottom": [
+              241,
+              90,
+              192,
+              94
+            ]
+          },
+          "248": {
+            "pixels": 378621,
+            "bbox": [
+              242,
+              91,
+              831,
+              1441
+            ],
+            "marginsLeftTopRightBottom": [
+              242,
+              91,
+              193,
+              95
+            ]
+          },
+          "255": {
+            "pixels": 0,
+            "bbox": null,
+            "marginsLeftTopRightBottom": null
+          }
+        }
+      },
+      "inspectedViews": {
+        "fullSourceImages": 2,
+        "nativeCandidates": [
+          "v1",
+          "v2"
+        ],
+        "sourceDetailViews": 2,
+        "sourceDetailNote": "206 front-chair crop enlarged 2x with nearest-neighbour; 204 front-detail crop displayed at reduced scale. Full native source images were also viewed. These are inspection-only views.",
+        "nativeRgbaCompositeBackgrounds": [
+          {
+            "name": "light",
+            "rgb": [
+              238,
+              235,
+              240
+            ]
+          },
+          {
+            "name": "dark",
+            "rgb": [
+              25,
+              28,
+              34
+            ]
+          }
+        ],
+        "candidateCompositeCount": 4,
+        "previewStorage": "All derived views were generated in memory only; original source and candidate files remain unchanged."
+      },
+      "initialHaloConcern": {
+        "source": "Coordinator observation of the raw/native preview",
+        "resolution": "Not confirmed in true RGBA compositing. No visual rejection on halo grounds is recorded.",
+        "comparisonCandidate": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-c32aa455-807d-4b8e-9b54-96e4b6e4516b.png"
+      },
+      "alphaEdited": false,
+      "candidateEdited": false,
+      "rgbaExactExport": null,
+      "exportChecked": false,
+      "inGameChecked": false,
+      "gameplayChecked": false,
+      "fidelityOneToOneCertified": false
+    },
+    {
+      "id": "crimson-winged-tail-wall-trophy-s2",
+      "name": "Petit trophée mural à ailes noires et queue rouge",
+      "status": "accepted_with_documented_limits_after_geometry_correction",
+      "acceptedForIntegration": true,
+      "correctionRequired": false,
+      "selectedCandidateVersion": "v2",
+      "generatedSource": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-f1dbdd11-c79a-4c07-8082-51ad3d04c7a2.png",
+      "masterSha256": "dbe6fc045f3872dcd74afc18cd654d9800185db84d279dd45f70bb18306fdbd1",
+      "masterBytes": 553615,
+      "dimensions": [
+        1267,
+        1241
+      ],
+      "mode": "RGBA",
+      "source": "production/v18/environment/references/jasper-crimson-210-214-216.jpg",
+      "sourceSha256": "9ef158230af418f2acfb5435ece4bfe4ae30b8d72d192f9cda6924146da684d4",
+      "sourceBytes": 353000,
+      "sourceDimensions": [
+        2500,
+        1532
+      ],
+      "sourceCropForInspection": {
+        "path": "production/v18/environment/references/crimson-winged-tail-source-native.png",
+        "sha256": "ce1f1419bdecb701c31808bb125d8f9bc397fca42c8b5defc6a80614908a8dd1",
+        "bytes": 63564,
+        "dimensions": [
+          300,
+          250
+        ],
+        "nativeSampling": true
+      },
+      "reviewedAt": "2026-11-27T08:23:02.184Z",
+      "reviewer": "/root/bible_v17 — independent of correction generation",
+      "intendedUse": "Un accessoire mural statique isolé pour la galerie ; aucune fonction interactive validée.",
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zeroPixels": 1165896,
+        "pixels1To7": 6508,
+        "pixels248To255": 392207,
+        "coloredPixelsUnderAlpha0": 20,
+        "borderNonzeroPixels": 0,
+        "borderMaxAlpha": 0,
+        "bounds": {
+          "1": {
+            "pixels": 406451,
+            "bbox": [
+              41,
+              69,
+              1229,
+              1152
+            ],
+            "marginsLeftTopRightBottom": [
+              41,
+              69,
+              38,
+              89
+            ]
+          },
+          "8": {
+            "pixels": 399943,
+            "bbox": [
+              78,
+              183,
+              1188,
+              1008
+            ],
+            "marginsLeftTopRightBottom": [
+              78,
+              183,
+              79,
+              233
+            ]
+          },
+          "128": {
+            "pixels": 397100,
+            "bbox": [
+              83,
+              184,
+              1185,
+              1007
+            ],
+            "marginsLeftTopRightBottom": [
+              83,
+              184,
+              82,
+              234
+            ]
+          },
+          "255": {
+            "pixels": 843,
+            "bbox": [
+              148,
+              185,
+              1136,
+              1006
+            ],
+            "marginsLeftTopRightBottom": [
+              148,
+              185,
+              131,
+              235
+            ]
+          }
+        }
+      },
+      "inspectedViews": {
+        "fullSourceImagePreviouslyOpened": true,
+        "nativeCorrectedCandidate": true,
+        "primaryCropDisplayedAgainBesideCorrection": true,
+        "sourceCropCopiesMatchEarlierReviewedNativeHashes": true,
+        "compositing": "Native-resolution RGBA alpha_composite on light RGB(238,235,240) and dark RGB(25,28,34), then display scaling only.",
+        "compositeBackgroundCount": 2
+      },
+      "alphaEdited": false,
+      "candidateEdited": false,
+      "rgbaExactExport": null,
+      "exportChecked": false,
+      "inGameChecked": false,
+      "gameplayChecked": false,
+      "fidelityOneToOneCertified": false,
+      "supersedesCandidateSha256": "0e67056ea2c0f349b67766d9f7d503fc9857bab3943ee936260c98767f27977f",
+      "observations": [
+        "La plaque est désormais verticale, avec sommet et base plats et coins incurvés ; le changement de contour presque carré de V1 a été corrigé.",
+        "La tige centrale est à nouveau fine et principalement sombre, avec une courte zone bordeaux supérieure, quelques petits accents rouges et une terminaison en cœur bordée de clair.",
+        "L'attache supérieure est une petite forme ovale inclinée, moins imposante que l'anneau clair de V1.",
+        "Les deux ailes noires et leurs extrémités restent entières et distinctes de la plaque. L'objet et ses marges sont lisibles dans les deux compositions RGBA.",
+        "Aucun halo diffus ni rectangle de fond opaque n'est visible dans les compositions inspectées ; aucun pixel du bord du canevas n'a d'alpha non nul."
+      ],
+      "limitations": [
+        "La plaque reste plus étroite que dans le motif source. L'ouverture des ailes, leurs courbes, les épaisseurs des contours et la taille relative du cœur sont régularisées ; il ne s'agit pas d'une correspondance géométrique exacte.",
+        "Les petits accents rouges de la tige et les détails de l'attache sont interprétés à partir du motif de faible résolution.",
+        "Le fort éclairage vert du bas de la plaque source est atténué dans le dessin isolé ; la palette et les gradients ne sont pas certifiés à l'identique.",
+        "Le bas gauche de la plaque source est en partie occulté par un trophée voisin ; aucun détail caché n'est certifié.",
+        "6 508 pixels restent à alpha 1–7 dans le natif. Au seuil diagnostique alpha >= 8, le cadre est [78,183,1188,1008], soit des marges gauche/haut/droite/bas de 78/183/79/233 pixels. Aucun seuil ni nettoyage n'a été appliqué.",
+        "Cette revue couvre l'art statique et sa composition RGBA, pas l'export WebP ni le rendu/échelle en galerie."
+      ],
+      "decision": "V2 retenue pour intégration statique avec les écarts résiduels explicitement conservés. V1 reste archivée comme non retenue pour géométrie de référence."
+    },
+    {
+      "id": "crimson-tooth-ring-wall-trophy-s2",
+      "name": "Trophée mural en anneau à pointes et médaillon rond",
+      "status": "accepted_with_documented_limits_after_geometry_correction",
+      "acceptedForIntegration": true,
+      "correctionRequired": false,
+      "selectedCandidateVersion": "v2",
+      "generatedSource": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-77dc8788-9ba6-4acc-a6be-ffdb1ce94a13.png",
+      "masterSha256": "fc0ac30599644ecc4bc936d1a47f9ddde4421af03cc9e15863cc297b32833fbf",
+      "masterBytes": 797094,
+      "dimensions": [
+        1075,
+        1463
+      ],
+      "mode": "RGBA",
+      "source": "production/v18/environment/references/jasper-crimson-210-214-216.jpg",
+      "sourceSha256": "9ef158230af418f2acfb5435ece4bfe4ae30b8d72d192f9cda6924146da684d4",
+      "sourceBytes": 353000,
+      "sourceDimensions": [
+        2500,
+        1532
+      ],
+      "sourceCropForInspection": {
+        "path": "production/v18/environment/references/crimson-tooth-ring-source-native.png",
+        "sha256": "2819fc2edbd4cde2397fdaf522a47c13ab483140835b3bfeb45d9cdf7f210f91",
+        "bytes": 87791,
+        "dimensions": [
+          235,
+          320
+        ],
+        "nativeSampling": true
+      },
+      "reviewedAt": "2026-11-27T08:23:02.184Z",
+      "reviewer": "/root/bible_v17 — independent of correction generation",
+      "intendedUse": "Un accessoire mural statique isolé pour la galerie ; aucune fonction interactive validée.",
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zeroPixels": 980022,
+        "pixels1To7": 11744,
+        "pixels248To255": 573588,
+        "coloredPixelsUnderAlpha0": 174,
+        "borderNonzeroPixels": 43,
+        "borderMaxAlpha": 1,
+        "bounds": {
+          "1": {
+            "pixels": 592703,
+            "bbox": [
+              0,
+              49,
+              1045,
+              1389
+            ],
+            "marginsLeftTopRightBottom": [
+              0,
+              49,
+              30,
+              74
+            ]
+          },
+          "8": {
+            "pixels": 580959,
+            "bbox": [
+              161,
+              191,
+              880,
+              1250
+            ],
+            "marginsLeftTopRightBottom": [
+              161,
+              191,
+              195,
+              213
+            ]
+          },
+          "128": {
+            "pixels": 577791,
+            "bbox": [
+              162,
+              192,
+              879,
+              1249
+            ],
+            "marginsLeftTopRightBottom": [
+              162,
+              192,
+              196,
+              214
+            ]
+          },
+          "255": {
+            "pixels": 1285,
+            "bbox": [
+              163,
+              199,
+              872,
+              1246
+            ],
+            "marginsLeftTopRightBottom": [
+              163,
+              199,
+              203,
+              217
+            ]
+          }
+        }
+      },
+      "inspectedViews": {
+        "fullSourceImagePreviouslyOpened": true,
+        "nativeCorrectedCandidate": true,
+        "primaryCropDisplayedAgainBesideCorrection": true,
+        "sourceCropCopiesMatchEarlierReviewedNativeHashes": true,
+        "compositing": "Native-resolution RGBA alpha_composite on light RGB(238,235,240) and dark RGB(25,28,34), then display scaling only.",
+        "compositeBackgroundCount": 2
+      },
+      "alphaEdited": false,
+      "candidateEdited": false,
+      "rgbaExactExport": null,
+      "exportChecked": false,
+      "inGameChecked": false,
+      "gameplayChecked": false,
+      "fidelityOneToOneCertified": false,
+      "supersedesCandidateSha256": "638baac583719224fde2dceb983a75e101972da5b8ab53c70d7492dce7238ad1",
+      "observations": [
+        "Les douze pointes sont rétablies en six paires : les deux pointes du haut sont séparées et aucune pointe n'occupe le centre à midi.",
+        "Les pointes ont des faces sombres et des bords pâles, au lieu des grandes surfaces ivoire de V1.",
+        "L'élément inférieur est désormais un petit disque rond avec étoile interne ; la goutte/diamant de V1 n'est plus présente.",
+        "La plaque possède des épaules larges et un petit relief central au sommet ; la grande pointe en ogive de V1 est réduite.",
+        "L'anneau, les pointes, le médaillon et les contours de plaque sont entièrement visibles dans les compositions RGBA sur fond clair et sombre. Aucun halo diffus bloquant ni fond opaque n'est observé."
+      ],
+      "limitations": [
+        "Les longueurs, angles et espacements des pointes sont plus réguliers que dans le petit motif source. Le médaillon et les courbes de la plaque restent proportionnés de manière approximative.",
+        "Le centre vert, la largeur de l'anneau, les facettes et l'étoile du médaillon sont plus lisses et lisibles que dans la peinture ; leurs microdétails exacts ne sont pas certifiés.",
+        "Des tiges végétales masquent une partie du bord inférieur de la plaque source ; aucune construction cachée n'est certifiée.",
+        "11 744 pixels restent à alpha 1–7, dont 43 pixels de bord à alpha 1. Le contour au seuil alpha >= 8 est [161,191,880,1250], soit des marges gauche/haut/droite/bas de 161/191/195/213 pixels. Aucun contour solide n'est coupé ; l'alpha natif est conservé sans nettoyage.",
+        "L'export WebP et la recette dans la galerie restent à vérifier séparément ; aucune fidélité 1:1 n'est revendiquée."
+      ],
+      "observedSourceToothCount": 12,
+      "observedCandidateToothCount": 12,
+      "toothCountingMethod": "Visual count in the displayed primary crop and native V2/correctly composited V2.",
+      "decision": "V2 retenue pour intégration statique après correction des erreurs de nombre de pointes et de forme du médaillon. V1 reste archivée comme non retenue."
+    }
+  ],
+  "decision": "Quatre accessoires acceptés avec limites : distributeur de gants, chaise V1, trophée ailes/queue V2 et anneau denté V2. La chaise V2 reste une alternative de couleur non retenue ; les deux trophées V1 restent archivés pour écarts de géométrie. Les corrections ont été revues indépendamment de leur génération. Exports sans perte et recette galerie restent à vérifier séparément.",
+  "inGameChecked": false,
+  "gameplayChecked": false,
+  "fidelityOneToOneCertified": false,
+  "candidateArchive": [
+    {
+      "id": "crimson-three-lobed-dining-chair-s2",
+      "candidateVersion": "v2",
+      "status": "not_selected_color_shift",
+      "acceptedForIntegration": false,
+      "countsAsDeliveredDrawing": false,
+      "correctionRequired": false,
+      "generatedSource": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-c32aa455-807d-4b8e-9b54-96e4b6e4516b.png",
+      "masterSha256": "0d2c854733bd1335281f29420d6d7f4987f1504edd044fb3e78e8fc0bd12e8c9",
+      "masterBytes": 1071958,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha": {
+        "range": [
+          0,
+          254
+        ],
+        "zeroPixels": 1169699,
+        "pixels1To7": 9968,
+        "pixels8To127": 3349,
+        "pixels128To247": 4911,
+        "pixels248To255": 384937,
+        "coloredPixelsUnderAlpha0": 794535,
+        "borderNonzeroPixels": 20,
+        "borderMaxAlpha": 1,
+        "bounds": {
+          "1": {
+            "pixels": 403165,
+            "bbox": [
+              113,
+              47,
+              957,
+              1536
+            ],
+            "marginsLeftTopRightBottom": [
+              113,
+              47,
+              67,
+              0
+            ]
+          },
+          "8": {
+            "pixels": 393197,
+            "bbox": [
+              240,
+              89,
+              831,
+              1445
+            ],
+            "marginsLeftTopRightBottom": [
+              240,
+              89,
+              193,
+              91
+            ]
+          },
+          "32": {
+            "pixels": 392087,
+            "bbox": [
+              240,
+              89,
+              831,
+              1444
+            ],
+            "marginsLeftTopRightBottom": [
+              240,
+              89,
+              193,
+              92
+            ]
+          },
+          "64": {
+            "pixels": 391232,
+            "bbox": [
+              240,
+              89,
+              831,
+              1444
+            ],
+            "marginsLeftTopRightBottom": [
+              240,
+              89,
+              193,
+              92
+            ]
+          },
+          "128": {
+            "pixels": 389848,
+            "bbox": [
+              240,
+              89,
+              831,
+              1444
+            ],
+            "marginsLeftTopRightBottom": [
+              240,
+              89,
+              193,
+              92
+            ]
+          },
+          "248": {
+            "pixels": 384937,
+            "bbox": [
+              241,
+              90,
+              830,
+              1443
+            ],
+            "marginsLeftTopRightBottom": [
+              241,
+              90,
+              194,
+              93
+            ]
+          },
+          "255": {
+            "pixels": 0,
+            "bbox": null,
+            "marginsLeftTopRightBottom": null
+          }
+        }
+      },
+      "reviewedAt": "2026-11-27T08:12:08.446Z",
+      "reviewer": "/root/bible_v17",
+      "observations": [
+        "No diffuse halo is visible after correct native RGBA compositing on the inspected light and dark backgrounds.",
+        "The green frame bands and leg accents are noticeably brighter than V1; the burgundy is also brighter.",
+        "Geometry remains close to V1. No compositing improvement justifies preferring this brighter version to the more subdued original."
+      ],
+      "decision": "Archive as a generated alternative, not selected for delivery. The initial V1 remains the accepted static candidate; V2 is not rejected for halo.",
+      "alphaEdited": false,
+      "candidateEdited": false,
+      "exportChecked": false,
+      "inGameChecked": false,
+      "fidelityOneToOneCertified": false
+    },
+    {
+      "id": "crimson-winged-tail-wall-trophy-s2",
+      "name": "Petit trophée mural à ailes noires et queue rouge",
+      "candidateVersion": "v1",
+      "status": "not_retained_reference_geometry_mismatch",
+      "acceptedForIntegration": false,
+      "countsAsDeliveredDrawing": false,
+      "correctionRequired": true,
+      "generatedSource": "/workspace/scratch/3ca8c3f75b61/hellbound-hotel-manager/production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2.png",
+      "master": "production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2.png",
+      "masterSha256": "0e67056ea2c0f349b67766d9f7d503fc9857bab3943ee936260c98767f27977f",
+      "masterBytes": 453667,
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "source": "production/v18/environment/references/jasper-crimson-210-214-216.jpg",
+      "sourceSha256": "9ef158230af418f2acfb5435ece4bfe4ae30b8d72d192f9cda6924146da684d4",
+      "sourceBytes": 353000,
+      "sourceDimensions": [
+        2500,
+        1532
+      ],
+      "sourceCropForInspection": {
+        "box": [
+          850,
+          795,
+          1150,
+          1045
+        ],
+        "nativeCropPath": "/workspace/scratch/3ca8c3f75b61/workbook-work-v18/review-crops/crimson-winged-tail-source-native.png",
+        "nativeCropSha256": "ce1f1419bdecb701c31808bb125d8f9bc397fca42c8b5defc6a80614908a8dd1",
+        "nativeSampling": true
+      },
+      "reviewedAt": "2026-11-27T08:17:33.995Z",
+      "reviewer": "/root/bible_v17",
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zeroPixels": 1195186,
+        "pixels1To7": 4313,
+        "pixels248To255": 367382,
+        "borderNonzeroPixels": 0,
+        "borderMaxAlpha": 0,
+        "bounds": {
+          "1": {
+            "pixels": 377342,
+            "bbox": [
+              202,
+              62,
+              1362,
+              1027
+            ],
+            "marginsLeftTopRightBottom": [
+              202,
+              62,
+              86,
+              59
+            ]
+          },
+          "8": {
+            "pixels": 373029,
+            "bbox": [
+              266,
+              225,
+              1182,
+              844
+            ],
+            "marginsLeftTopRightBottom": [
+              266,
+              225,
+              266,
+              242
+            ]
+          },
+          "128": {
+            "pixels": 370462,
+            "bbox": [
+              268,
+              226,
+              1179,
+              843
+            ],
+            "marginsLeftTopRightBottom": [
+              268,
+              226,
+              269,
+              243
+            ]
+          },
+          "255": {
+            "pixels": 1408,
+            "bbox": [
+              288,
+              229,
+              1172,
+              842
+            ],
+            "marginsLeftTopRightBottom": [
+              288,
+              229,
+              276,
+              244
+            ]
+          }
+        }
+      },
+      "inspectedViews": {
+        "fullSourceImage": true,
+        "nativeCandidate": true,
+        "sourceDetailCrop": true,
+        "sourceDetailEnlargedForInspection": true,
+        "sourceNativeCropReopened": true,
+        "nativeRgbaCompositeBackgrounds": [
+          [
+            238,
+            235,
+            240
+          ],
+          [
+            25,
+            28,
+            34
+          ]
+        ],
+        "compositionBeforeDisplayScaling": true
+      },
+      "alphaEdited": false,
+      "candidateEdited": false,
+      "exportChecked": false,
+      "inGameChecked": false,
+      "gameplayChecked": false,
+      "fidelityOneToOneCertified": false,
+      "observations": [
+        "La bonne cible du mur au-dessus de la cheminée est reprise : deux ailes noires entourant une tige et une terminaison rouge en cœur.",
+        "Le boîtier/plaque et les extrémités des ailes sont entiers, avec des marges suffisantes au seuil alpha >= 8.",
+        "Les compositions RGBA sur gris clair et sombre sont propres ; aucun halo diffus bloquant ni fond opaque observé."
+      ],
+      "rejectionReasons": [
+        "La plaque source est nettement haute et étroite, alors que le candidat la rend presque carrée et beaucoup plus large autour du symbole. Il s'agit d'un changement de contour visible, au-delà d'un détail de faible résolution.",
+        "La tige centrale de référence est très fine, principalement sombre avec une courte zone bordeaux supérieure. Le candidat crée une longue tige rouge large et segmentée, avec un anneau supérieur clair beaucoup plus marqué."
+      ],
+      "requiredCorrections": [
+        "Prendre le crop natif et le fond complet comme autorité pour conserver la plaque haute et étroite, son sommet et sa base presque horizontaux ainsi que ses coins incurvés.",
+        "Rétablir une tige centrale très mince, surtout sombre, avec la petite zone bordeaux supérieure et une attache discrète, puis la terminaison en cœur visible.",
+        "Conserver les ailes noires et leurs pointes extérieures sans ajouter de matière ou d'ornement. Ne pas nettoyer l'alpha par suppression de pixels."
+      ],
+      "limitations": [
+        "Le bas gauche de la plaque source est partiellement recouvert par un trophée voisin ; l'évaluation s'appuie sur les contours visibles.",
+        "Les proportions exactes des nervures, attaches et minces reflets ne sont pas certifiables à partir de ce petit motif.",
+        "4 313 pixels natifs restent à alpha 1–7 ; aucun pixel du bord n'est non transparent. Ces valeurs sont conservées."
+      ],
+      "decision": "Conserver V1 comme candidat non retenu et attendre une correction générée. Ne pas compter ce candidat dans les dessins acceptés.",
+      "superseded": true,
+      "supersededByCandidateSha256": "dbe6fc045f3872dcd74afc18cd654d9800185db84d279dd45f70bb18306fdbd1"
+    },
+    {
+      "id": "crimson-tooth-ring-wall-trophy-s2",
+      "name": "Trophée mural en anneau à pointes et médaillon rond",
+      "candidateVersion": "v1",
+      "status": "not_retained_reference_geometry_mismatch",
+      "acceptedForIntegration": false,
+      "countsAsDeliveredDrawing": false,
+      "correctionRequired": true,
+      "generatedSource": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-19d0e973-e55e-43fa-863e-c19a885b97b0.png",
+      "masterSha256": "638baac583719224fde2dceb983a75e101972da5b8ab53c70d7492dce7238ad1",
+      "masterBytes": 803065,
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "source": "production/v18/environment/references/jasper-crimson-210-214-216.jpg",
+      "sourceSha256": "9ef158230af418f2acfb5435ece4bfe4ae30b8d72d192f9cda6924146da684d4",
+      "sourceBytes": 353000,
+      "sourceDimensions": [
+        2500,
+        1532
+      ],
+      "sourceCropForInspection": {
+        "box": [
+          1560,
+          1100,
+          1795,
+          1420
+        ],
+        "nativeCropPath": "/workspace/scratch/3ca8c3f75b61/workbook-work-v18/review-crops/crimson-tooth-ring-source-native.png",
+        "nativeCropSha256": "2819fc2edbd4cde2397fdaf522a47c13ab483140835b3bfeb45d9cdf7f210f91",
+        "nativeSampling": true
+      },
+      "reviewedAt": "2026-11-27T08:17:33.995Z",
+      "reviewer": "/root/bible_v17",
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zeroPixels": 982912,
+        "pixels1To7": 12835,
+        "pixels248To255": 569322,
+        "borderNonzeroPixels": 0,
+        "borderMaxAlpha": 0,
+        "bounds": {
+          "1": {
+            "pixels": 589616,
+            "bbox": [
+              33,
+              23,
+              1039,
+              1398
+            ],
+            "marginsLeftTopRightBottom": [
+              33,
+              23,
+              47,
+              50
+            ]
+          },
+          "8": {
+            "pixels": 576781,
+            "bbox": [
+              186,
+              139,
+              894,
+              1272
+            ],
+            "marginsLeftTopRightBottom": [
+              186,
+              139,
+              192,
+              176
+            ]
+          },
+          "128": {
+            "pixels": 573654,
+            "bbox": [
+              187,
+              140,
+              893,
+              1271
+            ],
+            "marginsLeftTopRightBottom": [
+              187,
+              140,
+              193,
+              177
+            ]
+          },
+          "255": {
+            "pixels": 984,
+            "bbox": [
+              195,
+              161,
+              892,
+              1253
+            ],
+            "marginsLeftTopRightBottom": [
+              195,
+              161,
+              194,
+              195
+            ]
+          }
+        }
+      },
+      "inspectedViews": {
+        "fullSourceImage": true,
+        "nativeCandidate": true,
+        "sourceDetailCrop": true,
+        "sourceDetailEnlargedForInspection": true,
+        "sourceNativeCropReopened": true,
+        "nativeRgbaCompositeBackgrounds": [
+          [
+            238,
+            235,
+            240
+          ],
+          [
+            25,
+            28,
+            34
+          ]
+        ],
+        "compositionBeforeDisplayScaling": true
+      },
+      "alphaEdited": false,
+      "candidateEdited": false,
+      "exportChecked": false,
+      "inGameChecked": false,
+      "gameplayChecked": false,
+      "fidelityOneToOneCertified": false,
+      "observations": [
+        "La cible en anneau au bas droit du mur, avec centre vert plein et petit élément clair inférieur, est identifiée.",
+        "La plaque, toutes les pointes et l'élément inférieur sont entièrement dans le canevas.",
+        "Les compositions RGBA sur gris clair et sombre sont propres ; le défaut retenu concerne la géométrie et non un halo de transparence."
+      ],
+      "rejectionReasons": [
+        "Le crop source montre douze pointes en six paires, sans pointe centrale à midi. Le candidat ajoute une pointe supérieure centrale et en présente treize.",
+        "L'élément inférieur source est un disque rond clair portant une étoile interne. Le candidat le transforme en goutte/diamant avec une pointe inférieure marquée.",
+        "Le haut de la plaque source a des épaules larges et un petit relief central. Le candidat en fait une grande pointe en ogive qui modifie sa silhouette.",
+        "Les pointes source ont des faces sombres et des bords pâles ; le candidat les transforme en grands crocs presque uniformément pâles."
+      ],
+      "requiredCorrections": [
+        "Conserver les douze pointes appariées observées, sans pointe centrale à midi, avec une longueur et une distribution proches du crop.",
+        "Reproduire un petit médaillon rond avec les traits internes visibles, sans pointe de goutte ou de diamant inventée.",
+        "Suivre les courbes et épaules du haut de plaque du crop natif, avec son faible relief central, sans imposer une grande ogive. La première impression à petite échelle de « haut bilobé » a été précisée par le crop.",
+        "Reprendre les bases sombres et les liserés pâles des pointes, sans amplification en crocs ivoire."
+      ],
+      "limitations": [
+        "Le motif est petit et éclairé en vert dans le décor ; nombre, disposition générale et forme ronde sont visibles, mais les courbures exactes et microdétails restent interprétatifs.",
+        "Des tiges végétales passent devant le bord inférieur gauche de la plaque source ; aucune géométrie cachée n'est certifiée.",
+        "12 835 pixels natifs restent à alpha 1–7 ; aucun pixel du bord n'est non transparent. Aucune suppression de pixels n'a été appliquée."
+      ],
+      "observedSourceToothCount": 12,
+      "observedCandidateToothCount": 13,
+      "toothCountingMethod": "Visual count in the opened nearest-neighbour source detail and native candidate; no inferred hidden teeth.",
+      "decision": "Conserver V1 comme candidat non retenu et attendre une correction générée. Ne pas compter ce candidat dans les dessins acceptés.",
+      "superseded": true,
+      "supersededByCandidateSha256": "fc0ac30599644ecc4bc936d1a47f9ddde4421af03cc9e15863cc297b32833fbf"
+    }
+  ],
+  "pendingCorrections": []
+}

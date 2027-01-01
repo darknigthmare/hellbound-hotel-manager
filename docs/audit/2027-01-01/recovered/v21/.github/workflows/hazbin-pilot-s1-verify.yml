@@ -1,0 +1,66 @@
+name: Hazbin pilot and season one visual checks
+
+on:
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'public/assets/production/v18/**'
+      - 'public/assets/production/v19/**'
+      - 'public/assets/production/v20/**'
+      - 'art/infernal-versus/production/reserve-assets.json'
+      - 'docs/standalone/production-v20/check-browser.cjs'
+      - 'docs/standalone/production-v20/audit-runtime-coverage.mjs'
+      - 'docs/standalone/production-v20/delivery-register.json'
+      - '.github/workflows/hazbin-pilot-s1-verify.yml'
+      - 'package*.json'
+
+permissions:
+  contents: read
+
+jobs:
+  verify-artwork:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the exact PR head
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Use Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install project and isolated browser dependencies
+        run: |
+          npm ci
+          npm install --prefix "$RUNNER_TEMP/iv-v20-browser" --no-audit --no-fund playwright@1.62.1
+          node "$RUNNER_TEMP/iv-v20-browser/node_modules/playwright/cli.js" install --with-deps chromium --only-shell
+          printf 'IV_V20_PLAYWRIGHT_MODULES=%s\n' "$RUNNER_TEMP/iv-v20-browser/node_modules" >> "$GITHUB_ENV"
+
+      - name: Build and verify the standalone package
+        run: |
+          node docs/standalone/production-v20/check-browser.cjs --record-build-inputs
+          npm run build:standalone
+          npm run check:standalone
+          node docs/standalone/production-v20/audit-runtime-coverage.mjs --bundle-dir dist-combat
+
+      - name: Exercise actual gallery and training controls
+        env:
+          IV_V20_HEAD_COMMIT: ${{ github.event.pull_request.head.sha }}
+        run: node docs/standalone/production-v20/check-browser.cjs
+
+      - name: Upload observed browser evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: infernal-versus-v20-browser-evidence
+          path: |
+            docs/standalone/production-v20/browser-qa.json
+            docs/standalone/production-v20/browser-build-inputs.json
+            docs/standalone/production-v20/active-asset-coverage.json
+            docs/standalone/production-v20/browser/*.png
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "edition": "V19",
+  "date": "2026-11-27",
+  "scope": "Hazbin Hotel pilot 2019 only",
+  "repository": "darknigthmare/hellbound-hotel-manager",
+  "baselineCommit": "2e85507976a3448e0e881f6eaa7678f7015705f7",
+  "method": "Built-in image_gen, separate call per asset/correction, source-reference images inspected before generation.",
+  "status": "artwork_and_alpha_review_complete_runtime_pending",
+  "counts": {
+    "generationAttempts": 5,
+    "generatedCandidates": 4,
+    "refusedAttempts": 1,
+    "retainedDrawings": 3,
+    "rejectedCandidates": 1,
+    "retainedNativePng": 3,
+    "retainedLosslessWebp": 3,
+    "deliveredImageFiles": 6,
+    "deliveredImageBytes": 3956667,
+    "newPlayableKits": 0,
+    "newIdentities": 0,
+    "newStandaloneBases": 0,
+    "newAnimationCycles": 0,
+    "newStaticCostumes": 3
+  },
+  "assets": [
+    {
+      "id": "charlie-pilot-shirt-2019",
+      "master": "production/v19/pilot/masters/charlie-pilot-shirt-2019-v1.png",
+      "export": "public/assets/production/v19/pilot/charlie-pilot-shirt-2019.webp",
+      "nativePngPreserved": true,
+      "rgbaExact": true,
+      "webpLossless": true,
+      "webpExact": true,
+      "creativePixelProcessingOutsideImagegen": false,
+      "width": 1024,
+      "height": 1536,
+      "masterBytes": 1142367,
+      "exportBytes": 691128,
+      "masterSha256": "082c70e42facd3e8542f346716e32394c8cb77da8a3ae518bcbc971afe280fd5",
+      "exportSha256": "009d1081233a7401b2fbef7f6737e4000c141b661f80c643edb7322efbe3d53c",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBox": [
+        21,
+        17,
+        1000,
+        1536
+      ],
+      "alphaBoxGt16": [
+        184,
+        22,
+        751,
+        1522
+      ],
+      "alphaZeroPixels": 1214105,
+      "alphaPartialPixels": 358759,
+      "alphaOpaquePixels": 0,
+      "nativeAlphaAtCanvasEdgeMax": 1,
+      "sourceIdentityId": "charlie",
+      "name": "Charlie · chemise et téléphone, pilote 2019",
+      "selectedVersion": 1,
+      "sourcePose": "Appel à sa mère devant les portes de l’hôtel, chemise sans veste et téléphone tenu près de la tête.",
+      "review": "Cheveux blonds lâchés, joues rouges, petit nœud noir, chemise blanche sans veste, pantalon noir et téléphone sont présents. Les deux pointes de chaussures et tous les doigts visibles restent dans le cadre. Les proportions, la longueur des doigts, la forme des chaussures et l’évasement du pantalon sont redessinés et ne sont pas certifiés identiques.",
+      "alphaObservation": "L’aperçu brut initial affichait un halo clair. Les compositions RGBA sur fond gris clair et bleu-noir montrent qu’il provient essentiellement des valeurs RGB des pixels transparents ou quasi transparents ; aucun halo visible significatif n’est observé à la taille de revue. La tentative de nettoyage V2 a été refusée et n’a produit aucune image. Le PNG V1 est conservé sans retouche. Quelques pixels d’alpha 1 atteignent le bord ; le contour de personnage alpha >16 est entièrement interne.",
+      "category": "costume",
+      "kind": "costume",
+      "intendedRuntimeStatus": "selectable_static_costume",
+      "runtimeIntegrationStatus": "pending_parent_integration",
+      "gameplayEligibility": "wearable",
+      "continuity": "pilot_legacy",
+      "spoilerScope": "none",
+      "frameCoverage": "full_body",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newIdentity": false,
+      "addsStandaloneBase": false,
+      "newCombatKit": false,
+      "inGameChecked": false,
+      "fidelityOneToOneCertified": false,
+      "recommendedRendering": "contain, preserve full native silhouette and all tips; no cover crop",
+      "references": [
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=Zlmswo0S0e0&t=1110s",
+          "publisher": "Vivziepop",
+          "channelId": "UCzfyYtgvkx5mLy8nlLlayYg",
+          "title": "HAZBIN HOTEL (PILOT)",
+          "sourceContinuity": "pilot_legacy",
+          "sourceFrameSeconds": 1110,
+          "timeAccuracy": "Derived from public 10-second storyboard sampling, not frame-accurate timecode.",
+          "path": "production/v19/pilot/references/charlie-pilot-shirt-fullbody-1110s.png",
+          "sha256": "65b415da25bbf7f8a3d3e98391d2a722c9d60ebc7f2360cfaa0929f6401d58a6",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/pilot/references/pilot-storyboard-M12.jpg",
+          "crop": [
+            0,
+            180,
+            320,
+            360
+          ],
+          "inspection": "Native storyboard sheet and native unscaled selected cell both visually opened."
+        },
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=Zlmswo0S0e0&t=1120s",
+          "publisher": "Vivziepop",
+          "channelId": "UCzfyYtgvkx5mLy8nlLlayYg",
+          "title": "HAZBIN HOTEL (PILOT)",
+          "sourceContinuity": "pilot_legacy",
+          "sourceFrameSeconds": 1120,
+          "timeAccuracy": "Derived from public 10-second storyboard sampling, not frame-accurate timecode.",
+          "path": "production/v19/pilot/references/charlie-pilot-shirt-face-1120s.png",
+          "sha256": "3207c4952f1f292a3d12b55a42b11029cc641d2bbb49e4457caf3a06937a0536",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/pilot/references/pilot-storyboard-M12.jpg",
+          "crop": [
+            320,
+            180,
+            640,
+            360
+          ],
+          "inspection": "Native storyboard sheet and native unscaled selected cell both visually opened."
+        }
+      ],
+      "prompts": [
+        "production/v19/pilot/prompts/charlie-pilot-shirt-2019.txt",
+        "production/v19/pilot/prompts/charlie-pilot-shirt-2019-v2.txt"
+      ],
+      "qaComposite": "production/v19/pilot/qa/charlie-pilot-shirt-2019-v1-light-dark.png",
+      "technicalReview": {
+        "masterPreservedByteForByte": true,
+        "losslessWebpAllRgbaBytesEqual": true,
+        "rgbUnderZeroAlphaPreserved": true,
+        "noPixelCleanupOrAlphaNormalization": true,
+        "diagnosticCompositesOnly": true
+      },
+      "limitations": [
+        "Reference cells are 320×180 public preview images, not HD episode frames.",
+        "The native generated image is higher resolution but cannot recover verified fine source details.",
+        "One static image only; no new animation cycle, kit or official scene reconstruction.",
+        "Comparison performed on artwork and light/dark alpha composites; actual game viewing is pending parent integration."
+      ]
+    },
+    {
+      "id": "vaggie-pilot-2019",
+      "master": "production/v19/pilot/masters/vaggie-pilot-2019-v1.png",
+      "export": "public/assets/production/v19/pilot/vaggie-pilot-2019.webp",
+      "nativePngPreserved": true,
+      "rgbaExact": true,
+      "webpLossless": true,
+      "webpExact": true,
+      "creativePixelProcessingOutsideImagegen": false,
+      "width": 1136,
+      "height": 1385,
+      "masterBytes": 771308,
+      "exportBytes": 426866,
+      "masterSha256": "9c8c26195b3582f4eb1b2944fba8df58d338ff48e2129448c3709c67f2c76929",
+      "exportSha256": "814504ebd7254e48fe0fff3f89ca929818c570720443be104049b137ae699b7d",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBox": [
+        79,
+        23,
+        1114,
+        1359
+      ],
+      "alphaBoxGt16": [
+        123,
+        35,
+        1014,
+        1352
+      ],
+      "alphaZeroPixels": 1047136,
+      "alphaPartialPixels": 525860,
+      "alphaOpaquePixels": 364,
+      "nativeAlphaAtCanvasEdgeMax": 0,
+      "sourceIdentityId": "vaggie",
+      "name": "Vaggie · tenue du pilote 2019",
+      "selectedVersion": 1,
+      "sourcePose": "Debout au bar, bras levés vers la tête ; détails du visage complétés par un autre plan du même pilote.",
+      "review": "Robe pâle à deux X, longs gants sombres, bas dépareillés, cheveux blancs à pointes roses et grand nœud rose distinguent la version du pilote. Aucun uniforme rouge/noir de la série, aile ou lance ajouté. Silhouette complète. L’angle des bras, les proportions des cheveux et la géométrie du visage sont des interprétations redessinées de petits aperçus.",
+      "alphaObservation": "Compositions RGBA sur fond clair et sombre inspectées. Pas de fond rectangulaire visible. Le plus haut détail et les deux pointes de chaussures restent internes. Les marges verticales sont plus faibles que les 8 % demandés, sans coupe du contour.",
+      "category": "costume",
+      "kind": "costume",
+      "intendedRuntimeStatus": "selectable_static_costume",
+      "runtimeIntegrationStatus": "pending_parent_integration",
+      "gameplayEligibility": "wearable",
+      "continuity": "pilot_legacy",
+      "spoilerScope": "none",
+      "frameCoverage": "full_body",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newIdentity": false,
+      "addsStandaloneBase": false,
+      "newCombatKit": false,
+      "inGameChecked": false,
+      "fidelityOneToOneCertified": false,
+      "recommendedRendering": "contain, preserve full native silhouette and all tips; no cover crop",
+      "references": [
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=Zlmswo0S0e0&t=1640s",
+          "publisher": "Vivziepop",
+          "channelId": "UCzfyYtgvkx5mLy8nlLlayYg",
+          "title": "HAZBIN HOTEL (PILOT)",
+          "sourceContinuity": "pilot_legacy",
+          "sourceFrameSeconds": 1640,
+          "timeAccuracy": "Derived from public 10-second storyboard sampling, not frame-accurate timecode.",
+          "path": "production/v19/pilot/references/vaggie-pilot-fullbody-1640s.png",
+          "sha256": "f21e5aae197a25a131e14d3e120f2fb5ecdbf11ab4d003bac280283f631f73fa",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/pilot/references/pilot-storyboard-M18.jpg",
+          "crop": [
+            640,
+            0,
+            960,
+            180
+          ],
+          "inspection": "Native storyboard sheet and native unscaled selected cell both visually opened."
+        },
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=Zlmswo0S0e0&t=1390s",
+          "publisher": "Vivziepop",
+          "channelId": "UCzfyYtgvkx5mLy8nlLlayYg",
+          "title": "HAZBIN HOTEL (PILOT)",
+          "sourceContinuity": "pilot_legacy",
+          "sourceFrameSeconds": 1390,
+          "timeAccuracy": "Derived from public 10-second storyboard sampling, not frame-accurate timecode.",
+          "path": "production/v19/pilot/references/vaggie-pilot-face-1390s.png",
+          "sha256": "23e7849f6a55252a8d87d3f153982027b4d9425f9bf6d8f3938f4c10b5a51d83",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/pilot/references/pilot-storyboard-M15.jpg",
+          "crop": [
+            320,
+            180,
+            640,
+            360
+          ],
+          "inspection": "Native storyboard sheet and native unscaled selected cell both visually opened."
+        }
+      ],
+      "prompts": [
+        "production/v19/pilot/prompts/vaggie-pilot-2019.txt"
+      ],
+      "qaComposite": "production/v19/pilot/qa/vaggie-pilot-2019-v1-light-dark.png",
+      "technicalReview": {
+        "masterPreservedByteForByte": true,
+        "losslessWebpAllRgbaBytesEqual": true,
+        "rgbUnderZeroAlphaPreserved": true,
+        "noPixelCleanupOrAlphaNormalization": true,
+        "diagnosticCompositesOnly": true
+      },
+      "limitations": [
+        "Reference cells are 320×180 public preview images, not HD episode frames.",
+        "The native generated image is higher resolution but cannot recover verified fine source details.",
+        "One static image only; no new animation cycle, kit or official scene reconstruction.",
+        "Comparison performed on artwork and light/dark alpha composites; actual game viewing is pending parent integration."
+      ]
+    },
+    {
+      "id": "angeldust-pilot-2019",
+      "master": "production/v19/pilot/masters/angeldust-pilot-2019-v2.png",
+      "export": "public/assets/production/v19/pilot/angeldust-pilot-2019.webp",
+      "nativePngPreserved": true,
+      "rgbaExact": true,
+      "webpLossless": true,
+      "webpExact": true,
+      "creativePixelProcessingOutsideImagegen": false,
+      "width": 1122,
+      "height": 1402,
+      "masterBytes": 562428,
+      "exportBytes": 362570,
+      "masterSha256": "1737155617694bba335156c355c439973502bcd1de985e37b8f8441302690f3f",
+      "exportSha256": "8b831eafcff5fa191b4b05bc380c5c4fa4ccaeddf125286c722fd139509feafa",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBox": [
+        0,
+        25,
+        1090,
+        1384
+      ],
+      "alphaBoxGt16": [
+        188,
+        27,
+        849,
+        1379
+      ],
+      "alphaZeroPixels": 1310173,
+      "alphaPartialPixels": 259937,
+      "alphaOpaquePixels": 2934,
+      "nativeAlphaAtCanvasEdgeMax": 1,
+      "sourceIdentityId": "angeldust",
+      "name": "Angel Dust · tenue du pilote 2019",
+      "selectedVersion": 2,
+      "sourcePose": "Debout dans le hall, quatre bras et gestes asymétriques.",
+      "review": "La V1 ne montrait que trois mains et est écartée. La V2 restaure un quatrième bras inférieur et montre quatre mains reliées au torse. Fourrure blanche/rose, petits points roses, yeux asymétriques, nœud et tenue rayée, jambes noires allongées sont conservés. Placement des gestes, motifs des rayures, nombre précis de petits points et proportions redessinés ; pas d’exactitude 1:1 revendiquée.",
+      "alphaObservation": "Compositions RGBA clair/sombre inspectées. Aucun personnage supplémentaire, arme, fond ou ombre au sol. Les extrémités des cheveux, des quatre mains et des chaussures sont dans le cadre. Les marges verticales restent plus faibles que demandé, sans coupe visible.",
+      "category": "costume",
+      "kind": "costume",
+      "intendedRuntimeStatus": "selectable_static_costume",
+      "runtimeIntegrationStatus": "pending_parent_integration",
+      "gameplayEligibility": "wearable",
+      "continuity": "pilot_legacy",
+      "spoilerScope": "none",
+      "frameCoverage": "full_body",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newIdentity": false,
+      "addsStandaloneBase": false,
+      "newCombatKit": false,
+      "inGameChecked": false,
+      "fidelityOneToOneCertified": false,
+      "recommendedRendering": "contain, preserve full native silhouette and all tips; no cover crop",
+      "references": [
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=Zlmswo0S0e0&t=1090s",
+          "publisher": "Vivziepop",
+          "channelId": "UCzfyYtgvkx5mLy8nlLlayYg",
+          "title": "HAZBIN HOTEL (PILOT)",
+          "sourceContinuity": "pilot_legacy",
+          "sourceFrameSeconds": 1090,
+          "timeAccuracy": "Derived from public 10-second storyboard sampling, not frame-accurate timecode.",
+          "path": "production/v19/pilot/references/angel-pilot-fullbody-1090s.png",
+          "sha256": "b1976dbce8bbe81c21e2a6ecf7b5ccb803e920b89dc215d1e729e5b063f63d29",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/pilot/references/pilot-storyboard-M12.jpg",
+          "crop": [
+            320,
+            0,
+            640,
+            180
+          ],
+          "inspection": "Native storyboard sheet and native unscaled selected cell both visually opened."
+        },
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=Zlmswo0S0e0&t=1080s",
+          "publisher": "Vivziepop",
+          "channelId": "UCzfyYtgvkx5mLy8nlLlayYg",
+          "title": "HAZBIN HOTEL (PILOT)",
+          "sourceContinuity": "pilot_legacy",
+          "sourceFrameSeconds": 1080,
+          "timeAccuracy": "Derived from public 10-second storyboard sampling, not frame-accurate timecode.",
+          "path": "production/v19/pilot/references/angel-pilot-face-1080s.png",
+          "sha256": "282293c9aceb462140c17f59e92218d5a3ae6678f695b8302e98375462628a76",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/pilot/references/pilot-storyboard-M12.jpg",
+          "crop": [
+            0,
+            0,
+            320,
+            180
+          ],
+          "inspection": "Native storyboard sheet and native unscaled selected cell both visually opened."
+        }
+      ],
+      "prompts": [
+        "production/v19/pilot/prompts/angeldust-pilot-2019.txt",
+        "production/v19/pilot/prompts/angeldust-pilot-2019-v2.txt"
+      ],
+      "qaComposite": "production/v19/pilot/qa/angeldust-pilot-2019-v2-light-dark.png",
+      "technicalReview": {
+        "masterPreservedByteForByte": true,
+        "losslessWebpAllRgbaBytesEqual": true,
+        "rgbUnderZeroAlphaPreserved": true,
+        "noPixelCleanupOrAlphaNormalization": true,
+        "diagnosticCompositesOnly": true
+      },
+      "limitations": [
+        "Reference cells are 320×180 public preview images, not HD episode frames.",
+        "The native generated image is higher resolution but cannot recover verified fine source details.",
+        "One static image only; no new animation cycle, kit or official scene reconstruction.",
+        "Comparison performed on artwork and light/dark alpha composites; actual game viewing is pending parent integration."
+      ]
+    }
+  ],
+  "refusals": [
+    {
+      "target": "charlie-pilot-shirt-2019-v2",
+      "parentTarget": "charlie-pilot-shirt-2019",
+      "operation": "Technical cleanup and framing of existing generated candidate",
+      "status": "moderation_blocked",
+      "stage": "output",
+      "categories": [
+        "other"
+      ],
+      "requestId": "7b0d424b-bcca-4941-8efe-d26e1b45763b",
+      "imageProduced": false,
+      "retried": false,
+      "prompt": "production/v19/pilot/prompts/charlie-pilot-shirt-2019-v2.txt",
+      "selectedParentCandidate": "production/v19/pilot/masters/charlie-pilot-shirt-2019-v1.png",
+      "note": "No image exists for this failed correction. Original V1 was independently checked with actual RGBA composites and retained unchanged. No alternate route or relaunch performed."
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "id": "angeldust-pilot-2019-v1",
+      "path": "production/v19/pilot/masters/angeldust-pilot-2019-v1.png",
+      "reason": "Only three visible arms/hands, corrected by V2; excluded from delivered count."
+    }
+  ],
+  "deferredTargets": [
+    {
+      "id": "husk-pilot-2019",
+      "status": "reference_insufficient_no_generation",
+      "reason": "Reviewed primary storyboard cells 1570–1660 seconds mainly show cropped torso, bar occlusion or incomplete wings/body. Group silhouette at 1790 seconds is too small to verify all marks/limbs. No HD primary full-body model qualified.",
+      "sourceSheets": [
+        "production/v19/pilot/references/pilot-storyboard-M17.jpg",
+        "production/v19/pilot/references/pilot-storyboard-M18.jpg",
+        "production/v19/pilot/references/pilot-storyboard-M19.jpg"
+      ],
+      "generationAttempted": false
+    },
+    {
+      "id": "niffty-pilot-2019",
+      "status": "reference_insufficient_no_generation",
+      "reason": "Reviewed primary cells 1530–1560 seconds show smoke, head close-up or cropped body; 1690-second group pose is very small and theatrically lit. No reliable whole-model source qualified.",
+      "sourceSheets": [
+        "production/v19/pilot/references/pilot-storyboard-M17.jpg",
+        "production/v19/pilot/references/pilot-storyboard-M18.jpg"
+      ],
+      "generationAttempted": false
+    }
+  ],
+  "duplicateCheck": {
+    "searchLocations": [
+      "src",
+      "art/infernal-versus/production/reserve-assets.json",
+      "docs/standalone/extension-plan.json"
+    ],
+    "queries": [
+      "charlie.*pilot",
+      "vaggie.*pilot",
+      "angeldust.*pilot",
+      "Charlie.*pilote",
+      "Vaggie.*pilote",
+      "Angel.*pilote"
+    ],
+    "finding": "No equivalent pilot costume entry found before this production. Existing series bases are not replaced. This is not a newly covered character identity."
+  },
+  "sourceEvidence": "production/v19/pilot/references/selected-cells.json",
+  "sourceMetadata": "production/v19/pilot/references/pilot-player-metadata.json",
+  "exportQa": "production/v19/pilot/export-qa.json",
+  "initialQa": "production/v19/pilot/initial-generation-qa.json",
+  "files": [
+    {
+      "path": "production/v19/pilot/export-qa.json",
+      "bytes": 2717,
+      "sha256": "0301dc5dfe24ced1b7f50f3fc9665e21b189f966b224e5dd126568c07eee22d6"
+    },
+    {
+      "path": "production/v19/pilot/initial-generation-qa.json",
+      "bytes": 2012,
+      "sha256": "248a864f4007eef2ce049161f164edf6a6238aecb083c0f95028f3f996af7330"
+    },
+    {
+      "path": "production/v19/pilot/masters/angeldust-pilot-2019-v1.png",
+      "bytes": 556438,
+      "sha256": "3d819fbab9d233c343bcf837d429a611343e5b52fafdb417c82f39a03b8b6a94"
+    },
+    {
+      "path": "production/v19/pilot/masters/angeldust-pilot-2019-v2.png",
+      "bytes": 562428,
+      "sha256": "1737155617694bba335156c355c439973502bcd1de985e37b8f8441302690f3f"
+    },
+    {
+      "path": "production/v19/pilot/masters/charlie-pilot-shirt-2019-v1.png",
+      "bytes": 1142367,
+      "sha256": "082c70e42facd3e8542f346716e32394c8cb77da8a3ae518bcbc971afe280fd5"
+    },
+    {
+      "path": "production/v19/pilot/masters/vaggie-pilot-2019-v1.png",
+      "bytes": 771308,
+      "sha256": "9c8c26195b3582f4eb1b2944fba8df58d338ff48e2129448c3709c67f2c76929"
+    },
+    {
+      "path": "production/v19/pilot/prompts/angeldust-pilot-2019-v2.txt",
+      "bytes": 1707,
+      "sha256": "ac13e7d1413b539953da8048351952788f659d46c6a5a6be172785553c7e91f5"
+    },
+    {
+      "path": "production/v19/pilot/prompts/angeldust-pilot-2019.txt",
+      "bytes": 2033,
+      "sha256": "efa089e9731dc23f3ceb8783a793a5c708976d769defb2c5a596e41b99397a0b"
+    },
+    {
+      "path": "production/v19/pilot/prompts/charlie-pilot-shirt-2019-v2.txt",
+      "bytes": 1079,
+      "sha256": "4f528c4164c8ae3455b0033533b59e50ce0c396de43c7e027abca05817ccfab0"
+    },
+    {
+      "path": "production/v19/pilot/prompts/charlie-pilot-shirt-2019.txt",
+      "bytes": 2085,
+      "sha256": "c229f767dbb6841a3928e24147aeff9531ab15923b5b452721729772b4e81ac3"
+    },
+    {
+      "path": "production/v19/pilot/prompts/vaggie-pilot-2019.txt",
+      "bytes": 1898,
+      "sha256": "38173dd7151ceabcecaafb17c3e1a1ce05f13cbe98fba9eabdcf0b13152d834e"
+    },
+    {
+      "path": "production/v19/pilot/qa/angeldust-pilot-2019-v2-light-dark.png",
+      "bytes": 126670,
+      "sha256": "f364eaf41d9ccf214cd4fe3b2a5880c22dd60ba68e11de0a66ada81355fd1522"
+    },
+    {
+      "path": "production/v19/pilot/qa/charlie-pilot-shirt-2019-v1-light-dark.png",
+      "bytes": 139533,
+      "sha256": "19e64351b9a41b4f5bdc402d348f68e43551a1f945b02d781aa48d3503932001"
+    },
+    {
+      "path": "production/v19/pilot/qa/vaggie-pilot-2019-v1-light-dark.png",
+      "bytes": 142896,
+      "sha256": "09460d79c44d26d93c6c3f5de694f7d4191214e2d3b4e1e53de3778f660e95a5"
+    },
+    {
+      "path": "production/v19/pilot/references/angel-pilot-face-1080s.png",
+      "bytes": 79974,
+      "sha256": "282293c9aceb462140c17f59e92218d5a3ae6678f695b8302e98375462628a76"
+    },
+    {
+      "path": "production/v19/pilot/references/angel-pilot-fullbody-1090s.png",
+      "bytes": 79444,
+      "sha256": "b1976dbce8bbe81c21e2a6ecf7b5ccb803e920b89dc215d1e729e5b063f63d29"
+    },
+    {
+      "path": "production/v19/pilot/references/charlie-pilot-shirt-face-1120s.png",
+      "bytes": 83675,
+      "sha256": "3207c4952f1f292a3d12b55a42b11029cc641d2bbb49e4457caf3a06937a0536"
+    },
+    {
+      "path": "production/v19/pilot/references/charlie-pilot-shirt-fullbody-1110s.png",
+      "bytes": 89256,
+      "sha256": "65b415da25bbf7f8a3d3e98391d2a722c9d60ebc7f2360cfaa0929f6401d58a6"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-player-metadata.json",
+      "bytes": 2860,
+      "sha256": "a62e06f8e3b736607c0e02694c1a89e75af6ba86f88ba04844458b4c2b1caf69"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M10.jpg",
+      "bytes": 62325,
+      "sha256": "6d1aef2d9a7ff9c98842e4ea64c5f510c7455bcd22115c412be51579de0d669f"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M11.jpg",
+      "bytes": 69305,
+      "sha256": "4d5742f5033cf4d89f17a530747d77aac844ed87c6f025677f47e7ee48a11544"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M12.jpg",
+      "bytes": 71156,
+      "sha256": "c49323d2c97ebab9ef8ac6c6002c972ecd2e4856a61b6fe755efeebcde34489c"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M13.jpg",
+      "bytes": 68261,
+      "sha256": "31bd3fe7db8ae7f2f369828a8c31de310d56cf1024606c6f4f6d84ad84fc249c"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M14.jpg",
+      "bytes": 59864,
+      "sha256": "b526cb5bc4e8b4ada961be8ef501a88e598a0e93e08d7e6888421698e8a678c6"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M15.jpg",
+      "bytes": 67451,
+      "sha256": "1e7c138c7adb542eaec9cc8e38df435672fb620723a031d2175c2b265fcc8ea5"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M16.jpg",
+      "bytes": 64119,
+      "sha256": "22c9843f193a6cae159e9050425b6d2b56d4bff0d231f0b63e15fd8fda3027e5"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M17.jpg",
+      "bytes": 73607,
+      "sha256": "949ff2a70d750c3611607a407ed4e3d02d829164730564da3c3a4840a9aeb8a8"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M18.jpg",
+      "bytes": 85599,
+      "sha256": "853a46fdff075890bec66654b53e9a3d7736ce9b101829eb4989093d3a2356c9"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M19.jpg",
+      "bytes": 67224,
+      "sha256": "06ae5046aae6486227949f8e9e4deb353683c0b7be9251c951e9eae299aed5cd"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M20.jpg",
+      "bytes": 96703,
+      "sha256": "0b855e0ae96a58bb48e8db6f8fedc9787a174ced61ef4567168b509891f9b7f0"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M3.jpg",
+      "bytes": 64688,
+      "sha256": "ed6f3e56ac33294ec8e0f53ad3856e42c6a2ccafe62ab346e3db62f45dba210d"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M4.jpg",
+      "bytes": 58460,
+      "sha256": "1cfd68553f317b9903f0b4490769521eddddd358e0f6a5efeb478d656fe605c4"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M5.jpg",
+      "bytes": 65437,
+      "sha256": "c90eb54f25b06015241b483c571ba37c03008790d26d883c9e51eb6b4da24daa"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M6.jpg",
+      "bytes": 68315,
+      "sha256": "73f09131ef89078ea34600e3a10ca310c1070a93a37049aa1a618040f96445ff"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M7.jpg",
+      "bytes": 76259,
+      "sha256": "c745bd5d8ead6231f93c17a806b699e382b4a696120dc1f301d3d8063346fd02"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M8.jpg",
+      "bytes": 61308,
+      "sha256": "c22ffe7ecedb0d554f16efceb70b0852fc02fdccd97ab0f4240fc5ce577f1e90"
+    },
+    {
+      "path": "production/v19/pilot/references/pilot-storyboard-M9.jpg",
+      "bytes": 63194,
+      "sha256": "487708e8b7d44414d2ac6445d1a8b73ac7e96133804bb9e07743a1e357165037"
+    },
+    {
+      "path": "production/v19/pilot/references/selected-cells.json",
+      "bytes": 3226,
+      "sha256": "9826e843de85e525a6463e605bbea3d7347db8efe428a91625c960bb2ec91171"
+    },
+    {
+      "path": "production/v19/pilot/references/storyboard-downloads.json",
+      "bytes": 8025,
+      "sha256": "a32ef80a67a891d2f694995f8eddadf706ac1c16d7d9cd7a3a8dfa1028b634a6"
+    },
+    {
+      "path": "production/v19/pilot/references/vaggie-pilot-face-1390s.png",
+      "bytes": 66515,
+      "sha256": "23e7849f6a55252a8d87d3f153982027b4d9425f9bf6d8f3938f4c10b5a51d83"
+    },
+    {
+      "path": "production/v19/pilot/references/vaggie-pilot-fullbody-1640s.png",
+      "bytes": 109445,
+      "sha256": "f21e5aae197a25a131e14d3e120f2fb5ecdbf11ab4d003bac280283f631f73fa"
+    },
+    {
+      "path": "public/assets/production/v19/pilot/charlie-pilot-shirt-2019.webp",
+      "bytes": 691128,
+      "sha256": "009d1081233a7401b2fbef7f6737e4000c141b661f80c643edb7322efbe3d53c"
+    },
+    {
+      "path": "public/assets/production/v19/pilot/vaggie-pilot-2019.webp",
+      "bytes": 426866,
+      "sha256": "814504ebd7254e48fe0fff3f89ca929818c570720443be104049b137ae699b7d"
+    },
+    {
+      "path": "public/assets/production/v19/pilot/angeldust-pilot-2019.webp",
+      "bytes": 362570,
+      "sha256": "8b831eafcff5fa191b4b05bc380c5c4fa4ccaeddf125286c722fd139509feafa"
+    }
+  ]
+}

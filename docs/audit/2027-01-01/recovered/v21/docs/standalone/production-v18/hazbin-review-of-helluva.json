@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-27",
+  "reviewer": "audit_guide, independent of Helluva asset generation",
+  "status": "passed_asset_review",
+  "scope": "Independent visual comparison of two accepted V2 candidates with their actual primary merchandise images and true RGBA light/dark composites; no runtime/browser validation claimed.",
+  "assets": [
+    {
+      "id": "hb_striker-poncho-western-energy-s2",
+      "versionReviewed": 2,
+      "status": "accepted_with_documented_limits",
+      "source": {
+        "path": "production/v18/helluva/references/sharkrobot-western-energy-striker-keychain-native.png",
+        "sha256": "fb3c6af17e72397c3a91401213452803ae7b90177888f6a9899dff12335bf1a7",
+        "actuallyViewed": true
+      },
+      "master": "production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v2.png",
+      "masterSha256": "5a0ac80d8073353662d385c70da28aaf61411d69fa4e57bb56d44ce7101e2140",
+      "findings": [
+        "Black poncho with angular brown trim, fringes, red scarf, striped horns, broad hat, yellow eye and wheaten stem agree with the reference costume.",
+        "Single tail keeps its large loop, pointed end, alternating bands and the red spikes on the exposed right segment; pale lasso and dangling knot are complete.",
+        "Hat/horn, claw, lasso and boot tips remain inside frame, with tight but intact top/bottom margins.",
+        "No visible colored fringe, opaque backdrop or edge clipping on either composite; covered anatomy remains covered."
+      ],
+      "limitations": [
+        "Compact proportions follow official merchandise art, not an animation model sheet. Face, horn angles and costume/fringe geometry are approximate.",
+        "Brown trim and skin are brighter/warmer than in the photographed keychain; photo lighting/print texture also limits exact palette comparison.",
+        "No animation, combat movement fidelity or browser/runtime acceptance established by this image review."
+      ],
+      "technicalVerification": {
+        "masterDimensions": [
+          1254,
+          1254
+        ],
+        "nativeAlphaExtrema": [
+          0,
+          255
+        ],
+        "alphaBboxAbove16": [
+          193,
+          15,
+          1027,
+          1244
+        ],
+        "composites": [
+          {
+            "path": "production/v18/helluva/review/striker-v2-light.png",
+            "sha256": "5ef65d6424eccacc901b16e2b4290e6db2a83dea39c5ca0d36800d3b502f7d84",
+            "backgroundRGB": [
+              248,
+              250,
+              252
+            ],
+            "exactAlphaCompositeOfMaster": true,
+            "actuallyViewed": true
+          },
+          {
+            "path": "production/v18/helluva/review/striker-v2-dark.png",
+            "sha256": "6d1ae0f4bad340a7af8671a49d92690c20af3dbdf39d8288d4c1af0469172fc8",
+            "backgroundRGB": [
+              24,
+              32,
+              43
+            ],
+            "exactAlphaCompositeOfMaster": true,
+            "actuallyViewed": true
+          }
+        ],
+        "exportRgbaExact": true,
+        "exportSha256": "805c23f944eb4017af5ebcb3be9d55e760c8ff4bb01b6b92622b930c407854d4",
+        "exportPath": "production/v18/helluva/exports/hb_striker-poncho-western-energy-s2.webp"
+      },
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false
+    },
+    {
+      "id": "hb_moxxie-arranged-marriage-exes-and-oohs-s2",
+      "versionReviewed": 2,
+      "status": "accepted_with_documented_limits",
+      "source": {
+        "path": "production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png",
+        "sha256": "c76de62e0c2f15516abe43672fdf72fc07ea8c15bbafbc2d0eab47774a0e9b63",
+        "actuallyViewed": true
+      },
+      "master": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png",
+      "masterSha256": "53699291182d9b5b5a8c96c8a39848600ad63eb1520a1a0b1f8b4ce84bb9a3c7",
+      "findings": [
+        "White hair and cheek tufts, striped horns, red face/yellow eyes, grey mouth covering and three tan binding bands agree with the source.",
+        "White skirt, large cream zigzag hem, triangular/hourglass marks, right black spots and restored small dark semicircle immediately below the waist are present.",
+        "Exposed red/black striped tail follows the source. Hands remain behind the body and no feet are invented beneath the complete skirt silhouette.",
+        "Whole horn and skirt/hem tips remain within the image; no visible halo, solid background or clipping on light/dark composites."
+      ],
+      "limitations": [
+        "Horn height/angle, head proportions, line thickness and small border shapes vary from the enamel-pin illustration.",
+        "Flat red/tan/cream palette interprets a photographed enamel/metal product and is not a certified animation palette.",
+        "This is the complete visible costumed silhouette with intentionally hidden hands/feet, not an anatomical full-body reference.",
+        "No animation, combat movement fidelity or browser/runtime acceptance established by this image review."
+      ],
+      "technicalVerification": {
+        "masterDimensions": [
+          1024,
+          1536
+        ],
+        "nativeAlphaExtrema": [
+          0,
+          254
+        ],
+        "alphaBboxAbove16": [
+          52,
+          32,
+          894,
+          1508
+        ],
+        "composites": [
+          {
+            "path": "production/v18/helluva/review/moxxie-v2-light.png",
+            "sha256": "6aae8d2f2f15ee03bb574a5027e5252cf2b33d6a47a3abcce3e0f25a474bbb19",
+            "backgroundRGB": [
+              248,
+              250,
+              252
+            ],
+            "exactAlphaCompositeOfMaster": true,
+            "actuallyViewed": true
+          },
+          {
+            "path": "production/v18/helluva/review/moxxie-v2-dark.png",
+            "sha256": "bb6465a92840bc85af097ebdc3d01b5d96713adcf4ba6b4efa68c2f92b13d403",
+            "backgroundRGB": [
+              24,
+              32,
+              43
+            ],
+            "exactAlphaCompositeOfMaster": true,
+            "actuallyViewed": true
+          }
+        ],
+        "exportRgbaExact": true,
+        "exportSha256": "e08f6be35e3d78fbeaa505c7f4216c60275be3dd660294653c9f4dee658c0a64",
+        "exportPath": "production/v18/helluva/exports/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp"
+      },
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false
+    }
+  ],
+  "fileScope": "Only this review JSON was written; Helluva assets, handoff, catalogue and runtime were not modified."
+}

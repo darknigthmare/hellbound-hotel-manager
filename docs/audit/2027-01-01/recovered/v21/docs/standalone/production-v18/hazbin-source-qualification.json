@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "batchId": "static-v18-hazbin-2026-11-27",
+  "baselineCommit": "2e85507976a3448e0e881f6eaa7678f7015705f7",
+  "acceptedScope": [
+    {
+      "id": "hz_arackniss-creator-2025-seated",
+      "frameCoverage": "full_visible_seated_concept",
+      "continuity": "creator_concept_2025",
+      "closesWholeBaseGap": false
+    },
+    {
+      "id": "adam-maskless-pr07-portrait",
+      "frameCoverage": "head_and_collar_portrait",
+      "continuity": "official_merchandise_undated",
+      "closesWholeBaseGap": false
+    }
+  ],
+  "deferredEvidence": [
+    {
+      "id": "vaggie-wings",
+      "variantIds": [
+        "VAR-004",
+        "VAR-005"
+      ],
+      "sources": [
+        "https://hazbinhotel.com/products/vaggie-pin",
+        "https://www.youtube.com/watch?v=7OIa6bri7aE&t=100s",
+        "https://www.youtube.com/watch?v=7OIa6bri7aE&t=150s"
+      ],
+      "files": [
+        "production/v18/hazbin/references/vaggie-pin.jpg",
+        "production/v18/hazbin/references/v10-vaggie-battle-s1-100s.png",
+        "production/v18/hazbin/references/v10-vaggie-battle-s1-150s.png"
+      ],
+      "finding": "Pin depicts cropped upper body within decorative feather/weapon border; that border is not proof of anatomical wings. Archived 320x180 clip cells are tiny/occluded/cropped and do not jointly establish all clothing, footwear and wing contours. No generation."
+    },
+    {
+      "id": "alastor-pr01-fullbody",
+      "sources": [
+        "https://hazbinhotel.com/products/hazbin-hotel-trading-cards-demon-alastor-promo"
+      ],
+      "files": [
+        "production/v18/hazbin/references/hazbin-hotel-trading-cards-demon-alastor-promo.jpg"
+      ],
+      "finding": "Card crop does not show complete legs/footwear and cuts upper antler contours. Not sufficient alone for a full-body candidate. Later distinct official full-figure product qualified, but the generation was refused and will not be retried."
+    },
+    {
+      "id": "lucifer-six-wings-archived-clip",
+      "sources": [
+        "https://www.youtube.com/watch?v=7OIa6bri7aE&t=260s",
+        "https://www.youtube.com/watch?v=7OIa6bri7aE&t=265s",
+        "https://www.youtube.com/watch?v=7OIa6bri7aE&t=295s"
+      ],
+      "files": [
+        "production/v18/hazbin/references/v10-lucifer-six-wings-s1-260s.png",
+        "production/v18/hazbin/references/v10-lucifer-six-wings-flight-s1-265s.png",
+        "production/v18/hazbin/references/v10-charlie-lucifer-six-wings-s1-295s.png"
+      ],
+      "finding": "Native 320x180 cells are cropped or foreshortened, with body/feet occlusion. No reconstruction from these alone. Later official full-figure product qualified, but generation refused and will not be retried."
+    }
+  ],
+  "qualifiedButRefused": [
+    {
+      "targetId": "alastor-radio-demon-merch-undated",
+      "variantId": "VAR-007",
+      "requestId": "02b5b3d6-77ce-47fd-b8be-424f6f4950e6",
+      "sourceQualification": "Full visible folded Radio Demon form: antlers, hands, staff, crossed legs/feet and tentacles established by official product images.",
+      "status": "generator_refused_no_retry"
+    },
+    {
+      "targetId": "lucifer-demon-six-wings-merch-undated",
+      "variantId": "VAR-011",
+      "requestId": "4c104c3f-fdca-4d2d-a645-4a5ab1d894a3",
+      "sourceQualification": "Full visible Demon Lucifer form: three pairs of wings, horns, hands, boots and tail established by official product image.",
+      "status": "generator_refused_no_retry"
+    }
+  ],
+  "sourceReconciliation": "The archived V10 storyboard cells were retrieved unchanged from the baseline Git tree, not regenerated/upscaled. Newly downloaded official merchandise photos and creator image are primary references. Secondary marketplaces were only leads to official product pages, never generation references.",
+  "limits": "This research does not prove that uninspected episodes or later official sources contain no useful views. It records exactly the inspected sources and the coverage they support."
+}

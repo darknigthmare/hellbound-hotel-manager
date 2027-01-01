@@ -1,0 +1,1430 @@
+{
+  "schemaVersion": 1,
+  "edition": "V18",
+  "snapshotAtUtc": "2026-11-27T08:31:29.194274+00:00",
+  "preparedBy": "recover_assets",
+  "scope": {
+    "roots": [
+      "production/v18",
+      "docs/standalone/production-v18"
+    ],
+    "baselineCommit": "2e85507976a3448e0e881f6eaa7678f7015705f7",
+    "type": "Publication recommendation for files present at the snapshot, not a deletion plan.",
+    "selfExcluded": "docs/standalone/production-v18/publication-inventory.json is intentionally excluded from its own byte/hash list to avoid a recursive self-hash.",
+    "outsideScope": [
+      "Runtime source changes and public/assets runtime copies are owned by root and are not included here.",
+      "Generated_images native originals outside the repository remain intact.",
+      "Future browser captures, final workbook and later document revisions require a refreshed inventory before final publication."
+    ]
+  },
+  "summary": {
+    "files": 148,
+    "totalBytes": 47103252,
+    "recommendedKeepFiles": 124,
+    "recommendedKeepBytes": 43190597,
+    "recommendedOmitFiles": 24,
+    "recommendedOmitBytes": 3912655,
+    "selectedDrawings": 8,
+    "selectedMasters": 8,
+    "selectedExports": 8,
+    "exactDuplicateContentGroups": 1,
+    "maxFileBytes": 2558919,
+    "filesOver10MiB": []
+  },
+  "policies": [
+    "Retain all selected native masters, selected exact-RGBA exports, rejected native candidates, source images, source crops, selected provenance snapshots, prompt/refusal records and review evidence referenced by the delivered reports.",
+    "Do not delete any local file. keepInRepository=false recommends omission from the publication file set only.",
+    "Retain the four Hazbin review-size composites actually cited by the handoff and independent review. Other Hazbin preview/composite derivatives contain no unique source pixels or unique acceptance evidence.",
+    "Retain all six Helluva review composites because the handoff/review explicitly identifies them as inspected evidence.",
+    "Retain the two selected store snapshots and creator post snapshot; the two full-product catalogue caches can be omitted. This is confirmed by the Hazbin producer/reviewer.",
+    "Retain the rejected Arackniss V1 PNG and rejection reason. Its unselected WebP is a reproducible derivative and is not a separate delivered drawing.",
+    "Retain workbook preparation/validation scripts and cited baseline preview. One-off production helpers are provenance/reproducibility scripts and are not runtime assets.",
+    "No original, reference, rejected candidate, global register or runtime file was changed by this worker while preparing this recommendation.",
+    "Retain docs/standalone/production-v18/pr-history-through-v17.md as the verbatim historical PR V17 description archive (64,783 characters). It is required preservation evidence, not a temporary cache."
+  ],
+  "roleDefinitions": {
+    "selected_native_master": "Native imagegen PNG chosen for one of the eight delivered drawings.",
+    "selected_lossless_export": "Chosen WebP export; root publishes the corresponding runtime copy separately.",
+    "rejected_native_candidate": "Unselected imagegen output retained to preserve generation/review history.",
+    "reproducible_rejected_export": "Lossless derivative of a retained but unselected native candidate; omit publication duplication.",
+    "cited_visual_review_evidence": "Concrete preview/composite path explicitly cited by production or independent review.",
+    "reproducible_review_preview": "Redundant view derived from retained source/master; no unique proof. Producer confirms omission is safe.",
+    "superseded_full_catalogue_cache": "Broad fetched catalogue; selected product records and native source images retain the relevant evidence.",
+    "source_provenance_snapshot": "Retained download receipt, selected product snapshot, historical qualification/manifest or creator-post record.",
+    "source_reference_image": "Exact downloaded source or explicitly documented reference crop, including deferred/refused targets.",
+    "generation_prompt_evidence": "Original and correction prompts; retained even when no image was delivered.",
+    "reproducibility_or_acceptance_script": "Script used to assemble evidence, workbook or acceptance checks; not a game runtime change.",
+    "qualification_or_refusal_evidence": "Selection/deferment/refusal record; excluded targets are not retried.",
+    "acceptance_evidence": "Independent visual or technical acceptance report.",
+    "production_register_or_handoff": "Selected asset metadata, hashes, references and counted coverage.",
+    "workbook_preparation_or_validation": "Baseline workbook inventory, preparation or verification evidence.",
+    "v18_delivery_document": "Other V18 delivery documentation currently present.",
+    "historical_pr_description_archive": "Verbatim V17 PR description preserved as durable history before replacing the near-limit live description."
+  },
+  "selectedAssets": [
+    {
+      "id": "sloth-paw-glove-dispenser-s2",
+      "master": "production/v18/environment/masters/sloth-paw-glove-dispenser-s2.png",
+      "export": "production/v18/environment/exports/sloth-paw-glove-dispenser-s2.webp"
+    },
+    {
+      "id": "crimson-three-lobed-dining-chair-s2",
+      "master": "production/v18/environment/masters/crimson-three-lobed-dining-chair-s2.png",
+      "export": "production/v18/environment/exports/crimson-three-lobed-dining-chair-s2.webp"
+    },
+    {
+      "id": "crimson-winged-tail-wall-trophy-s2",
+      "master": "production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2-v2.png",
+      "export": "production/v18/environment/exports/crimson-winged-tail-wall-trophy-s2-v2.webp"
+    },
+    {
+      "id": "crimson-tooth-ring-wall-trophy-s2",
+      "master": "production/v18/environment/masters/crimson-tooth-ring-wall-trophy-s2-v2.png",
+      "export": "production/v18/environment/exports/crimson-tooth-ring-wall-trophy-s2-v2.webp"
+    },
+    {
+      "id": "hz_arackniss-creator-2025-seated",
+      "master": "production/v18/hazbin/masters/hz_arackniss-creator-2025-seated-v2.png",
+      "export": "production/v18/hazbin/exports/hz_arackniss-creator-2025-seated-v2.webp"
+    },
+    {
+      "id": "adam-maskless-pr07-portrait",
+      "master": "production/v18/hazbin/masters/adam-maskless-pr07-portrait.png",
+      "export": "production/v18/hazbin/exports/adam-maskless-pr07-portrait.webp"
+    },
+    {
+      "id": "hb_striker-poncho-western-energy-s2",
+      "master": "production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v2.png",
+      "export": "production/v18/helluva/exports/hb_striker-poncho-western-energy-s2.webp"
+    },
+    {
+      "id": "hb_moxxie-arranged-marriage-exes-and-oohs-s2",
+      "master": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png",
+      "export": "production/v18/helluva/exports/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp"
+    }
+  ],
+  "exactDuplicateGroups": [
+    {
+      "sha256": "0e67056ea2c0f349b67766d9f7d503fc9857bab3943ee936260c98767f27977f",
+      "bytesPerCopy": 453667,
+      "paths": [
+        "production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2.png",
+        "production/v18/environment/rejected/crimson-winged-tail-wall-trophy-s2-v1-geometry.png"
+      ],
+      "recommendation": "Keep both evidence paths: the historical independent review cites the unversioned master and the final register cites the rejected path. The bytes are identical and Git can store them as one content-addressed blob.",
+      "allRecommendedToKeep": true
+    }
+  ],
+  "largestFiles": [
+    {
+      "path": "production/v18/helluva/references/sharkrobot-oops-look-at-this-standee.png",
+      "bytes": 2558919,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/hazbin/references/adam-pr07-art-crop.png",
+      "bytes": 2236142,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png",
+      "bytes": 1663134,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v1.png",
+      "bytes": 1460573,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png",
+      "bytes": 1451133,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/helluva/references/sharkrobot-demon-stolas-drop.png",
+      "bytes": 1401399,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8555ht55-character-crop.png",
+      "bytes": 1137394,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/helluva/references/sharkrobot-western-energy-striker-keychain-native.png",
+      "bytes": 1131304,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/environment/masters/crimson-three-lobed-dining-chair-s2.png",
+      "bytes": 1081430,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    },
+    {
+      "path": "production/v18/environment/rejected/crimson-three-lobed-dining-chair-s2-v2-brighter.png",
+      "bytes": 1071958,
+      "keepInRepository": true,
+      "reason": "Evidence or native source/master; retain despite relative size. No file exceeds 10 MiB."
+    }
+  ],
+  "recommendedOmissions": [
+    {
+      "path": "production/v18/hazbin/exports/hz_arackniss-creator-2025-seated.webp",
+      "bytes": 481664,
+      "role": "reproducible_rejected_export"
+    },
+    {
+      "path": "production/v18/hazbin/qa/adam-maskless-pr07-portrait-dark.jpg",
+      "bytes": 192751,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/adam-maskless-pr07-portrait-light.jpg",
+      "bytes": 210411,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/adam-pr07-reference-review.jpg",
+      "bytes": 129668,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8555ht55-0-review.jpg",
+      "bytes": 135832,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8555ht55-1-review.jpg",
+      "bytes": 136384,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-0-review.jpg",
+      "bytes": 131982,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-1-review.jpg",
+      "bytes": 124144,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-2-review.jpg",
+      "bytes": 99803,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-3-review.jpg",
+      "bytes": 120543,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-4-review.jpg",
+      "bytes": 78501,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-0-review.jpg",
+      "bytes": 208796,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-1-review.jpg",
+      "bytes": 50535,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-2-review.jpg",
+      "bytes": 61638,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-3-review.jpg",
+      "bytes": 70406,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-4-review.jpg",
+      "bytes": 59143,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-5-review.jpg",
+      "bytes": 71979,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z863dhtg-0-review.jpg",
+      "bytes": 124076,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-dark.jpg",
+      "bytes": 166069,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-light.jpg",
+      "bytes": 200982,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-dark.jpg",
+      "bytes": 132067,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-light.jpg",
+      "bytes": 157647,
+      "role": "reproducible_review_preview"
+    },
+    {
+      "path": "production/v18/hazbin/references/blackballoon-hazbin-products.json",
+      "bytes": 340449,
+      "role": "superseded_full_catalogue_cache"
+    },
+    {
+      "path": "production/v18/hazbin/references/hazbinhotel.com-products.json",
+      "bytes": 427185,
+      "role": "superseded_full_catalogue_cache"
+    }
+  ],
+  "roles": {
+    "v18_delivery_document": {
+      "files": 2,
+      "bytes": 4900,
+      "keepInRepository": true
+    },
+    "reproducibility_or_acceptance_script": {
+      "files": 8,
+      "bytes": 152657,
+      "keepInRepository": true
+    },
+    "production_register_or_handoff": {
+      "files": 4,
+      "bytes": 294664,
+      "keepInRepository": true
+    },
+    "generation_prompt_evidence": {
+      "files": 9,
+      "bytes": 21153,
+      "keepInRepository": true
+    },
+    "acceptance_evidence": {
+      "files": 3,
+      "bytes": 57477,
+      "keepInRepository": true
+    },
+    "qualification_or_refusal_evidence": {
+      "files": 3,
+      "bytes": 24617,
+      "keepInRepository": true
+    },
+    "historical_pr_description_archive": {
+      "files": 1,
+      "bytes": 66437,
+      "keepInRepository": true
+    },
+    "workbook_preparation_or_validation": {
+      "files": 4,
+      "bytes": 246916,
+      "keepInRepository": true
+    },
+    "cited_visual_review_evidence": {
+      "files": 11,
+      "bytes": 5124770,
+      "keepInRepository": true
+    },
+    "selected_lossless_export": {
+      "files": 8,
+      "bytes": 4213062,
+      "keepInRepository": true
+    },
+    "selected_native_master": {
+      "files": 8,
+      "bytes": 7082455,
+      "keepInRepository": true
+    },
+    "rejected_native_candidate": {
+      "files": 7,
+      "bytes": 5963435,
+      "keepInRepository": true
+    },
+    "source_provenance_snapshot": {
+      "files": 7,
+      "bytes": 23226,
+      "keepInRepository": true
+    },
+    "source_reference_image": {
+      "files": 49,
+      "bytes": 19914828,
+      "keepInRepository": true
+    },
+    "reproducible_rejected_export": {
+      "files": 1,
+      "bytes": 481664,
+      "keepInRepository": false
+    },
+    "reproducible_review_preview": {
+      "files": 21,
+      "bytes": 2663357,
+      "keepInRepository": false
+    },
+    "superseded_full_catalogue_cache": {
+      "files": 2,
+      "bytes": 767634,
+      "keepInRepository": false
+    }
+  },
+  "files": [
+    {
+      "path": "docs/standalone/production-v18/README.md",
+      "bytes": 4221,
+      "sha256": "e4d7e2171673e669cce11b185ae659b465ee843c60a8f88a7f5f62eec907351f",
+      "role": "v18_delivery_document",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/assemble-v18.py",
+      "bytes": 22470,
+      "sha256": "1dc75ea0342cfbdaae5059252e2ebfe8b38390eafe96c1b2ecba2b14a545d6de",
+      "role": "reproducibility_or_acceptance_script",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/assembly-qa.json",
+      "bytes": 679,
+      "sha256": "1641a4ceb7c25ae27418a5d77a1f3217449d0296c7d07dfe0d2d4fcbeeabe587",
+      "role": "v18_delivery_document",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/audit-runtime-coverage.mjs",
+      "bytes": 12360,
+      "sha256": "6023de0f30c75ded5539e9ff91e47632ba3a43e102f46875c919cf8123e6a954",
+      "role": "reproducibility_or_acceptance_script",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/build-bible-v18.mjs",
+      "bytes": 40420,
+      "sha256": "befb6b23df7149a040f2d096109f1f997ead354d7ec009dbd9d22e802b85b5a1",
+      "role": "reproducibility_or_acceptance_script",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/check-browser.cjs",
+      "bytes": 21523,
+      "sha256": "05267efbabcd3d88dc78d040ef8033eed0e99bcbe4a00eb3cb775eda574de08c",
+      "role": "reproducibility_or_acceptance_script",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/delivery-register.json",
+      "bytes": 211399,
+      "sha256": "a187b26db93d5cea88e1353a68e1eebc8b26b2e7637922c13e725df86749d6a5",
+      "role": "production_register_or_handoff",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/environment-correction-prompts.json",
+      "bytes": 4165,
+      "sha256": "ed81da5e225eefcc6b2f99c3a172d34d37a63d8dc44f8d60e2513f81a26e6819",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/environment-generation-prompts.json",
+      "bytes": 4125,
+      "sha256": "a94bba803804d31fb66ea1af1739f59101b063c9d08f7b27dddb6d2a341a14e6",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/environment-handoff.json",
+      "bytes": 29539,
+      "sha256": "1cc6e668b0002bbc6c1e1b60534efccfebe0a628f0757f4e0f8c7fac95b00348",
+      "role": "production_register_or_handoff",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/environment-independent-review.json",
+      "bytes": 45507,
+      "sha256": "1d7bbce1dfe06f1c554dead3d456ffe3f5c85ad2a95cd9d9e544ea5ada546e12",
+      "role": "acceptance_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/environment-prompt-tooth-ring.json",
+      "bytes": 1865,
+      "sha256": "91a93a7cdf8355a94d30466adfa90a898c5e8e6637a0f07df98cf82843f4085e",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/environment-prompt-winged-tail.json",
+      "bytes": 1890,
+      "sha256": "14a18dd82cad0c389f5c57fc37ab71e583b999003925533883b86d3dba1ac7d0",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/hazbin-handoff.json",
+      "bytes": 32094,
+      "sha256": "117bbd17263f5cf2cf6d96ffc44ddbb1509653d0672e745cd86e9f84aedaccf5",
+      "role": "production_register_or_handoff",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/hazbin-refused-attempts.json",
+      "bytes": 11882,
+      "sha256": "25b3fd347265b0f864de8c3ac4a7135ef35266d2226ba47c37b27e04e56f411a",
+      "role": "qualification_or_refusal_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/hazbin-review-of-helluva.json",
+      "bytes": 6580,
+      "sha256": "f6449906094fd390ac3f013413e65ed8e3536cd3484b17620494251f5463a552",
+      "role": "acceptance_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/hazbin-source-qualification.json",
+      "bytes": 3991,
+      "sha256": "f59b453f4a5219f14ad1cd5382bec764ae4df28feb9056c0cffae8e8d0a69f8e",
+      "role": "qualification_or_refusal_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/helluva-handoff.json",
+      "bytes": 21632,
+      "sha256": "83b09ed528bbe059518723a881f42b1eba8669af3ef898392ad92b18ce93f183",
+      "role": "production_register_or_handoff",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/helluva-qualification.json",
+      "bytes": 8744,
+      "sha256": "62930026680b27b5abd833ff61945eb53837b2f49c150753e67bcc5c8b44b906",
+      "role": "qualification_or_refusal_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/helluva-review-of-hazbin.json",
+      "bytes": 5390,
+      "sha256": "ee0154f154885b8b2870e3c7f2528bbb6e2dc0cc36c5de28aa9c45172990eeb5",
+      "role": "acceptance_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/pr-history-through-v17.md",
+      "bytes": 66437,
+      "sha256": "40a472fefabf2f35ea5ce5e57a880a1003642524d59ebef6ef9295cf7b1572b7",
+      "role": "historical_pr_description_archive",
+      "keepInRepository": true,
+      "preservationNote": "Verbatim archive of the current V17 PR description (64,783 characters), preserved before replacement because the description is approaching the 65,000-character limit. Durable historical evidence; not a temporary working copy."
+    },
+    {
+      "path": "docs/standalone/production-v18/prepare-environment.py",
+      "bytes": 9283,
+      "sha256": "28c60810de76fec0ff386ae339b0f56a5a4572f6577be09ad5d6d383cbb43250",
+      "role": "reproducibility_or_acceptance_script",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-build.md",
+      "bytes": 8747,
+      "sha256": "f4f84fd5c6a8599429441789084f5fd3e025aa2cfdcde31503469d626146b7be",
+      "role": "workbook_preparation_or_validation",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-coverage-inventory.json",
+      "bytes": 228292,
+      "sha256": "aa872e5f2ec892073c55964df45204a978c410f32d5247e29b42922fc0a61321",
+      "role": "workbook_preparation_or_validation",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-coverage-inventory.md",
+      "bytes": 7069,
+      "sha256": "6000e4b8feb9ec55a7a6500c9b18b6d2c5b65ab0c7c77b79b52327fa55ff7bd3",
+      "role": "workbook_preparation_or_validation",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-inventory.mjs",
+      "bytes": 18996,
+      "sha256": "da064eed89f8cb095157542b6a2a5317c5d757e79482507db1f90c6e582f965f",
+      "role": "reproducibility_or_acceptance_script",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-ooxml-check.py",
+      "bytes": 8911,
+      "sha256": "9a160f79929750395cc7b83037cd93bd45e61e640e239586b842214660fca3d5",
+      "role": "reproducibility_or_acceptance_script",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-preparation.json",
+      "bytes": 2808,
+      "sha256": "cb7f83433d86151a8d182cb6b59058507c5beeaee9307f42ec2f5e46f7517a79",
+      "role": "workbook_preparation_or_validation",
+      "keepInRepository": true
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-previews/baseline-production-v17.png",
+      "bytes": 206993,
+      "sha256": "4dc94a016fa2df01ec0303edc089639a824f52fd3e08b04f9a63969d05e4ba9e",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/exports/crimson-three-lobed-dining-chair-s2.webp",
+      "bytes": 649918,
+      "sha256": "45e1c108c0181c4d2897c8454fe98e46e8713c439068d895eae380d3d3c39240",
+      "role": "selected_lossless_export",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/exports/crimson-tooth-ring-wall-trophy-s2-v2.webp",
+      "bytes": 436796,
+      "sha256": "72fab7a7b0196d8a55b3ea44b9256b45d40d340cbaebf04fe7f0303870574f06",
+      "role": "selected_lossless_export",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/exports/crimson-winged-tail-wall-trophy-s2-v2.webp",
+      "bytes": 271866,
+      "sha256": "3efbd9c8918fc4d15f68a5b8f5063611829fad90d01527c07d42e504ab01c71d",
+      "role": "selected_lossless_export",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/exports/sloth-paw-glove-dispenser-s2.webp",
+      "bytes": 470478,
+      "sha256": "ac3af7b03232a19799e0c40f958707dd96bb2576c4b41029a0cf97504b9d8001",
+      "role": "selected_lossless_export",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/masters/crimson-three-lobed-dining-chair-s2.png",
+      "bytes": 1081430,
+      "sha256": "48d661b69769a82df4bc5d02c28129032241a5f81a371e17eda21eed3da48727",
+      "role": "selected_native_master",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/masters/crimson-tooth-ring-wall-trophy-s2-v2.png",
+      "bytes": 797094,
+      "sha256": "fc0ac30599644ecc4bc936d1a47f9ddde4421af03cc9e15863cc297b32833fbf",
+      "role": "selected_native_master",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2-v2.png",
+      "bytes": 553615,
+      "sha256": "dbe6fc045f3872dcd74afc18cd654d9800185db84d279dd45f70bb18306fdbd1",
+      "role": "selected_native_master",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2.png",
+      "bytes": 453667,
+      "sha256": "0e67056ea2c0f349b67766d9f7d503fc9857bab3943ee936260c98767f27977f",
+      "role": "rejected_native_candidate",
+      "keepInRepository": true,
+      "duplicateContentGroup": "0e67056ea2c0f349b67766d9f7d503fc9857bab3943ee936260c98767f27977f"
+    },
+    {
+      "path": "production/v18/environment/masters/sloth-paw-glove-dispenser-s2.png",
+      "bytes": 822041,
+      "sha256": "1126ec68ebf4258c101270789d0ae1267db5c9fb71a73a1e2a1606f4b0646f1c",
+      "role": "selected_native_master",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/additional-crimson-sources-download.json",
+      "bytes": 1143,
+      "sha256": "bef2706e39c4533e2789b5791cd11df3451cc8f19b3116cc9be3c7eb67cd6c3c",
+      "role": "source_provenance_snapshot",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/additional-sources-download.json",
+      "bytes": 1107,
+      "sha256": "23c54c798c2433f2979cc81e0c47c8cccc63be75499cf7ecfdd04a6d4fb3efa4",
+      "role": "source_provenance_snapshot",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/crimson-tooth-ring-source-native.png",
+      "bytes": 87791,
+      "sha256": "2819fc2edbd4cde2397fdaf522a47c13ab483140835b3bfeb45d9cdf7f210f91",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/crimson-winged-tail-source-native.png",
+      "bytes": 63564,
+      "sha256": "ce1f1419bdecb701c31808bb125d8f9bc397fca42c8b5defc6a80614908a8dd1",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-crimson-200.jpg",
+      "bytes": 270201,
+      "sha256": "90bcb1b4c17b9a3da12133c054b49dccfabe91ab2eb2ab90b11410a81b4935f1",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-crimson-201.jpg",
+      "bytes": 329258,
+      "sha256": "14735b5b3f5e045a7a297bca875bd3f554b806fcc27096e2162af182e1099f37",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-crimson-205.jpg",
+      "bytes": 441051,
+      "sha256": "3de40749d83fe1155d052f6cde922af2773da5074c714048b34b29454b8c9fbc",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-crimson-206.jpg",
+      "bytes": 344285,
+      "sha256": "dd6925123a7647e718fac4c07d25def047abbd1c901b19e9c6c49ba11c8c5e9e",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-crimson-207.jpg",
+      "bytes": 165980,
+      "sha256": "5ba655a9e9531fd0db07685bb942c4b1e76d91dff8b0801bd02f725416dbddf9",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-crimson-208-269.jpg",
+      "bytes": 194417,
+      "sha256": "73ad1c48da1fc7c774a1858c7c5ba93316d40cf79c6a992343c66b5296f839bd",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-crimson-210-214-216.jpg",
+      "bytes": 353000,
+      "sha256": "9ef158230af418f2acfb5435ece4bfe4ae30b8d72d192f9cda6924146da684d4",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-sloth-2.jpeg",
+      "bytes": 374755,
+      "sha256": "df693cd0b3e24f4f2067d4c55dd06b121caf07bad90ceabe0bf0a23c2d3e7eac",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-sloth-3.jpeg",
+      "bytes": 242279,
+      "sha256": "d8ba7e1d00a6e0447549096b43a6ba7482bfe784a8fa410ad32ae63dbda69ca0",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-sloth-4.jpeg",
+      "bytes": 149914,
+      "sha256": "c3a0803dbdb20f67c7ee534b4e173f0654f6ee63980e7434cbbf47d6fb5c217a",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/references/jasper-sloth-5.jpeg",
+      "bytes": 248409,
+      "sha256": "1b2c71fc1af0d0af66d674d1352037f4567f99a1950a2879cf547ae7a91a9575",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/rejected/crimson-three-lobed-dining-chair-s2-v2-brighter.png",
+      "bytes": 1071958,
+      "sha256": "0d2c854733bd1335281f29420d6d7f4987f1504edd044fb3e78e8fc0bd12e8c9",
+      "role": "rejected_native_candidate",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/rejected/crimson-tooth-ring-wall-trophy-s2-v1-geometry.png",
+      "bytes": 803065,
+      "sha256": "638baac583719224fde2dceb983a75e101972da5b8ab53c70d7492dce7238ad1",
+      "role": "rejected_native_candidate",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/environment/rejected/crimson-winged-tail-wall-trophy-s2-v1-geometry.png",
+      "bytes": 453667,
+      "sha256": "0e67056ea2c0f349b67766d9f7d503fc9857bab3943ee936260c98767f27977f",
+      "role": "rejected_native_candidate",
+      "keepInRepository": true,
+      "duplicateContentGroup": "0e67056ea2c0f349b67766d9f7d503fc9857bab3943ee936260c98767f27977f"
+    },
+    {
+      "path": "production/v18/hazbin/adam-maskless-prompt.txt",
+      "bytes": 1872,
+      "sha256": "c1811cf6ae9b045a9a87099fc5b5391216e1bcaf993e06b3c3ef4ad68e35f0cd",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/alastor-merch-prompt.txt",
+      "bytes": 2024,
+      "sha256": "ca8f9c1bf372573a1bf3cc7631bf4349689e79980b48faf237807e65a5b0e785",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/arackniss-margin-prompt.txt",
+      "bytes": 1251,
+      "sha256": "d37caf0425073d2e716c5f3077f348934bacc811865b79b2e1b99c55ec5077ee",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/arackniss-prompt.txt",
+      "bytes": 1833,
+      "sha256": "f99418e6a4d81d491c857fbf19879e8e77ded0d14d363b8de0de19bc6b8b475c",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/build-handoff.py",
+      "bytes": 18694,
+      "sha256": "db0ae988a489e72c03c40d77e5a42ee6b570b52eef54663e50dad1f43132cae9",
+      "role": "reproducibility_or_acceptance_script",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/exports/adam-maskless-pr07-portrait.webp",
+      "bytes": 510202,
+      "sha256": "068e83cfcec91c4907949b3b4f03a9f66ae8d982a46a888b22e8eed641a39535",
+      "role": "selected_lossless_export",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/exports/hz_arackniss-creator-2025-seated-v2.webp",
+      "bytes": 347250,
+      "sha256": "a6115e77c3797f0ae84857f25fdb128f0f784efbf8697948cb0f7b99c0f9ad64",
+      "role": "selected_lossless_export",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/exports/hz_arackniss-creator-2025-seated.webp",
+      "bytes": 481664,
+      "sha256": "cae526f2297e5855d7a4416e0ffc4ad059f5d7d9d685afdb3f1d1f35da203637",
+      "role": "reproducible_rejected_export",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/lucifer-merch-prompt.txt",
+      "bytes": 2128,
+      "sha256": "022decf44afa79c43ffa52c1aea909cda17f7d11c01adff8dad59110d1800ffb",
+      "role": "generation_prompt_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/masters/adam-maskless-pr07-portrait.png",
+      "bytes": 860493,
+      "sha256": "fafa59dff6835768e01ceaafa056188c60803069684a9f2a6e349442fee217a7",
+      "role": "selected_native_master",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/masters/hz_arackniss-creator-2025-seated-v2.png",
+      "bytes": 579530,
+      "sha256": "428e939b6969c4d024459ea07ca429311ecb672a81f58e7d91be1d25995def8a",
+      "role": "selected_native_master",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/masters/hz_arackniss-creator-2025-seated.png",
+      "bytes": 789888,
+      "sha256": "09b8c3e9c74d9f375c8df1646f86f6e688e90628a8d4c218fd654b1472cf5a5a",
+      "role": "rejected_native_candidate",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/qa/adam-maskless-pr07-portrait-dark-review.jpg",
+      "bytes": 85076,
+      "sha256": "e9ac3de7866b2402a6a3dcf7949eb62ad292bc4cbbc66c536a64372a8895d7eb",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/qa/adam-maskless-pr07-portrait-dark.jpg",
+      "bytes": 192751,
+      "sha256": "c147fc66282f9d34c1f70e9d9c1e7bcf50d0f7d65a743e36d4164975cd65971f",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/adam-maskless-pr07-portrait-light-review.jpg",
+      "bytes": 94525,
+      "sha256": "a46c46b5fd6225f2a7f913db490656a5265acfa3b717b426fca0da1bf3660dca",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/qa/adam-maskless-pr07-portrait-light.jpg",
+      "bytes": 210411,
+      "sha256": "dcd1425389a62ba5747966aeb067bcabff968b7b6ae81a9ba6105cd053362a26",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/adam-pr07-reference-review.jpg",
+      "bytes": 129668,
+      "sha256": "94e1ddccaba17068f6d0aeea936f802d1a8c019f6e4db2b132a0de2d18e0ea54",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8555ht55-0-review.jpg",
+      "bytes": 135832,
+      "sha256": "bf2dc382a24e7f45b54aa28490d03ad65e6ecd5e049f0a944385f9573e9ce042",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8555ht55-1-review.jpg",
+      "bytes": 136384,
+      "sha256": "8d3b415a6caaa54b495df7c18cd5057842b8e9fdb9a5682a610bb8b97430959f",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-0-review.jpg",
+      "bytes": 131982,
+      "sha256": "3e5bae31fe35062a9ba032bd70afc145b1ef0aed0c2a4c825f73fce63d3fce00",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-1-review.jpg",
+      "bytes": 124144,
+      "sha256": "5f283a48ccb571caf6443b5906c107774da8c5c98859ca4d1db2b1f2f56723b4",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-2-review.jpg",
+      "bytes": 99803,
+      "sha256": "53096aa08b5284acdb4a5a637e17b019dec8087b1ef8edfe08539a21e7a1dc6a",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-3-review.jpg",
+      "bytes": 120543,
+      "sha256": "116fa684e2a9eae819ce7116594355378eaa291f682b977800336c2af91a6a75",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8558ht-4-review.jpg",
+      "bytes": 78501,
+      "sha256": "ed5856cb35e91e0e599b975293266a4ff5fd115e50e02c30ed5374e2e7815d22",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-0-review.jpg",
+      "bytes": 208796,
+      "sha256": "e5168ee98de8254c64c8270184a3c71f52dfbae7753fbf3e4df8a46bc6a56498",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-1-review.jpg",
+      "bytes": 50535,
+      "sha256": "45df2d179a4e0b24cdfd47d606091307ebdeae6f7c2fb657811581fc479a639c",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-2-review.jpg",
+      "bytes": 61638,
+      "sha256": "46b1d8ace61656dbe8ce29b6fb14a324a27f082e3399a60fe86e1deed93da370",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-3-review.jpg",
+      "bytes": 70406,
+      "sha256": "2e3b1804f39fe34d0fa3afd99c19c1db0ae133a80bc57b397e28089fbde1d00f",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-4-review.jpg",
+      "bytes": 59143,
+      "sha256": "c1afb38e921b404bdfdc713a93406431abbc8dfcb0547d7d2781874e1c74f6b5",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z8560ht-5-review.jpg",
+      "bytes": 71979,
+      "sha256": "f8ee4bf2d01a6f890fae3ef19e731c093ab40cdb1a9e4b4005463ebda2abcd0d",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/bbm-z863dhtg-0-review.jpg",
+      "bytes": 124076,
+      "sha256": "730d32061db50b9d0ef91ba6680151f08c805e8c2ed3af397a5aeaac34a2ee46",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-dark.jpg",
+      "bytes": 166069,
+      "sha256": "c2a10b6dc6be97ba3dc40b39cfab488cdccfd0e128efb3084cc9afb828fcabc1",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-light.jpg",
+      "bytes": 200982,
+      "sha256": "ca62869a0182015a57d35a46454c16c2d162463602d1710e2f6b4990f9e628dd",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-dark-review.jpg",
+      "bytes": 79532,
+      "sha256": "2b71810e1fea43595b18b80f173c8c170e7d2dce183ad0945262df32eee975f4",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-dark.jpg",
+      "bytes": 132067,
+      "sha256": "3b1f79cfd315585aa9fd83163e19648a3435536da84fb4087fbef926c3b4641c",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-light-review.jpg",
+      "bytes": 96738,
+      "sha256": "44b07b5820eacc6fc1f1a9a88b402211d5499b2ed2564a5775aaf936d4c98117",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-light.jpg",
+      "bytes": 157647,
+      "sha256": "4a5f3f03df08fb1f835be398dd44eb6325b4b57aaefbfc61a6c8040e847e53cc",
+      "role": "reproducible_review_preview",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/references/3lpqsod6yi224.jpg",
+      "bytes": 57874,
+      "sha256": "4eaa6c42781f5560485323bb5284fed96f1b7c3e69481d8a771bb0342a362445",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/3lpqsod6yi224.json",
+      "bytes": 3002,
+      "sha256": "3269d605805aa974348062b958a817b9c84ebb1f7fab136e1d0659edc65a0cab",
+      "role": "source_provenance_snapshot",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/adam-pr07-art-crop.png",
+      "bytes": 2236142,
+      "sha256": "424646e30a054210ab654639834c30d4b095b92d0d46269b4366396f985351f0",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8555ht55-0.jpg",
+      "bytes": 235400,
+      "sha256": "5a7dbf314c94c9e10f1d533985966d542930a63e245382da224f4f2b4bd83c6f",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8555ht55-1.jpg",
+      "bytes": 249077,
+      "sha256": "9f995196fd975d6f1361a2fcf4c6e1f41f0eeb6cc2c307c3795e0fc9df09ac57",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8555ht55-character-crop.png",
+      "bytes": 1137394,
+      "sha256": "612dc37881f2f6619927fa488bf2ae8b496a2408383bbec571e48b2fa4dafe33",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8558ht-0.jpg",
+      "bytes": 307607,
+      "sha256": "8423a030e92c6ac0d414416df777a327e481479e89957896018e36df6c7eefa6",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8558ht-1.jpg",
+      "bytes": 292008,
+      "sha256": "42e37688b654851bd8d253c547af9804c0f11ce30b4db466b3d8bbbb3dc8ea1e",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8558ht-2.jpg",
+      "bytes": 237351,
+      "sha256": "6d26257be66bff89258a2305202ddcfc0c5bfe29fe2696deb3dbd5910f41c7a8",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8558ht-3.jpg",
+      "bytes": 285720,
+      "sha256": "cc3e2f8cd1b27108024c938c19c81d491102b2092fca1af2512cad757bb17260",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8558ht-4.jpg",
+      "bytes": 168313,
+      "sha256": "e69375268024760dee1235a36e6117ac87420957f8bb9987bd2dd7d93a2989ed",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8560ht-0.jpg",
+      "bytes": 491930,
+      "sha256": "a671248295741cf06a409e7a179efb83e3d5945d9c145ed3e7e02ff606f026b0",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8560ht-1.jpg",
+      "bytes": 94034,
+      "sha256": "40bffda8972e4b859a867e0fdbb4a900b1987a6d8a81edee101e73376bbfc22d",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8560ht-2.jpg",
+      "bytes": 121778,
+      "sha256": "7829599fdc9a55a0484ec7f003d71a7bc20630649c80517314200dccf80de380",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8560ht-3.jpg",
+      "bytes": 140887,
+      "sha256": "a8b4c912b0f5bdef495c646471b60351d1b53c0b7d9b7748d7ff46ce0f3e4466",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8560ht-4.jpg",
+      "bytes": 116738,
+      "sha256": "34dfda981eccd203b6a21b7754f02da3bef016e48c1d11c87a95f5398c051cb1",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z8560ht-5.jpg",
+      "bytes": 138214,
+      "sha256": "2a227665f037c1917ddb8e45bd92534445145096f7cbe1be6801f19d82fc7a6b",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z863dhtg-0.jpg",
+      "bytes": 251629,
+      "sha256": "e4684798c077ee15f8bb5723d8de52a914e5657407306e2251192c7fb0c8ab36",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/bbm-z863dhtg-character-crop.png",
+      "bytes": 980937,
+      "sha256": "d9085cf01b789ed87115cbfb0706ee4c89b7be441526b23f84310735a0aa1999",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/blackballoon-hazbin-products.json",
+      "bytes": 340449,
+      "sha256": "4b70ac161a7de93fa35b0bf78efad271da56fab7f234a3ee4ccf30475c926f70",
+      "role": "superseded_full_catalogue_cache",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/references/blackballoon-selected.json",
+      "bytes": 4195,
+      "sha256": "227d49bc83e2ed1b1ced2a29d9beebfe4cd235ac8fc226bacf4df938939cf044",
+      "role": "source_provenance_snapshot",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/hazbin-hotel-trading-cards-adam-maskless-promo.jpg",
+      "bytes": 498800,
+      "sha256": "c58844991512756c9b75356289a06179402942daba66acf83ecf3a2cb0bf8cc7",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/hazbin-hotel-trading-cards-demon-alastor-promo.jpg",
+      "bytes": 355454,
+      "sha256": "daf8a978daaddc9783b3ffd770b2f4f5d43a83b6e3ff3c43a019725bde1b7e98",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/hazbinhotel.com-products.json",
+      "bytes": 427185,
+      "sha256": "4e30b5a58c231a491b39f3d0d8a325a4d43ff4a95f10ed5216ccc043a7a4ce5c",
+      "role": "superseded_full_catalogue_cache",
+      "keepInRepository": false
+    },
+    {
+      "path": "production/v18/hazbin/references/official-store-selected.json",
+      "bytes": 2315,
+      "sha256": "2990c8e504a650ed8e6256a83dee39163621c25402b8ea89523942af2dbf118e",
+      "role": "source_provenance_snapshot",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/v10-charlie-lucifer-six-wings-s1-295s.png",
+      "bytes": 88938,
+      "sha256": "6109ca046855b49c4609bf0bc98411eacd4aa970efe9dbd4c84907c35fc9cc7e",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/v10-lucifer-six-wings-flight-s1-265s.png",
+      "bytes": 52149,
+      "sha256": "769685c03dd62c2c013919a92bf46f784729afa4112aee2f94f6280661f31ace",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/v10-lucifer-six-wings-s1-260s.png",
+      "bytes": 106074,
+      "sha256": "4e8c3658694228808a952c488df3c02727add5e507c9cbcb3f196439861b37ab",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/v10-lucifer-storyboard-manifest.json",
+      "bytes": 6222,
+      "sha256": "edc868edde74abe9907a0c62d32f094ba498c34c83bf7d559b33ba2f6b464176",
+      "role": "source_provenance_snapshot",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/v10-qualification.json",
+      "bytes": 5242,
+      "sha256": "bee780d67e7b9f5c45d374903d96826380b7fd566fb2149f2561b23ecbbe7fc9",
+      "role": "source_provenance_snapshot",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/v10-vaggie-battle-s1-100s.png",
+      "bytes": 90236,
+      "sha256": "de66244509200c883981763fea815882de8d68e2a9c50ed0092bcc7e52ba94fd",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/v10-vaggie-battle-s1-150s.png",
+      "bytes": 77379,
+      "sha256": "4cf45bac77bb038c4b510157991e87b877f13f0f70768ae3925c5b77b0642fe9",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/hazbin/references/vaggie-pin.jpg",
+      "bytes": 487236,
+      "sha256": "3d6ae766d8449e57f0e2895bbf59574d62603ca14efed6d363b80321693598d6",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/exports/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp",
+      "bytes": 918114,
+      "sha256": "e08f6be35e3d78fbeaa505c7f4216c60275be3dd660294653c9f4dee658c0a64",
+      "role": "selected_lossless_export",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/exports/hb_striker-poncho-western-energy-s2.webp",
+      "bytes": 608438,
+      "sha256": "805c23f944eb4017af5ebcb3be9d55e760c8ff4bb01b6b92622b930c407854d4",
+      "role": "selected_lossless_export",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v1.png",
+      "bytes": 1460573,
+      "sha256": "f2428e5d20bec9e3787dd57acd1a6ceb1ee65bf6b452e1681a061e2a18d1153f",
+      "role": "rejected_native_candidate",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png",
+      "bytes": 1451133,
+      "sha256": "53699291182d9b5b5a8c96c8a39848600ad63eb1520a1a0b1f8b4ce84bb9a3c7",
+      "role": "selected_native_master",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v1.png",
+      "bytes": 930617,
+      "sha256": "8d1c29c7c896ce64c80b452282778a13dd00c1a37fdd020117019e2fe9658027",
+      "role": "rejected_native_candidate",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v2.png",
+      "bytes": 937119,
+      "sha256": "5a0ac80d8073353662d385c70da28aaf61411d69fa4e57bb56d44ce7101e2140",
+      "role": "selected_native_master",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m11.jpg",
+      "bytes": 68129,
+      "sha256": "2cddda19295c6b314ea8ea803c53b73e909b350fa27b08f31e796544ed4de5c3",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m12.jpg",
+      "bytes": 62287,
+      "sha256": "c6b0aef447f359a6d9640e4bd59a32d206181a51ae05ef2d4e94c620ecbcbb14",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m13.jpg",
+      "bytes": 84963,
+      "sha256": "278a1cd9bbf5b7243ff882f74c2da81156315e982782304d51b44eaace07fc6e",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m14.jpg",
+      "bytes": 78109,
+      "sha256": "712313b71f39899425da20dd59b611d2459035908d84fc7a1c1e5ecbd925b283",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m15.jpg",
+      "bytes": 88525,
+      "sha256": "0d67bb7f1780e095eba00fef1f3971aa35d1e150b9c3e90c7bab518e07200254",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/sharkrobot-demon-stolas-drop.png",
+      "bytes": 1401399,
+      "sha256": "b157560acb403bae3e2bc31abd274cadeb287f34ac8a52736a443d464fe36b32",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/sharkrobot-oops-look-at-this-standee.png",
+      "bytes": 2558919,
+      "sha256": "899e60e17b725eba91641a7a084f75ccb3c18062ba672068d1282f0079b53fac",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png",
+      "bytes": 1663134,
+      "sha256": "c76de62e0c2f15516abe43672fdf72fc07ea8c15bbafbc2d0eab47774a0e9b63",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/sharkrobot-western-energy-striker-keychain-native.png",
+      "bytes": 1131304,
+      "sha256": "fb3c6af17e72397c3a91401213452803ae7b90177888f6a9899dff12335bf1a7",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/references/sharkrobot-western-energy-striker-keychain.png",
+      "bytes": 213856,
+      "sha256": "7bfa5b03e5c812be921175c3536b7eab636cbe21b7ff38f4f377c15cb7b0365d",
+      "role": "source_reference_image",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/review/moxxie-v1-dark.png",
+      "bytes": 769601,
+      "sha256": "d702782f4690b37f2ef5162a152700cb992970fc513b0088c73dba45534e97b6",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/review/moxxie-v1-light.png",
+      "bytes": 791864,
+      "sha256": "c3bc121ca0b7e82064f1e4d26febfd14f19eefcf2bf32c16490910bd03e2597e",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/review/moxxie-v2-dark.png",
+      "bytes": 773640,
+      "sha256": "bb6465a92840bc85af097ebdc3d01b5d96713adcf4ba6b4efa68c2f92b13d403",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/review/moxxie-v2-light.png",
+      "bytes": 793236,
+      "sha256": "6aae8d2f2f15ee03bb574a5027e5252cf2b33d6a47a3abcce3e0f25a474bbb19",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/review/striker-v2-dark.png",
+      "bytes": 682929,
+      "sha256": "6d1ae0f4bad340a7af8671a49d92690c20af3dbdf39d8288d4c1af0469172fc8",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    },
+    {
+      "path": "production/v18/helluva/review/striker-v2-light.png",
+      "bytes": 750636,
+      "sha256": "5ef65d6424eccacc901b16e2b4290e6db2a83dea39c5ca0d36800d3b502f7d84",
+      "role": "cited_visual_review_evidence",
+      "keepInRepository": true
+    }
+  ]
+}

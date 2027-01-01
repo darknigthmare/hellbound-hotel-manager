@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "batchId": "static-v18-helluva-2026-11-27",
+  "baselineCommit": "2e85507976a3448e0e881f6eaa7678f7015705f7",
+  "status": "asset_review_complete_pending_root_integration",
+  "counts": {
+    "selectedDrawings": 2,
+    "generationCalls": 4,
+    "generatedCandidates": 4,
+    "rejectedGeneratedCandidates": 2,
+    "generatorRefused": 0,
+    "newIdentities": 0,
+    "newStandaloneBases": 0,
+    "newStaticWearableCostumes": 2,
+    "newAnimationCycles": 0,
+    "newCombatKits": 0
+  },
+  "assets": [
+    {
+      "id": "hb_striker-poncho-western-energy-s2",
+      "sourceIdentityId": "hb_striker",
+      "name": "Striker · poncho, Western Energy",
+      "kind": "costume",
+      "category": "costume",
+      "frameCoverage": "full_body",
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "continuity": "season_2",
+      "spoilerScope": "season_2",
+      "runtimeStatus": "pending_integration",
+      "gameplayEligibility": "wearable",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newCombatKit": false,
+      "relatedPlanVariantId": "VAR-028",
+      "planCoverageLimit": "One static costume depiction; does not complete weapon sets, ammunition rules, action poses, mounted form or animation requirements.",
+      "master": "production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v2.png",
+      "export": "production/v18/helluva/exports/hb_striker-poncho-western-energy-s2.webp",
+      "width": 1254,
+      "height": 1254,
+      "masterSha256": "5a0ac80d8073353662d385c70da28aaf61411d69fa4e57bb56d44ce7101e2140",
+      "exportSha256": "805c23f944eb4017af5ebcb3be9d55e760c8ff4bb01b6b92622b930c407854d4",
+      "references": [
+        {
+          "type": "official_merchandise",
+          "url": "https://sharkrobot.com/products/western-energy-striker-acrylic-keychain",
+          "title": "Western Energy - Striker Acrylic Keychain",
+          "publisher": "Shark Robot / Spindlehorse",
+          "creditedArtist": "Calis",
+          "imageUrl": "https://sharkrobot.com/cdn/shop/files/WesternEnergy-StrikerAcrylicKeychain.png?v=1757015164",
+          "path": "production/v18/helluva/references/sharkrobot-western-energy-striker-keychain-native.png",
+          "sha256": "fb3c6af17e72397c3a91401213452803ae7b90177888f6a9899dff12335bf1a7",
+          "dimensions": [
+            1500,
+            1500
+          ],
+          "retrieval": "Ordinary urllib.request.urlopen public URL observed in product HTML; HTTP 200. No special headers, credentials, escalation or alternate proxy.",
+          "inspection": "Actually opened with view_image. Full compact character visible, hat and horns, face, scarf, poncho with angular brown trim and fringe, exposed left arm, glove, lasso, two boots and single looping tail; black bands and red triangular spikes visible on tail at image right."
+        }
+      ],
+      "duplicateCheck": {
+        "galleryCatalogue": "art/infernal-versus/production/reserve-assets.json",
+        "plan": "docs/standalone/extension-plan.json",
+        "noMatchingCostumeEntry": true,
+        "existingBaseInspected": [
+          "/workspace/scratch/3ca8c3f75b61/verified-build-v17/dist-combat/assets/sprites/individual/hb_striker-ready.webp",
+          "/workspace/scratch/3ca8c3f75b61/verified-build-v17/dist-combat/assets/sprites/helluva/portraits/hb_striker.png"
+        ],
+        "finding": "Existing base depicts beige jacket and black vest. Poncho silhouette is a distinct costume, not another identity."
+      },
+      "visualReview": {
+        "status": "passed_asset_review",
+        "inspected": [
+          "generated V1",
+          "generated V2",
+          "production/v18/helluva/review/striker-v2-light.png",
+          "production/v18/helluva/review/striker-v2-dark.png"
+        ],
+        "findings": [
+          "V2 restores the missing banded, red-spiked tail section from V1.",
+          "Hat and horn tips, both boots, tail tip/loop and dangling lasso remain fully visible.",
+          "No visible unwanted backdrop, solid cutoff, white border or colored halo on light and dark alpha composites.",
+          "Native margins above the horn and below boot tips are narrower than requested; the solid contour is intact.",
+          "No newly exposed anatomy under the poncho; occluded arm and torso remain occluded."
+        ],
+        "fidelityOneToOneCertified": false,
+        "limitations": [
+          "Redrawn illustration, not a certified 1:1 replica.",
+          "Compact proportions follow the official merchandise artwork, not a production model sheet.",
+          "Face proportions, horn angles, line thickness, fringe and small costume details may differ from reference.",
+          "Browser/runtime acceptance remains pending root integration."
+        ]
+      },
+      "technicalReview": {
+        "nativePngPreserved": true,
+        "creativePixelProcessingOutsideImagegen": false,
+        "webpLossless": true,
+        "rgbaExact": true,
+        "rgbaComparison": "All decoded RGBA bytes compared, including RGB values where alpha is zero.",
+        "nativeAlphaExtrema": [
+          0,
+          255
+        ],
+        "alphaZeroPixels": 1045811,
+        "alphaPartialPixels": 522570,
+        "alphaOpaquePixels": 4135,
+        "nativeAlphaAtCanvasEdgeMax": 1,
+        "alphaNormalization": false,
+        "reviewCompositesOnly": true
+      },
+      "attempts": [
+        {
+          "version": 1,
+          "status": "rejected_visual_candidate",
+          "master": "production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v1.png",
+          "sha256": "8d1c29c7c896ce64c80b452282778a13dd00c1a37fdd020117019e2fe9658027",
+          "prompt": "Create one transparent-background standalone full-body 2D character asset of Striker in the Western Energy black poncho outfit from Helluva Boss, strictly using the attached official Calis/Shark Robot artwork as the visual reference. This is a faithful redrawing of the visible character illustration, not a photograph of merchandise. Preserve the attached illustration's compact proportions, tilted three-quarter pose, pointed long muzzle, pale swept cheek hair, yellow slit-pupil visible eye, clenched pointed teeth, thin wheat stem in the mouth, very broad black pointed cowboy hat with the exact striped black-and-cream horn arrangement, red tied neckerchief, charcoal black poncho with muted brown angular trim and individual hanging fringe pieces, exposed pale warm arm at image left, black cuff and black glove with red fingertips, the visible pale-blue-gray lasso coil and its dangling knot, narrow dark boots with red pointed toes and red upper chevrons, and the single long slender pale tail looping around the lower figure and rising at image left with its dark banded pointed tip. Keep the entire character, both complete boot tips, every hat/horn tip, entire tail and complete dangling lasso inside the frame, with generous clear transparent margin. Keep the same asymmetry and all occlusions from the reference: do not reveal hidden anatomy beneath the poncho, add extra hands, lengthen the legs, invent clothes or add weapons. Clean flat cel colors with crisp dark outlines, no realistic texture or product reflections. Remove only the merchandise presentation: no metal chain/clasp, no acrylic border, no holes, no white sticker outline, no physical shadow, no background, no scenery, no text, no watermark. Native transparent alpha throughout the exterior and openings. A single isolated subject, suitable for display with object-fit contain. Match the attached character as closely as possible while retaining all visible costume details.",
+          "reason": "Bands and red spikes omitted on visible right-hand tail section.",
+          "generatorRefused": false
+        },
+        {
+          "version": 2,
+          "status": "selected",
+          "master": "production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v2.png",
+          "prompt": "Edit the FIRST image (the standalone transparent Striker in a black poncho), using the SECOND image only as the official costume/detail reference. Correct one concrete omitted feature: on the short visible section of the SINGLE tail at image right, where it emerges from behind the poncho beside the right boot and bends downward into the large lower loop, restore the reference's alternating black bands and pale warm bands and the row of small red triangular spikes along its OUTER edge. The official second image clearly shows this dark banded spiked segment directly below the right edge of the poncho; do not make a second tail and do not move the existing long tail loop or the pointed tip at image left. Preserve everything else: face, yellow eye, cheek hair, wheat stem, striped horns, broad black hat, red scarf, poncho shape and muted brown zigzag trim/fringes, left exposed arm and glove, the whole pale blue-gray lasso and its dangling knot, the two dark boots and red points, and compact proportions/pose. Do not add hidden anatomy under the poncho. Keep a clean flat 2D cel illustration without product texture. Preserve native transparent background, including the spaces inside the tail and lasso. Ensure all existing contour tips remain complete and add a little transparent breathing room around the outermost hat/horn and boot tips. No acrylic backing, no metal clasp, no white outline or halo, no cast shadow, no background and no text. Single subject only.",
+          "change": "Imagegen-only correction of specific missing tail details.",
+          "generatorRefused": false
+        }
+      ],
+      "variantId": "VAR-V18-hb_striker-poncho-western-energy-s2",
+      "costumeOwnerId": "hb_striker",
+      "recommendedLayout": "landscape",
+      "recommendedRendering": "object-fit: contain; no cover crop.",
+      "independentReview": "docs/standalone/production-v18/hazbin-review-of-helluva.json",
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false
+    },
+    {
+      "id": "hb_moxxie-arranged-marriage-exes-and-oohs-s2",
+      "sourceIdentityId": "hb_moxxie",
+      "name": "Moxxie · robe du mariage arrangé, Exes and Oohs",
+      "kind": "costume",
+      "category": "costume",
+      "frameCoverage": "full_body",
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "continuity": "season_2",
+      "spoilerScope": "season_2",
+      "runtimeStatus": "pending_integration",
+      "gameplayEligibility": "wearable",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newCombatKit": false,
+      "costumeOwnerId": "hb_moxxie",
+      "variantId": "VAR-V18-hb_moxxie-arranged-marriage-exes-and-oohs-s2",
+      "relatedPlanVariantId": null,
+      "planCoverageLimit": "One static costume depiction with arms behind the body and tape across the mouth. No new identity, standalone base, animation, combat kit or gameplay constraint.",
+      "recommendedLayout": "portrait",
+      "recommendedRendering": "object-fit: contain; no cover crop.",
+      "master": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png",
+      "export": "production/v18/helluva/exports/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp",
+      "width": 1024,
+      "height": 1536,
+      "masterBytes": 1451133,
+      "exportBytes": 918114,
+      "masterSha256": "53699291182d9b5b5a8c96c8a39848600ad63eb1520a1a0b1f8b4ce84bb9a3c7",
+      "exportSha256": "e08f6be35e3d78fbeaa505c7f4216c60275be3dd660294653c9f4dee658c0a64",
+      "references": [
+        {
+          "type": "official_merchandise",
+          "url": "https://sharkrobot.com/products/exes-and-oohs-tied-up-moxxie-enamel-pin",
+          "title": "Exes and Oohs - Tied Up Moxxie Enamel Pin",
+          "publisher": "Shark Robot / Spindlehorse",
+          "creditedArtist": "Calis",
+          "imageUrl": "https://sharkrobot.com/cdn/shop/files/TiedupMoxxiePin.png?v=1760381654",
+          "path": "production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png",
+          "sha256": "c76de62e0c2f15516abe43672fdf72fc07ea8c15bbafbc2d0eab47774a0e9b63",
+          "dimensions": [
+            1500,
+            1500
+          ],
+          "bytes": 1663134,
+          "retrieval": "Ordinary urllib.request.urlopen of the public product page and its observed CDN image; HTTP 200, no special headers, credentials, escalation or proxy.",
+          "inspection": "Actually opened. Entire visible silhouette: striped horns, white hair and cheeks, yellow eyes, gray mouth tape, three tan ropes, red-black tail, flared white gown with black spots/slit marks and cream zigzag hem. Hands remain behind the body and legs/feet under the gown. Physical metal rim and product reflections are excluded."
+        },
+        {
+          "type": "official_episode_preview",
+          "url": "https://www.youtube.com/watch?v=j1BfO7VlIw4",
+          "title": "HELLUVA BOSS - EXES AND OOHS // S2: Episode 3",
+          "publisher": "Vivziepop",
+          "approximatePreviewTimesSeconds": [
+            1250,
+            1260,
+            1410,
+            1420
+          ],
+          "role": "Corroborates gown and scene. Selected bound pose follows the pin; later rescued-pose hands were not combined into it.",
+          "previewCellDimensions": [
+            320,
+            180
+          ],
+          "inspectedPaths": [
+            "production/v18/helluva/references/exes-and-oohs-storyboard-m13.jpg",
+            "production/v18/helluva/references/exes-and-oohs-storyboard-m14.jpg",
+            "production/v18/helluva/references/exes-and-oohs-storyboard-m15.jpg"
+          ],
+          "retrieval": "Storyboards observed in a successful public YouTube player response. A later search-tool open returned 429 and that page was not retried. The already observed public storyboard URLs returned HTTP 200."
+        }
+      ],
+      "duplicateCheck": {
+        "galleryCatalogue": "art/infernal-versus/production/reserve-assets.json",
+        "plan": "docs/standalone/extension-plan.json",
+        "appearanceRegistry": "src/lib/infernal-appearances.ts",
+        "noMatchingCostumeEntry": true,
+        "finding": "Existing Moxxie variations include harvest festival, Moxxine, Truth Seekers hallucination and the I.M.P. Training Video robe/umbrella. No arranged-marriage white gown entry found."
+      },
+      "visualReview": {
+        "status": "passed_asset_review",
+        "inspected": [
+          "production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png",
+          "production/v18/helluva/review/moxxie-v1-light.png",
+          "production/v18/helluva/review/moxxie-v1-dark.png",
+          "production/v18/helluva/review/moxxie-v2-light.png",
+          "production/v18/helluva/review/moxxie-v2-dark.png"
+        ],
+        "findings": [
+          "V2 restores the small black skirt spot below the waist omitted in V1.",
+          "Horns, hair, single tail and entire cream zigzag hem remain visible without a solid contour cutoff.",
+          "No visible unwanted backdrop, white product border or colored halo on light and dark composites.",
+          "Three rope bands, mouth tape, black waist, existing skirt spots and slit marks retained.",
+          "Hands and feet remain hidden as in the source; no hidden anatomy invented.",
+          "Right and bottom margins are narrower than the requested five percent, with visible contour intact."
+        ],
+        "fidelityOneToOneCertified": false,
+        "limitations": [
+          "Redrawn illustration, not a certified 1:1 replica.",
+          "Compact proportions and pose follow official merchandise, not a production model sheet.",
+          "Fine horn angles, face proportions, spot geometry, line thickness and colors may differ from the enamel photograph.",
+          "Metal product rim, reflections and glitter texture intentionally excluded.",
+          "Browser/runtime acceptance pending root integration."
+        ]
+      },
+      "technicalReview": {
+        "nativePngPreserved": true,
+        "creativePixelProcessingOutsideImagegen": false,
+        "webpLossless": true,
+        "webpExactOption": true,
+        "rgbaExact": true,
+        "rgbaComparison": "All decoded RGBA bytes compared, including RGB values where alpha is zero.",
+        "nativeAlphaExtrema": [
+          0,
+          254
+        ],
+        "alphaZeroPixels": 842080,
+        "alphaPartialPixels": 730784,
+        "alphaOpaquePixels": 0,
+        "nativeAlphaAtCanvasEdgeMax": 0,
+        "nativeAlphaBounds": [
+          50,
+          30,
+          1004,
+          1512
+        ],
+        "alphaNormalization": false,
+        "reviewCompositesOnly": true
+      },
+      "attempts": [
+        {
+          "version": 1,
+          "status": "rejected_visual_candidate",
+          "master": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v1.png",
+          "sha256": "f2428e5d20bec9e3787dd57acd1a6ceb1ee65bf6b452e1681a061e2a18d1153f",
+          "prompt": "Create one standalone full-body 2D character illustration of the adult fictional imp Moxxie in his arranged-marriage white gown from Helluva Boss, matching the attached official Calis/Shark Robot reference as closely as possible. Reproduce the CHARACTER ART only, not the physical enamel pin. Use the same compact proportions, three-quarter leaning posture, red face, angry yellow eyes, white swept forelock and cheek tufts, two black-and-white striped pointed horns, white puffed gown shoulders and folded neckline, gray tape across the mouth with the small visible red line details, and the three tan horizontal rope bands around the waist. The arms and hands are hidden behind the body in this illustration: retain that exact occlusion and do not invent hands or fingers. Preserve the single red-and-black tail curving behind the left side of the gown with the red arrow tip pointing toward the waist. Reproduce the full flared white gown, its few black spots and small triangular/slit marks, and the pale cream jagged zigzag frill along the entire lower hem. Legs and feet are completely hidden by the gown in the reference and must remain hidden; do not draw footwear or extra limbs. This is a non-graphic narrative costume illustration of the scene, with no other character or action. Use clean flat cel colors and crisp dark linework; replace the metallic enamel material/glitter reflections with the corresponding simple flat black, white, red, yellow, gray, tan and pale cream fills. Remove the physical metallic outer pin rim, reflections and product presentation. Keep the character's ordinary drawn dark outline but do not add a sticker border or halo. Native transparent background including every opening outside the body silhouette, no scenery, no cast shadow, no text, no watermark. The full horns, hair tips, tail and every hem point must fit completely inside the canvas with about five percent transparent margin on every side. A single isolated full costume figure for object-fit contain display. Prefer portrait framing with no cropped contour. Do not redesign the costume or invent details hidden in the source.",
+          "reason": "Small rounded black spot on upper left of white skirt immediately below waist omitted.",
+          "generatorRefused": false
+        },
+        {
+          "version": 2,
+          "status": "selected",
+          "master": "production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png",
+          "sha256": "53699291182d9b5b5a8c96c8a39848600ad63eb1520a1a0b1f8b4ce84bb9a3c7",
+          "prompt": "Edit the FIRST image, the standalone transparent full-body Moxxie wearing the white arranged-marriage gown. Use the SECOND image, the official enamel pin artwork, only to correct one small omitted costume mark. Immediately below the black waist/back area on the upper-left portion of the white skirt, the official artwork has a small black rounded spot partly meeting the upper edge of the white skirt. Restore this small black rounded/partial-oval spot in that same location, above the two small outlined triangular/slit marks and just to the right of the raised cream zigzag hem at image left. It must be a flat black costume spot, not a hole, shadow, extra hand, or another object. Preserve the rest of the FIRST image unchanged: the compact leaning pose, horns and their stripes, hair and cheek tufts, angry yellow eyes, red face, gray mouth tape with thin red marks, folded neckline and puffed shoulders, three tan waist ropes, black waist area, red-and-black tail, all existing skirt spots and slit marks, the full white skirt and cream jagged lower hem. Arms and hands remain occluded behind the body, legs and feet remain occluded by the robe. Do not reinterpret anatomy or add anything else. Preserve the native transparent background, no product rim, no sticker border, no scenery, no cast shadow and no halo. Keep every contour and tip inside the frame. A single isolated character illustration.",
+          "change": "Imagegen-only correction of the single missing black skirt spot.",
+          "generatorRefused": false
+        }
+      ],
+      "independentReview": "docs/standalone/production-v18/hazbin-review-of-helluva.json",
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false
+    }
+  ],
+  "refusals": [],
+  "notes": [
+    "Root owns global catalogue/register integration and browser validation.",
+    "All historical generator refusals remain excluded; no refused request was retried or renamed.",
+    "Do not count masters, alternate candidates, references or review composites as additional drawings."
+  ],
+  "qualificationReport": "docs/standalone/production-v18/helluva-qualification.json"
+}

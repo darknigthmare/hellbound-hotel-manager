@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "edition": "V19",
+  "date": "2026-11-27",
+  "reviewer": "v18_recovery_audit / S1 producer, independent of pilot production",
+  "scope": "Independent visual review of three selected pilot native PNGs, all six primary reference cells, and three actual light/dark RGBA composites; independent SHA256 and decoded RGBA equality verification of PNG and runtime WebP. No source/catalogue or generated pixel edits.",
+  "handoffReviewed": "docs/standalone/production-v19/pilot-handoff.json",
+  "summary": {
+    "selectedAssetsReviewed": 3,
+    "sourceCellsReviewed": 6,
+    "alphaCompositesReviewed": 3,
+    "decodedRgbaExactPairs": 3,
+    "blockingArtworkFindings": 0,
+    "oneToOneCertifiedAssets": 0,
+    "inGameCheckedAssets": 0,
+    "recommendation": "Proceed with qualified static costume integration and parent runtime visual checks. Do not advertise model/animation 1:1 completion."
+  },
+  "assets": [
+    {
+      "id": "charlie-pilot-shirt-2019",
+      "selectedMaster": "production/v19/pilot/masters/charlie-pilot-shirt-2019-v1.png",
+      "runtimeExport": "public/assets/production/v19/pilot/charlie-pilot-shirt-2019.webp",
+      "masterSha256": "082c70e42facd3e8542f346716e32394c8cb77da8a3ae518bcbc971afe280fd5",
+      "exportSha256": "009d1081233a7401b2fbef7f6737e4000c141b661f80c643edb7322efbe3d53c",
+      "qaCompositeInspected": "production/v19/pilot/qa/charlie-pilot-shirt-2019-v1-light-dark.png",
+      "sourceReferencesInspected": [
+        {
+          "path": "production/v19/pilot/references/charlie-pilot-shirt-fullbody-1110s.png",
+          "exists": true,
+          "sha256MatchesHandoff": true,
+          "visuallyInspected": true
+        },
+        {
+          "path": "production/v19/pilot/references/charlie-pilot-shirt-face-1120s.png",
+          "exists": true,
+          "sha256MatchesHandoff": true,
+          "visuallyInspected": true
+        }
+      ],
+      "technicalChecks": {
+        "masterSha256MatchesHandoff": true,
+        "exportSha256MatchesHandoff": true,
+        "dimensionsMatchHandoff": true,
+        "pngAndWebpAllRgbaPixelsIdentical": true,
+        "alphaExtremaMatchHandoff": true,
+        "sourceHashesAllMatch": true,
+        "nativeToolOriginalComparison": "Not independently repeated; preservation record remains in producer handoff. Master and delivery bytes/hashes independently verified."
+      },
+      "visualFindings": {
+        "visibleConfirmed": [
+          "Silhouette entière et deux chaussures dans le cadre.",
+          "Cheveux blonds lâchés, joues rouges, chemise pâle sans veste, petit nœud sombre et téléphone présents.",
+          "Pose au téléphone et main libre ouverte correspondent au type de pose du plan officiel."
+        ],
+        "deviationsOrLimits": [
+          "Pantalon plus évasé, bouts de chaussures plus courbés et proportions de mains redessinées.",
+          "Angle de tête et expression adaptés ; petit aperçu primaire insuffisant pour vérifier doigts, coutures et proportions au pixel.",
+          "Des pixels d’alpha 1 atteignent un bord ; le contour visible alpha >16 est interne."
+        ],
+        "alphaReview": "Le halo visible en affichage brut n’est pas un halo de compositing comparable dans les montages RGBA sur fond clair et bleu-noir. Pas de fond opaque rectangulaire.",
+        "refusalHandling": "La correction V2 a été refusée et n’a produit aucune image. La revue porte seulement sur V1, sans demander une nouvelle tentative."
+      },
+      "artworkDecision": "accepted_as_source_guided_static_costume_with_recorded_limits",
+      "blockingFindings": [],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "runtimeDecision": "pending_parent_browser_check"
+    },
+    {
+      "id": "vaggie-pilot-2019",
+      "selectedMaster": "production/v19/pilot/masters/vaggie-pilot-2019-v1.png",
+      "runtimeExport": "public/assets/production/v19/pilot/vaggie-pilot-2019.webp",
+      "masterSha256": "9c8c26195b3582f4eb1b2944fba8df58d338ff48e2129448c3709c67f2c76929",
+      "exportSha256": "814504ebd7254e48fe0fff3f89ca929818c570720443be104049b137ae699b7d",
+      "qaCompositeInspected": "production/v19/pilot/qa/vaggie-pilot-2019-v1-light-dark.png",
+      "sourceReferencesInspected": [
+        {
+          "path": "production/v19/pilot/references/vaggie-pilot-fullbody-1640s.png",
+          "exists": true,
+          "sha256MatchesHandoff": true,
+          "visuallyInspected": true
+        },
+        {
+          "path": "production/v19/pilot/references/vaggie-pilot-face-1390s.png",
+          "exists": true,
+          "sha256MatchesHandoff": true,
+          "visuallyInspected": true
+        }
+      ],
+      "technicalChecks": {
+        "masterSha256MatchesHandoff": true,
+        "exportSha256MatchesHandoff": true,
+        "dimensionsMatchHandoff": true,
+        "pngAndWebpAllRgbaPixelsIdentical": true,
+        "alphaExtremaMatchHandoff": true,
+        "sourceHashesAllMatch": true,
+        "nativeToolOriginalComparison": "Not independently repeated; preservation record remains in producer handoff. Master and delivery bytes/hashes independently verified."
+      },
+      "visualFindings": {
+        "visibleConfirmed": [
+          "Robe pâle avec deux X, longs gants sombres, bas dépareillés et grand nœud rose présents.",
+          "Chevelure blanche à pointes roses, croix sur l’œil masqué et visage de la continuité pilote.",
+          "Silhouette entière, deux chaussures et extrémités de cheveux contenues."
+        ],
+        "deviationsOrLimits": [
+          "Volume et largeur de cheveux, taille du nœud et pose des bras redessinés.",
+          "Expression et placement précis des mèches adaptés depuis deux cellules de 320×180.",
+          "Marges verticales inférieures à celles demandées au générateur, sans coupe visible."
+        ],
+        "alphaReview": "Composites clair/sombre propres à taille de revue ; pas de fond rectangulaire ni de halo visible significatif."
+      },
+      "artworkDecision": "accepted_as_source_guided_static_costume_with_recorded_limits",
+      "blockingFindings": [],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "runtimeDecision": "pending_parent_browser_check"
+    },
+    {
+      "id": "angeldust-pilot-2019",
+      "selectedMaster": "production/v19/pilot/masters/angeldust-pilot-2019-v2.png",
+      "runtimeExport": "public/assets/production/v19/pilot/angeldust-pilot-2019.webp",
+      "masterSha256": "1737155617694bba335156c355c439973502bcd1de985e37b8f8441302690f3f",
+      "exportSha256": "8b831eafcff5fa191b4b05bc380c5c4fa4ccaeddf125286c722fd139509feafa",
+      "qaCompositeInspected": "production/v19/pilot/qa/angeldust-pilot-2019-v2-light-dark.png",
+      "sourceReferencesInspected": [
+        {
+          "path": "production/v19/pilot/references/angel-pilot-fullbody-1090s.png",
+          "exists": true,
+          "sha256MatchesHandoff": true,
+          "visuallyInspected": true
+        },
+        {
+          "path": "production/v19/pilot/references/angel-pilot-face-1080s.png",
+          "exists": true,
+          "sha256MatchesHandoff": true,
+          "visuallyInspected": true
+        }
+      ],
+      "technicalChecks": {
+        "masterSha256MatchesHandoff": true,
+        "exportSha256MatchesHandoff": true,
+        "dimensionsMatchHandoff": true,
+        "pngAndWebpAllRgbaPixelsIdentical": true,
+        "alphaExtremaMatchHandoff": true,
+        "sourceHashesAllMatch": true,
+        "nativeToolOriginalComparison": "Not independently repeated; preservation record remains in producer handoff. Master and delivery bytes/hashes independently verified."
+      },
+      "visualFindings": {
+        "visibleConfirmed": [
+          "Quatre bras et quatre mains visibles, reliés au torse dans la V2 sélectionnée.",
+          "Fourrure blanche/rose, yeux asymétriques, petits points roses, nœud, tenue rayée et longues jambes sombres présents.",
+          "Pointes des cheveux, doigts visibles et deux chaussures entièrement contenues."
+        ],
+        "deviationsOrLimits": [
+          "Pose et implantation graphique des deux bras inférieurs adaptées ; le geste n’est pas un calque du plan source.",
+          "Quantité et placement de petits points, rayures et proportions du visage non vérifiables 1:1 depuis les aperçus.",
+          "Marges verticales plus faibles que demandées ; alpha quasi nul atteint un bord mais le contour visible reste interne."
+        ],
+        "alphaReview": "Quatre mains lisibles sur les deux fonds. Pas de fond opaque ni ombre au sol ajoutée. La V1 à trois mains est correctement exclue du livrable."
+      },
+      "artworkDecision": "accepted_as_source_guided_static_costume_with_recorded_limits",
+      "blockingFindings": [],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "runtimeDecision": "pending_parent_browser_check"
+    }
+  ],
+  "sharedLimitations": [
+    "Primary whole-body and face references are only 320×180 public preview frames, so no fine-detail pixel identity can be certified.",
+    "All three files are single static poses. They add neither character identities nor complete animation cycles.",
+    "This independent review did not open the running app or validate combat-stage scale, hitboxes or frame alignment."
+  ],
+  "noRetryComplianceNote": "No new image-generation call made during this independent review. The producer’s refused Charlie V2 correction is retained as history and not retried."
+}

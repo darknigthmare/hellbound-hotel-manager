@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "scope": "Report-only finalization after the accepted compiled-bundle browser review",
+  "sourceSnapshot": "docs/standalone/production-v20/browser-build-inputs.json",
+  "snapshotSha256": "c7555fb013eebd63e1a9bf00214ab385f31084fc28fb39312eb482d04dd2826d",
+  "snapshotFileCount": 229,
+  "unchangedRuntimeAndCatalogueInputs": 228,
+  "intentionallyChangedDocumentation": [
+    {
+      "path": "docs/standalone/production-v20/delivery-register.json",
+      "beforeSha256": "040ea60daff0c14e03bb36dbb28ee8531f0fdec34d798bb57f25cde05c8e6951",
+      "afterSha256": "dd2115ea68ee66d2f491bf6072845bddb4608ee0b970523d2fd69b5ced3663fa"
+    }
+  ],
+  "importedCatalogueUnchanged": true,
+  "compiledBundleRebuiltAfterFinalization": false,
+  "finalRuntimeVerificationReport": "docs/standalone/production-v20/browser-qa.json",
+  "finalRuntimeVerificationReportSha256": "fb852877488ae1efdd4f465080e979c0ede5cacc4a91d35a353e6b51c61baacb",
+  "note": "The authoritative delivery register and audit now record the completed browser checks. The imported gallery catalogue remains byte-for-byte as compiled; its pre-review inGameChecked metadata is not consumed by the gallery UI. No bundle identity is inferred from later documentation edits."
+}

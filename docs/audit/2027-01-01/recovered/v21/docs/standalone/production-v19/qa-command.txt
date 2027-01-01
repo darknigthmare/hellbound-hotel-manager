@@ -1,0 +1,136 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 qa
+> npm run typecheck && npm run lint && npm run test && npm run build && npm run build:standalone && npm run check:standalone
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 lint
+> eslint . --max-warnings=0
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 test
+> vitest run --maxWorkers=1
+
+
+ RUN  v4.1.10 /workspace/scratch/52d92eacad9f/hellbound-hotel-manager
+
+
+ Test Files  51 passed (51)
+      Tests  440 passed (440)
+   Start at  10:50:04
+   Duration  104.40s (transform 3.33s, setup 0ms, import 10.29s, tests 68.78s, environment 14.01s)
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 build
+> tsc && vite build
+
+vite v8.1.4 building client environment for production...
+[2Ktransforming...✓ 1592 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                         0.92 kB │ gzip:   0.48 kB
+dist/combat.html                                        1.44 kB │ gzip:   0.57 kB
+dist/assets/pentagram-soundtrack.worker-CBvUN8-1.js     2.36 kB
+dist/assets/ProgressiveText-DsgHUKup.css                0.92 kB │ gzip:   0.44 kB
+dist/assets/FirstArrivalTutorial-B8KJiE_z.css           5.61 kB │ gzip:   1.74 kB
+dist/assets/Characters-BdH7QJsm.css                     9.99 kB │ gzip:   2.36 kB
+dist/assets/hotel-C4IJ5-HD.css                         10.98 kB │ gzip:   2.92 kB
+dist/assets/hotel-shift-HwXuB7DY.css                   11.44 kB │ gzip:   3.05 kB
+dist/assets/helluva-boss-DSLHhi1a.css                  21.69 kB │ gzip:   4.33 kB
+dist/assets/combat-Dh_7yqLy.css                        23.13 kB │ gzip:   5.92 kB
+dist/assets/theme-LOu-HXWq.css                         23.81 kB │ gzip:   5.65 kB
+dist/assets/pentagram-arena-BfR07cIi.css               73.76 kB │ gzip:  12.77 kB
+dist/assets/chevron-right-BR4Rc3b3.js                   0.12 kB │ gzip:   0.13 kB
+dist/assets/plus-CK2gJjGn.js                            0.14 kB │ gzip:   0.14 kB
+dist/assets/gauge-C7bwgPb4.js                           0.17 kB │ gzip:   0.16 kB
+dist/assets/helluva-boss-W467nNbC.js                    0.17 kB │ gzip:   0.16 kB
+dist/assets/info-K1X7gx3r.js                            0.19 kB │ gzip:   0.17 kB
+dist/assets/map-pin-Dfq6pg5d.js                         0.19 kB │ gzip:   0.18 kB
+dist/assets/history-ZX5QSXa0.js                         0.23 kB │ gzip:   0.19 kB
+dist/assets/circle-alert-DgDCU2cv.js                    0.24 kB │ gzip:   0.18 kB
+dist/assets/lock-keyhole-BgJ5bVZy.js                    0.24 kB │ gzip:   0.21 kB
+dist/assets/triangle-alert-CWlHo5Y_.js                  0.25 kB │ gzip:   0.21 kB
+dist/assets/award-Lu6mEUnr.js                           0.26 kB │ gzip:   0.22 kB
+dist/assets/smile-vJUMJcTM.js                           0.28 kB │ gzip:   0.21 kB
+dist/assets/images-DTaTBTaN.js                          0.31 kB │ gzip:   0.24 kB
+dist/assets/trash-2-DWcbyQaH.js                         0.35 kB │ gzip:   0.24 kB
+dist/assets/upload-BM5RI5ZP.js                          0.46 kB │ gzip:   0.26 kB
+dist/assets/ProgressiveText-DMOYpMYG.js                 0.60 kB │ gzip:   0.40 kB
+dist/assets/trophy-0JySdDwn.js                          0.68 kB │ gzip:   0.38 kB
+dist/assets/useDialogFocus-BCa20m14.js                  1.27 kB │ gzip:   0.59 kB
+dist/assets/CanonBadge-TGMMg9IS.js                      1.84 kB │ gzip:   0.88 kB
+dist/assets/ConfirmDialog-xFGqWXyy.js                   2.09 kB │ gzip:   1.04 kB
+dist/assets/Extensions-D9g12Mtj.js                      7.10 kB │ gzip:   2.57 kB
+dist/assets/Timeline-DI7W6pGO.js                        8.31 kB │ gzip:   2.93 kB
+dist/assets/Settings-DH3AfoZB.js                       11.63 kB │ gzip:   4.03 kB
+dist/assets/Reputation-C93_rCXj.js                     12.37 kB │ gzip:   3.40 kB
+dist/assets/Rooms-0bxRXN3M.js                          13.96 kB │ gzip:   4.15 kB
+dist/assets/PentagramArena-Bx75A1_3.js                 14.16 kB │ gzip:   4.66 kB
+dist/assets/Resources-DXqtAK5Y.js                      14.85 kB │ gzip:   4.49 kB
+dist/assets/Incidents-BjhU_G3U.js                      16.53 kB │ gzip:   4.75 kB
+dist/assets/Staff-CU_yiLjX.js                          17.12 kB │ gzip:   5.00 kB
+dist/assets/FirstArrivalTutorial-jauIGNa0.js           17.38 kB │ gzip:   5.97 kB
+dist/assets/LoreCodex-BLfggfIZ.js                      21.21 kB │ gzip:   5.77 kB
+dist/assets/Relations-DWbE-e7g.js                      21.37 kB │ gzip:   6.16 kB
+dist/assets/HelluvaBoss-C8269zXZ.js                    23.03 kB │ gzip:   6.84 kB
+dist/assets/HotelShift-1p7WNW1E.js                     25.14 kB │ gzip:   8.08 kB
+dist/assets/Dashboard-Bmbso0kw.js                      32.36 kB │ gzip:   9.06 kB
+dist/assets/Rehabilitation-CyjrDg2X.js                 35.10 kB │ gzip:   9.08 kB
+dist/assets/Characters-Tr78IWpj.js                     38.73 kB │ gzip:  10.22 kB
+dist/assets/character-sprites-Bnj9GMrx.js              60.62 kB │ gzip:  11.32 kB
+dist/assets/usePentagramCombatSoundtrack-BnSh5tp6.js   62.05 kB │ gzip:  18.84 kB
+dist/assets/pentagram-arena-C3tbjhJJ.js                86.20 kB │ gzip:  23.82 kB
+dist/assets/jsx-runtime-HIWfy808.js                    88.65 kB │ gzip:  24.88 kB
+dist/assets/theme-ZxisjbOe.js                         140.93 kB │ gzip:  46.29 kB
+dist/assets/hotel-C9xifJPp.js                         186.28 kB │ gzip:  56.02 kB
+dist/assets/combat-DcI3aAuC.js                        779.44 kB │ gzip: 188.69 kB
+
+[33m[PLUGIN_TIMINGS] [0mYour build spent significant time in plugins. Here is a breakdown:
+  - vite:prepare-out-dir (26%)
+  - vite:css (26%)
+  - vite:css-post (19%)
+  - vite:build-import-analysis (8%)
+  - vite:asset (7%)
+See https://rolldown.rs/reference/InputOptions.checks#plugintimings for more details.
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.93s
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 build:standalone
+> tsc && vite build --mode standalone && node scripts/finalize-standalone.mjs
+
+vite v8.1.4 building client environment for standalone...
+[2Ktransforming...✓ 1534 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-combat/combat.html                                         0.62 kB │ gzip:   0.39 kB
+dist-combat/assets/pentagram-soundtrack.worker-CBvUN8-1.js      2.36 kB
+dist-combat/assets/combat-CaKUbl6A.css                        120.71 kB │ gzip:  23.12 kB
+dist-combat/assets/combat-DYVBUTT-.js                       1,197.21 kB │ gzip: 304.68 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.92s
+Standalone ready: 1366 files, 926.9 MiB. Serve dist-combat/ as the web root.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 check:standalone
+> node scripts/check-standalone.mjs
+
+Standalone verified: 1366 hashes, boot assets present, hotel/cloud persistence excluded.

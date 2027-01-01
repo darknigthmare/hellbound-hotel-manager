@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "scope": "Failures and diagnostics kept separate from the final complete browser acceptance run. No application source, art or frozen delivery register changed during these attempts.",
+  "attempts": [
+    {
+      "id": "full-01",
+      "status": "failed",
+      "startedAt": "2026-11-27T10:55:24.271Z",
+      "completedAt": "2026-11-27T10:55:39.260Z",
+      "completedChecks": 13,
+      "finding": "Chromium renderer crashed after the desktop gallery. No page, console or request error was recorded before the crash.",
+      "resolution": "The later runs used --disable-gpu; parent also freed rebuildable memory. Exact crash cause was not established.",
+      "evidence": [
+        {
+          "path": "docs/standalone/production-v20/browser-attempt-01-crash.json",
+          "sha256": "1ea1bcdc55a2c8684e75e9625dec0c01fda3654708e7b71ca7ca6a1fd468c099",
+          "bytes": 21363
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-attempt-01-crash.log",
+          "sha256": "5ca0213a5cc4e03fcb98765ea63246422a7e520fc9c32870b2e3c3049eb2d596",
+          "bytes": 274
+        }
+      ]
+    },
+    {
+      "id": "full-02",
+      "status": "failed",
+      "startedAt": "2026-11-27T10:57:59.080Z",
+      "completedAt": "2026-11-27T10:58:31.067Z",
+      "completedChecks": 14,
+      "finding": "Harness exact label lookup did not match the select wrapping its option text.",
+      "resolution": "Use the actual wrapping label prefix, as in the preceding recipe; application unchanged.",
+      "evidence": [
+        {
+          "path": "docs/standalone/production-v20/browser-attempt-02-selector.json",
+          "sha256": "5d45ff84ead1fdc7fc19c43ca108c29fd16f169a015132840f42158972839109",
+          "bytes": 26825
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-attempt-02-selector.log",
+          "sha256": "0003fad5ab10a56704bfb2af6636c9843d4bf27c0b9422edeb82d57baf5aad9d",
+          "bytes": 2868
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-attempt-02-selector.png",
+          "sha256": "37ddb8b23df5b31f9bd236f802e7ae34c91fec1e45201129f93fe5bf245836ee",
+          "bytes": 523311
+        }
+      ]
+    },
+    {
+      "id": "full-03",
+      "status": "failed",
+      "startedAt": "2026-11-27T10:59:34.175Z",
+      "completedAt": "2026-11-27T10:59:54.795Z",
+      "completedChecks": 14,
+      "finding": "Harness expected mixed-case training text, whereas innerText reflects the CSS uppercase transform.",
+      "resolution": "Normalize the observed text case before checking training mode; application unchanged.",
+      "evidence": [
+        {
+          "path": "docs/standalone/production-v20/browser-attempt-03-kicker.json",
+          "sha256": "9340a2cb581a00c816758bb72665fc8ad5bd457d0ee6c2d76e1560c59c836c7f",
+          "bytes": 27540
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-attempt-03-kicker.log",
+          "sha256": "f459feddb527c009c077c42dc68d50df86c94207f5bb5b86ed8b0120c378c59c",
+          "bytes": 2925
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-attempt-03-kicker.png",
+          "sha256": "70e9b40849d4d2ed2dbc670e2e075a48ace6115a06d67e1599ffdf6cd6d765ca",
+          "bytes": 721172
+        }
+      ]
+    },
+    {
+      "id": "training-01",
+      "status": "failed",
+      "startedAt": "2026-11-27T11:00:37.210Z",
+      "completedAt": "2026-11-27T11:01:28.456Z",
+      "completedChecks": 10,
+      "finding": "Mobile scrollIntoViewIfNeeded left the bottom edge just outside the visible viewport.",
+      "resolution": "Use normal wheel input computed from observed bounds, then require the entire stage within the viewport; application unchanged.",
+      "evidence": [
+        {
+          "path": "docs/standalone/production-v20/browser-training-attempt-01-scroll.json",
+          "sha256": "b6b13e9d21299910fb3cf397fde480e637345c09abd290c9811a685df8cd38ea",
+          "bytes": 27502
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-training-attempt-01-scroll.log",
+          "sha256": "9fba56f951d6ab539ea3076d7ceac37ec543489bec1b8b7bc968c8a3166c6fff",
+          "bytes": 2958
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-training-attempt-01-scroll.png",
+          "sha256": "6879d44926f7394701399c2e448f864c597982291d45acac6889bc28ebfdbdd8",
+          "bytes": 135321
+        }
+      ]
+    },
+    {
+      "id": "training-02",
+      "status": "failed",
+      "startedAt": "2026-11-27T11:02:40.954Z",
+      "completedAt": "2026-11-27T11:03:22.069Z",
+      "completedChecks": 10,
+      "finding": "Harness incorrectly treated a wide landscape CSS image box as the native raster; the object-fit contain raster was fully visible.",
+      "resolution": "Check the painted native raster rectangle, including every transparent source margin, using actual CSS dimensions and object position; application unchanged.",
+      "evidence": [
+        {
+          "path": "docs/standalone/production-v20/browser-training-attempt-02-bounds.json",
+          "sha256": "16f0d1a450d75770aa260b5b592de1da33955a28c1ff9135c30ebb74cff4efe6",
+          "bytes": 31345
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-training-attempt-02-bounds.log",
+          "sha256": "112c01a0a220ccaad36dacc5bcaa09bc16dc3103123a704622b5b2a75eb24ea8",
+          "bytes": 2818
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-training-attempt-02-bounds.png",
+          "sha256": "48044e13facc605060c50ba1d3458b75454cd9f945340d597865907500f9d57c",
+          "bytes": 131001
+        }
+      ]
+    },
+    {
+      "id": "training-mobile-03",
+      "status": "passed",
+      "startedAt": "2026-11-27T11:05:15.492Z",
+      "completedAt": "2026-11-27T11:05:50.106Z",
+      "completedChecks": 10,
+      "finding": "All five costumes and all five scenes passed the mobile training diagnostic.",
+      "resolution": "Diagnostic only; the complete acceptance run is recorded separately in browser-qa.json.",
+      "evidence": [
+        {
+          "path": "docs/standalone/production-v20/browser-training-diagnostic.json",
+          "sha256": "558209ced411beada6197c05eeeff6941d8b7c9e93c108342425ade35eeb9189",
+          "bytes": 33705
+        },
+        {
+          "path": "docs/standalone/production-v20/browser-training-diagnostic.log",
+          "sha256": "146c4031ec39a6fcb1af32024d4177747a3cee8e301a1e5f827740f9485c70b3",
+          "bytes": 2978
+        }
+      ]
+    }
+  ],
+  "finalAcceptanceReport": "docs/standalone/production-v20/browser-qa.json",
+  "finalCommandLog": "docs/standalone/production-v20/browser-command.log"
+}
