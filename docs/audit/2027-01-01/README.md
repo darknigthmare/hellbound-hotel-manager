@@ -161,7 +161,9 @@ Le même run contrôle l'entrée Manager, la racine du jeu de combat, le choix d
 
 Les bibles et captures téléchargées ont passé le contrôle CRC des ZIP et leur empreinte correspond à celle de GitHub. Les artifacts COMBAT et navigateur ont une expiration déclarée au **7 janvier 2027** ; COVERAGE au **15 janvier 2027**. Les copies conservées dans le dossier d'audit évitent de dépendre de cette rétention temporaire.
 
-Les diagnostics ciblés du rapport runtime exécutent les fonctions du projet avec adaptation des imports TypeScript pour Node. Ils ne constituent pas une nouvelle exécution locale de toute la CI. Aucun vieux script récupéré n'a été exécuté, aucun asset n'a été régénéré et aucun patch historique n'a remplacé le jeu actuel.
+Les diagnostics ciblés du rapport runtime exécutent les fonctions du projet avec adaptation des imports TypeScript pour Node. Ils ne constituent pas une nouvelle exécution locale de toute la CI. Aucun script historique de production n'a été lancé volontairement, aucun asset n'a été régénéré et aucun patch historique n'a remplacé le jeu actuel.
+
+Le [premier contrôle de la PR enrichie](https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/53079054117), sur `7fc3ffcf9efd475169897387172db5b847f5eb84`, a validé TypeScript, le lint et les **442 tests actifs dans 51 suites**. Il a cependant découvert quatre anciennes copies de tests dans l'archive et échoué sur leurs imports historiques absents. Une configuration Vitest dédiée exclut désormais uniquement `docs/audit/2027-01-01/recovered/**`, en conservant les exclusions par défaut et la configuration Vite actuelle. Aucun test actif n'est retiré. Le résultat du contrôle de la nouvelle tête doit être lu dans la PR et dans le reçu de publication joint aux livrables.
 
 ## 9. Conditions de nettoyage des conversations
 
@@ -192,4 +194,4 @@ Les annexes et manifestes de ce dossier constituent la piste de preuve. Le statu
 - [Quinze constats sur le jeu](runtime-audit-2027-01-01.md), [données des constats](evidence/runtime-audit-2027-01-01.json), [diagnostics](evidence/runtime-diagnostic-results.json) et [correction des 103 anciennes lignes narratives](evidence/document-drift-results.json).
 - [Concordance des demandes](request-concordance-2027-01-01.md), [métadonnées des artifacts CI](evidence/ci-artifacts.json) et [contrôle des classeurs](evidence/workbook-inspection.json).
 
-Les rapports secondaires décrivent parfois l'état avant création du commit d'archive ; le reçu de vérification et le présent bilan précisent l'état de conservation final. Les fichiers sources récupérés restent intégralement historiques. Une exclusion ESLint limitée à `docs/audit/2027-01-01/recovered/**` les empêche d’être analysés comme du code actif ; toutes les sources courantes gardent leurs contrôles habituels.
+Les rapports secondaires décrivent parfois l'état avant création du commit d'archive ; le reçu de vérification et le présent bilan précisent l'état de conservation final. Les fichiers sources récupérés restent intégralement historiques. Les exclusions ESLint et Vitest sont limitées à `docs/audit/2027-01-01/recovered/**` pour ce dossier ; toutes les sources et tous les tests courants gardent leurs contrôles habituels. La configuration de compilation Vite n'est pas modifiée.
