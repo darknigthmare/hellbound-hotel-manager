@@ -5,7 +5,8 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
   {
-    ignores: ['dist/**', 'dist-combat/**', 'node_modules/**']
+    // Recovered historical sources are immutable archive data, not active code.
+    ignores: ['dist/**', 'dist-combat/**', 'node_modules/**', 'docs/audit/2027-01-01/recovered/**']
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,
@@ -48,3 +49,4 @@ export default tseslint.config(
     }
   }
 );
+

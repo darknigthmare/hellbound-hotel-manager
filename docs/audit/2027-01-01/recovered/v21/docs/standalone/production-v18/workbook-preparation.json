@@ -1,0 +1,71 @@
+{
+  "edition": "V18",
+  "status": "builder_prepared_waiting_for_real_production_register",
+  "preparedAt": "2026-11-27T08:03:22.879209+00:00",
+  "sourceWorkbook": "docs/standalone/INFERNAL_VERSUS_BIBLE_V17.xlsx",
+  "sourceSha256": "d7e00ef9529d28e8df61ee78a043809418074f4478275c1a60069a5e91295bff",
+  "sourceBytes": 809356,
+  "baselineCommit": "2e85507976a3448e0e881f6eaa7678f7015705f7",
+  "historicalSheets": 72,
+  "historicalTables": 81,
+  "historicalFrozenParts": 226,
+  "expectedFinalSheets": 74,
+  "expectedFinalTables": 83,
+  "workDirectory": "/workspace/scratch/3ca8c3f75b61/workbook-work-v18",
+  "newDeliveryCounts": null,
+  "finalWorkbookCreated": false,
+  "productionRegisterCreated": false,
+  "baselineInspection": {
+    "engine": "Artifact Tool",
+    "range": "Production V17!A1:E26",
+    "preview": "docs/standalone/production-v18/workbook-previews/baseline-production-v17.png",
+    "previewSha256": "4dc94a016fa2df01ec0303edc089639a824f52fd3e08b04f9a63969d05e4ba9e",
+    "visuallyReviewed": true,
+    "reviewer": "/root/bible_v17",
+    "finding": "Imported frozen V17 source. Summary values and long QA scope remain visible without clipped text; inherited burgundy/Arial layout is retained."
+  },
+  "preparationChecks": {
+    "baselineSizeAndHash": "passed",
+    "baselineOOXMLSheetAndTableCounts": "passed",
+    "builderSyntax": "passed",
+    "checkerSyntax": "passed",
+    "inventoryScriptExecuted": "passed",
+    "v18RegisterValidation": "not_run_no_real_register",
+    "v18FormulaChecks": "not_run_no_real_register",
+    "v18Export": "not_run",
+    "v18VisualReview": "not_run"
+  },
+  "preparedFiles": [
+    {
+      "path": "docs/standalone/production-v18/build-bible-v18.mjs",
+      "sha256": "befb6b23df7149a040f2d096109f1f997ead354d7ec009dbd9d22e802b85b5a1",
+      "bytes": 40420
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-ooxml-check.py",
+      "sha256": "9a160f79929750395cc7b83037cd93bd45e61e640e239586b842214660fca3d5",
+      "bytes": 8911
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-inventory.mjs",
+      "sha256": "da064eed89f8cb095157542b6a2a5317c5d757e79482507db1f90c6e582f965f",
+      "bytes": 18996
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-build.md",
+      "sha256": "f4f84fd5c6a8599429441789084f5fd3e025aa2cfdcde31503469d626146b7be",
+      "bytes": 8747
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-coverage-inventory.json",
+      "sha256": "aa872e5f2ec892073c55964df45204a978c410f32d5247e29b42922fc0a61321",
+      "bytes": 228292
+    },
+    {
+      "path": "docs/standalone/production-v18/workbook-coverage-inventory.md",
+      "sha256": "6000e4b8feb9ec55a7a6500c9b18b6d2c5b65ab0c7c77b79b52327fa55ff7bd3",
+      "bytes": 7069
+    }
+  ],
+  "fidelityOneToOneCertified": false
+}

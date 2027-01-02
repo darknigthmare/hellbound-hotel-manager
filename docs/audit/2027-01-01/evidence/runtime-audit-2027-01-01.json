@@ -1,0 +1,261 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Europe/Paris",
+  "repository": "darknigthmare/hellbound-hotel-manager",
+  "commit": "a933259a12cb393577edb5b16e6e31540c706848",
+  "readOnly": true,
+  "scope": "Current master source, pure runtime diagnostics, selected July archive function comparison; no GitHub mutations",
+  "findings": [
+    {
+      "id": "RT-01",
+      "priority": "P1",
+      "type": "Défaut reproduit",
+      "title": "Une chambre redevenue sale ou endommagée peut bloquer Hotel Shift",
+      "finding": "L'identité de mission room:<numéro>:<statut> ne change pas lorsque le besoin se reproduit. Le premier succès enregistre un marqueur définitif; la sélection repropose la chambre mais le deuxième succès est refusé comme déjà récompensé.",
+      "evidence": "Diagnostic exécuté: nettoyage de room:101:messy au jour 1 réussi, même chambre redevenue messy au jour 2 sélectionnée sous le même id et refusée; stock inchangé au second essai. La page Rooms empêche de passer directement une chambre déjà messy/damaged à clean.",
+      "recommendation": "Identifier chaque occurrence d'entretien par un identifiant ou une révision durable créée à l'entrée dans messy/damaged. Conserver l'idempotence par occurrence et prévoir une migration des marqueurs historiques. Un suffixe de jour seul ne couvre pas deux vrais incidents le même jour.",
+      "acceptance": "Deux callbacks du même objectif ne dépensent/récompensent qu'une fois; une nouvelle salissure le même jour et le jour suivant devient accomplissable; export/import conserve cette distinction; le prochain objectif s'affiche après succès.",
+      "validation": "Fonctions réelles exécutées sous Node; parcours UI non exécuté.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/hotel-shift.ts#L300-L334",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/hotel-shift.ts#L373-L379",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/hotel-shift-resolution.ts#L13-L39",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/Rooms.tsx#L52-L66",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/HotelShift.tsx#L398-L440"
+      ]
+    },
+    {
+      "id": "RT-02",
+      "priority": "P1",
+      "type": "Documentation dérivée erronée",
+      "title": "L'annexe réclame 103 illustrations alors que 101 sont déjà raccordées",
+      "finding": "Production illustrations récit est calculé depuis ASSET_COVERAGE.json historique: 129 emplacements, 26 illustrés. Le runtime V4 contient 127 illustrations personnelles pour les mêmes 129 emplacements. L'écart est une source obsolète du générateur, pas 103 assets absents.",
+      "evidence": "Correspondance exécutée id+beat: 103 lignes historiques, 101 déjà registered_v 4, 2 fallback. Le registre total contient 138 images (127 personnelles+11 globales), toutes présentes dans l'arbre Git courant. Le JSON historique annonce aussi 30 stages/6 costumes contre 51/105 actuels.",
+      "recommendation": "Conserver le classeur historique comme preuve; ajouter un erratum au backlog actif et générer désormais la couverture à partir des exports runtime versionnés. Ne pas produire de nouveau les 101 images. La correction active précise husk:rival et sirpentious:intro seulement.",
+      "acceptance": "Le prochain rapport distingue V1 archivé/V3 route/V4 registre; affiche 129, 127, 2 pour le récit personnel et 9 chapitres / 11 images globaux; le mapping de chaque ancienne ligne reste consultable.",
+      "validation": "Comparaison de registres exécutée; existence des 138 chemins vérifiée dans l'arbre Git; qualité graphique non inspectée.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/build-franchise-coverage-workbook.py#L24-L26",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/build-franchise-coverage-workbook.py#L254-L256",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/ASSET_COVERAGE.json",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/campaign-illustrations-v4.ts#L35-L41",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/campaign.ts#L43-L68"
+      ]
+    },
+    {
+      "id": "RT-03",
+      "priority": "P2",
+      "type": "Limite de mécanique actuelle",
+      "title": "Saut et accroupissement ne modifient pas les collisions de frappe",
+      "finding": "Le moteur représente une distance horizontale et une garde; le saut est une action de pose verrouillée. Une frappe à portée touche de la même façon idle, jump et crouch. Les joueurs gardent un ordre gauche/droite et ne se croisent pas.",
+      "evidence": "Diagnostic de light à distance 7: idle 11 dégâts, jump 11, crouch 11; guard 3. La fonction d'impact teste uniquement la portée et la garde; l'état n'a pas d'axe vertical ni de hauteur d'attaque.",
+      "recommendation": "Si le jeu vise un combat avec jeu aérien, définir hauteur/hurtboxes, attaques basses/hautes/aériennes, atterrissage et règles de changement de côté. Sinon clarifier ces commandes comme poses expressives.",
+      "acceptance": "Un cas validé pour coup bas évité en saut, coup haut évité accroupi, anti-air, attaque aérienne et traversée selon les règles retenues; conserver le comportement déterministe des pas de simulation.",
+      "validation": "Diagnostic de dégâts exécuté; absence de dimensions verticales confirmée dans le moteur.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-combat.ts#L64-L101",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-combat.ts#L520-L558",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-combat.ts#L711-L742",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-combat.ts#L885-L911"
+      ]
+    },
+    {
+      "id": "RT-04",
+      "priority": "P2",
+      "type": "Couverture de contenu",
+      "title": "208 sélections ne représentent pas 208 systèmes de combat individuels",
+      "finding": "Le roster contient 45 kits individuels et 163 kits exhibition. Tous utilisent trois catégories d'attaque paramétrées par stats/style; quatre combattants ont une signature mécanique: Vaggie, Mimzy, Blitzø, Sallie May.",
+      "evidence": "Exports runtime comptés, pas déduits d'une feuille ancienne. Les profils individuels ont bien identité, noms de coups et réglages; ils ne sont pas absents.",
+      "recommendation": "Prioriser les identités à individualiser et définir pour chacune une différence vérifiable de portée, timing, ressource ou règle. Documenter séparément présence au roster, kit individualisé et système signature.",
+      "acceptance": "Une matrice par personnage indique le niveau effectif de kit, les tests de comportement distinctif, le périmètre Simulation AU et les assets associés.",
+      "validation": "Comptage des exports exécuté; revue de portée/timing commune.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/roster.ts#L20-L134",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-combat.ts#L147-L211",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-combat.ts#L290-L305"
+      ]
+    },
+    {
+      "id": "RT-05",
+      "priority": "P2",
+      "type": "Couverture artistique",
+      "title": "La plupart des costumes sont des illustrations statiques",
+      "finding": "105 costumes sont sélectionnables via le registre;99 ont staticReadyOnly et réutilisent ready pour toute action.78 viennent de la réserve. Les 6 autres reposent sur plusieurs poses clés, ce qui ne certifie pas des cycles complets. Stella garde son portrait historique;6 autres combattants sont explicitement en fallback de poses.",
+      "evidence": "costumePose retourne immédiatement outfit.ready pour staticReadyOnly. Les lacunes Glam strike et Carmilla loose-hair crouch existent encore; absence d'une pose individuelle supplémentaire ne signifie pas absence des banques atlas.",
+      "recommendation": "Produire des cycles cohérents pour les apparences prioritaires, ou garder l'étiquette illustration statique. Séparer dans le backlog pose clé, cycle, atlas, fallback et costume.",
+      "acceptance": "Revue visuelle idle/marche/garde/attaque/hit/KO/saut pour chaque costume prioritaire; cohérence d'incarnation et aucune inflation des compteurs via réutilisation de la même image.",
+      "validation": "Comptage exécuté et routage des poses lu; pas de certification visuelle.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/infernal-appearances.ts#L36-L97",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/infernal-appearances.ts#L119-L141",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/infernal-appearances.ts#L198-L200",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/infernal-appearances.ts#L296-L330"
+      ]
+    },
+    {
+      "id": "RT-06",
+      "priority": "P2",
+      "type": "Couverture artistique",
+      "title": "43 finishers nommés, seulement 5 poses d'impact dédiées",
+      "finding": "Le registre déclare 43 finitions,8 familles d'effet et une séquence commune de 1 500 ms.5 ont un impactSprite propre; Lucifer possède un accessoire séparé.38 finitions fonctionnent avec les autres poses/effets, sans pose d'impact dédiée.",
+      "evidence": "Le déclenchement exige une entrée de registre et un KO de match; on ne peut pas extrapoler une finition unique à chacun des 208 combattants.",
+      "recommendation": "Distinguer finisher jouable commun, pose dédiée et animation spécifique. Prioriser un petit lot de storyboards, poses d'impact et transitions propres.",
+      "acceptance": "Pour chaque finition livrée: déclenchement, timing, rendu de chaque costume, accessoire, pause/reprise et mode mouvement réduit validés; compteur distinct des assets uniques.",
+      "validation": "Registre et chronologie lus/comptés; rendu non inspecté.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/infernal-finishers.ts#L3-L66",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/components/PentagramLiveFight.tsx#L335-L351",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/components/PentagramLiveFight.tsx#L999-L1006"
+      ]
+    },
+    {
+      "id": "RT-07",
+      "priority": "P2",
+      "type": "Couverture narrative",
+      "title": "Deux illustrations personnelles restent sur fallback; l'étendue des récits doit rester explicite",
+      "finding": "43 routes personnelles V3 ont 3 chapitres chacune (129).127 des 129 beats intro/rival/ending disposent d'une illustration V4; manquent husk:rival et sirpentious:intro. La campagne globale a 9 chapitres et 11 images.165 des 208 combattants n'ont pas de route personnelle; parmi les 45 kits individuels, seuls Marlow/Ember sont sans route.",
+      "evidence": "Les absences se traduisent par fond de scène+portraits dans NarrativeArt. Elles ne bloquent pas le récit. Les routes sont linéaires, ce qui constitue le format actuel plutôt qu'un bug. Le README de livraison V5 consigne les deux scènes manquantes comme refusées par le générateur et non relancées: leur blocage est documenté, ce ne sont pas simplement deux exports oubliés.",
+      "recommendation": "Conserver le statut de blocage des deux scènes dans le backlog. Si la couverture des 43 routes reste la cible, décider du traitement de ces scènes dans le cadre autorisé avant tout nouveau chantier; aucune relance automatique ne découle de cet audit. Décider séparément si les 163 exhibition et les deux personnages AU doivent recevoir un récit; ne pas créer un backlog de 165 routes sans décision de portée.",
+      "acceptance": "129/129 beats personnels si décidés, sources/assets présents et alt renseigné; filtrage saison 2 et version de route préservés; narration globale conservée.",
+      "validation": "Comptage exécuté et 138 chemins existants dans Git.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/campaign.ts#L9-L40",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/campaign-illustrations-v4.ts",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/RunInterlude.tsx#L21-L45",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/RunInterlude.tsx#L85-L111",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/docs/standalone/README.md#L168-L174"
+      ]
+    },
+    {
+      "id": "RT-08",
+      "priority": "P2",
+      "type": "Entrées utilisateur",
+      "title": "Aucun support manette natif ou remappage persistant dans le runtime inspecté",
+      "finding": "Les entrées de combat combinent clavier à touches fixes et pointeur/tactile. La recherche sur tous les fichiers runtime src ne trouve ni getGamepads ni événements de manette; les options de sauvegarde n'ont pas de profils de touches.",
+      "evidence": "Les handlers keyboard/pointer sont présents; ce constat ne nie pas l'usage éventuel d'une émulation clavier externe.",
+      "recommendation": "Ajouter une abstraction d'actions, détection 2 manettes, mapping/rebinding et retour d'état de connexion si ce périphérique fait partie de la cible.",
+      "acceptance": "Deux joueurs simultanés, déconnexion/reconnexion, pause, finisher, menus et accents AZERTY/QWERTY testés; mapping enregistré et restaurable.",
+      "validation": "Recherche complète des sources téléchargées et lecture des bindings; aucun périphérique réel testé.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/components/PentagramLiveFight.tsx#L213-L244",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/components/PentagramLiveFight.tsx#L711-L834",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/progression.ts#L22-L31"
+      ]
+    },
+    {
+      "id": "RT-10",
+      "priority": "P2",
+      "type": "Limite de persistance",
+      "title": "Le profil standalone cesse d'accepter des résultats après 10 000 duels",
+      "finding": "applyMatchResult refuse un nouveau résultat quand processedResultIds atteint 10 000, avec invitation à exporter puis démarrer un nouveau profil. L'export seul ne libère pas la capacité du profil existant.",
+      "evidence": "Limite intentionnelle et explicite, non une corruption. Déduplication, validation et atomicité existent déjà.",
+      "recommendation": "Prévoir avant ce seuil une migration/compaction du journal qui conserve totaux, déblocages, parcours et protection contre doublons; afficher la capacité restante si la limite reste assumée.",
+      "acceptance": "Un profil au seuil continue ou guide clairement une migration sans perte de collection; un callback déjà traité ne double pas les gains après compaction.",
+      "validation": "Branche de code lue; pas de 10 000 parties jouées.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/progression.ts#L12-L16",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/progression.ts#L310-L320"
+      ]
+    },
+    {
+      "id": "RT-11",
+      "priority": "P2",
+      "type": "Couverture audio",
+      "title": "La bande musicale existe; la couche de feedback sonore de combat reste à faire",
+      "finding": "Le système inspecté synthétise et joue une musique d'arène avec worker/cache/pause. Il ne contient pas de raccord des événements frappe, garde, KO ou dialogues à une banque de bruitages/voix; le réglage utilisateur est principalement soundtrack on/off.",
+      "evidence": "Le hook reçoit une partition de scène et gère une source de buffer; les options ne distinguent pas musique/effets/voix. Aucun audio n'a été généré, transcrit ou téléchargé pour cet audit.",
+      "recommendation": "Définir des événements audio et un mixage séparé musique/effets/voix, avec contenus originaux ou fournis autorisés. Prioriser hit/block/KO et navigation.",
+      "acceptance": "Feedback distinct, pas de doublon après pause/reprise, mute par catégorie et volumes cohérents; sous-titres si des voix sont ajoutées.",
+      "validation": "Analyse d'intégration seulement; aucune écoute ou génération.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/components/usePentagramCombatSoundtrack.ts#L29-L41",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/components/usePentagramCombatSoundtrack.ts#L143-L166",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/progression.ts#L22-L31",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/InfernalVersus.tsx#L461-L486"
+      ]
+    },
+    {
+      "id": "RT-12",
+      "priority": "P2",
+      "type": "Fonction historique partiellement remplacée",
+      "title": "CampaignRuns: sauvegardes solides, mais pas de vrais slots de campagne locaux",
+      "finding": "Le manager dispose de sauvegarde centrale, export/import versionné, snapshots de récupération et cloud optionnel. Le module historique juillet promettait captures nommées, tags, comparaison et restauration des états de tous modules; cet ensemble n'est pas réimplémenté.",
+      "evidence": "Un STORAGE_KEY central et au plus 5 snapshots de récupération; Settings expose export/import et récupération, pas un gestionnaire de slots nommés.",
+      "recommendation": "Conserver l'archive et décider si des slots nommés restent nécessaires. Réutiliser le format de backup transactionnel actuel, sans réintroduire aveuglément les anciens localStorage séparés.",
+      "acceptance": "Deux campagnes nommées sont indépendantes; aperçu avant restauration, inventaire compris, import invalide sans mutation, migration documentée.",
+      "validation": "Comparaison documentaire et lecture du runtime.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/db/localDb.ts#L33-L35",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/Settings.tsx#L191-L238",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/Settings.tsx#L282-L288"
+      ],
+      "historicalSource": "audit/library/july_text/hellbound-campaign-runs-patch/docs/campaign-runs-save-slots.md"
+    },
+    {
+      "id": "RT-13",
+      "priority": "P2",
+      "type": "Fonction historique partiellement remplacée",
+      "title": "SupplyChain: stocks et achats présents, prévisions avancées absentes",
+      "finding": "Resources gère bar/clean/food, ledger, achats atomiques et limites de capacité. Le forecast à 7 jours, les stocks privacy/linge/matériaux, commandes et simulations de pénurie détaillées de l'archive juillet ne sont pas présents sous cette forme.",
+      "evidence": "Le coût journalier est appliqué par campaign-day; ce n'est pas une projection future par catégorie ni une chaîne logistique séparée.",
+      "recommendation": "Reprendre les besoins, pas les anciens fichiers: d'abord une projection lisible et sans mutation des dépenses/stocks à 7 jours, puis décisions d'achat et conséquences intégrées au modèle actuel.",
+      "acceptance": "Le forecast n'altère pas la sauvegarde; hypothèses visibles; écarts aux jours réellement simulés expliqués; aucune double dépense.",
+      "validation": "Comparaison documentaire et code.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/Resources.tsx#L15-L20",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/Resources.tsx#L47-L100",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/campaign-day.ts#L36-L49"
+      ],
+      "historicalSource": "audit/library/july_text/hellbound-supply-chain-patch/docs/supply-chain-budget-system.md"
+    },
+    {
+      "id": "RT-14",
+      "priority": "P2",
+      "type": "Fonction historique partiellement remplacée",
+      "title": "CanonGuardian: contrôles dispersés, audit global interactif non retrouvé",
+      "finding": "Le codex actuel annonce explicitement une vérification des métadonnées des seules entrées visibles, avec corrections manuelles. Des gardes existent dans imports/timeline/règles, mais le rapport global personnages/relations/économie/modules et les corrections proposées de Canon Guardian 2.0 ne sont pas restaurés comme module.",
+      "evidence": "L'UI dit ne pas auditer personnages, factions et relations et ne pas prouver la vérité d'une citation. Il serait erroné d'appeler le scanner courant une certification canon complète.",
+      "recommendation": "Fédérer les validations existantes dans un rapport non destructif, avec provenance, portée/spoilers et correction explicite; ne jamais inventer une référence.",
+      "acceptance": "Rapport global reproductible; chaque règle montre entité et preuve; simulation et canon séparés; correctifs prévisualisés et réversibles; aucun canon inféré d'un score.",
+      "validation": "Lecture de l'UI/validations et archive.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/pages/LoreCodex.tsx#L438-L450",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/lore-validation.ts",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/export-import.ts#L1033-L1042"
+      ],
+      "historicalSource": "audit/library/july_text/hellbound-canon-guardian-patch/docs/canon-guardian-system.md"
+    },
+    {
+      "id": "RT-09",
+      "priority": "P3",
+      "type": "Périmètre optionnel",
+      "title": "Le combat reste local/IA; sauvegarde cloud ne signifie pas multijoueur",
+      "finding": "Les 9 modes standalone contiennent versus/local/training/parcours, sans mode réseau. Aucun WebSocket/RTCPeerConnection ou protocole de synchronisation de combat n'est déclaré dans src. Le journal de résultat n'enregistre pas une séquence complète d'entrées permettant un replay.",
+      "evidence": "Les sous-pas du moteur sont déterministes, mais cela ne suffit pas à constituer rollback netcode, matchmaking ou replay. Le réseau identifié est la sauvegarde Supabase du manager.",
+      "recommendation": "Décider si le multijoueur et les replays sont dans la cible avant tout chantier. Si oui: contrat d'entrée/horloge, version de règles, replay reproductible, puis transport et récupération de désynchronisation.",
+      "acceptance": "Replay d'un même input-log identique entre exécutions; pertes/latence/reconnexion éprouvées pour un éventuel mode réseau.",
+      "validation": "Recherche runtime; aucune connexion réseau de jeu tentée.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/standalone/progression.ts#L8-L19",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-combat.ts#L279-L283",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/lib/pentagram-combat.ts#L1006-L1066",
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/src/cloudAccount.ts"
+      ]
+    },
+    {
+      "id": "RT-15",
+      "priority": "P3",
+      "type": "Fonction historique absente",
+      "title": "Le pack desktop Tauri n'est pas dans la livraison courante",
+      "finding": "L'arbre courant ne contient ni src-tauri ni moteur/page Tauri et package.json ne déclare pas les commandes/dependencies desktop de l'archive. La cible actuelle est React/Vite navigateur.",
+      "evidence": "Recherche de l'arbre Git complet non tronqué et scripts npm. Aucun exécutable natif n'a été inspecté.",
+      "recommendation": "Conserver le pack historique et décider la cible desktop avant réintégration; adapter ensuite config, stockage et builds OS aux sources actuelles.",
+      "acceptance": "Build natif reproductible par OS ciblé, migration de sauvegarde navigateur, import/export et données conservées après mise à jour.",
+      "validation": "Inventaire Git et scripts; pas de build Tauri.",
+      "sources": [
+        "https://github.com/darknigthmare/hellbound-hotel-manager/blob/a933259a12cb393577edb5b16e6e31540c706848/package.json"
+      ],
+      "historicalSource": "audit/library/july_text/hellbound-tauri-desktop-patch/docs/tauri-desktop-pack.md"
+    }
+  ]
+}

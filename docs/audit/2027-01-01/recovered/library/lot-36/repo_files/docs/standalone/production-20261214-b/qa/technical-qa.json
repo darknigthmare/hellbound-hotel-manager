@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "status": "passed",
+  "command": "npm run qa",
+  "exitCode": 0,
+  "log": "docs/standalone/production-20261214-b/qa/npm-qa-final.log",
+  "typecheck": "passed",
+  "lint": "passed",
+  "tests": {
+    "suites": 51,
+    "passed": 443,
+    "failed": 0
+  },
+  "managerBuild": "passed",
+  "standaloneBuild": "passed",
+  "standaloneIntegrity": {
+    "verifiedFiles": 1383,
+    "bytes": 988657344,
+    "manifest": "docs/standalone/production-20261214-b/qa/standalone-manifest.json",
+    "manifestSha256": "9f6751e63dda1136cfb20401d6fa4ff15e260715b3d5aacd6ac844d47f9ab17f"
+  },
+  "activeAssets": {
+    "command": "node scripts/audit-infernal-assets.mjs",
+    "status": "passed",
+    "report": "docs/standalone/ASSET_COVERAGE.json",
+    "trackedPublicFiles": 1346,
+    "trackedPublicFilesMissing": [],
+    "materializedPublicFiles": 1379,
+    "publicFilesOmittedFromDistribution": []
+  },
+  "sourceHashes": {
+    "src/components/PentagramLiveFight.tsx": "57810078b1c748c25d38c6b7b9a328dbaf85ded14d83be423376b0bdff45b0de",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/infernal-pose-anchors.ts": "29ac44950e727f97866cc73ef56a6c55ebf31f8ed154fe82984e4e1c8d21bfbb",
+    "src/lib/pentagram-stages.ts": "bd7ab8cf12bf12cbf14339d31816dc1a4a8fa0fd1ccbf4c55481639a1b775f57",
+    "src/styles/pentagram-arena.css": "f78b0ac2971fb4d9de01b1a2925d6f0889fb2b47cca3ce6006aa914454df7d7d",
+    "src/styles/infernal-authored-poses.css": "9ec14d1aa563bf31fe62c8a3b235bff7523db1137642d356c7a358afc8d09ac7",
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "art/infernal-versus/production/reserve-assets.json": "f32b564629b284b4c708403ef31b1f5ee086000a10ff9ed30ee6874b969865aa",
+    "scripts/audit-infernal-assets.mjs": "06e2e591ab46e40f5b9d9422b450d7b1ff8853f074a6c369e4177538d10cce36"
+  },
+  "warnings": [
+    "Vite warns about existing JavaScript chunks larger than 500 kB.",
+    "npm reports the host http-proxy environment option as deprecated."
+  ],
+  "environment": "Full public tree materialized; ordinary npm run qa commands. dist and dist-combat output directories are symlinked into /tmp for workspace capacity. No public assets filtered and no Vite build config altered.",
+  "limitations": [
+    "Browser review used the Vite development server; this report verifies compiled distributions and their hashes.",
+    "The final catalogue marks checked drawings after capture; capture-source hashes therefore remain separate from final compiled-source hashes.",
+    "Historical sparse PNG masters are reported as tracked but not materialized, not as pixel-reviewed."
+  ]
+}

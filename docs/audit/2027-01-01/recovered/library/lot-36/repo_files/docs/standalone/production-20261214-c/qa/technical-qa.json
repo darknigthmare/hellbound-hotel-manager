@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "status": "passed",
+  "execution": "The six package.json npm run qa steps were executed separately, in their original order, with their ordinary commands and configs.",
+  "literalNpmRunQaInvoked": false,
+  "steps": [
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "elapsedSeconds": 9.63,
+      "log": "docs/standalone/production-20261214-c/qa/npm-typecheck.log"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "elapsedSeconds": 19.02,
+      "log": "docs/standalone/production-20261214-c/qa/npm-lint.log"
+    },
+    {
+      "command": "npm run test",
+      "exitCode": 0,
+      "elapsedSeconds": 105.37,
+      "log": "docs/standalone/production-20261214-c/qa/npm-test.log"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "elapsedSeconds": 19.74,
+      "log": "docs/standalone/production-20261214-c/qa/npm-build.log"
+    },
+    {
+      "command": "npm run build:standalone",
+      "exitCode": 0,
+      "elapsedSeconds": 15.62,
+      "log": "docs/standalone/production-20261214-c/qa/npm-build-standalone.log"
+    },
+    {
+      "command": "npm run check:standalone",
+      "exitCode": 0,
+      "elapsedSeconds": 1.57,
+      "log": "docs/standalone/production-20261214-c/qa/npm-check-standalone.log"
+    }
+  ],
+  "resolvedInitialFailures": [
+    {
+      "command": "npm run lint",
+      "exitCode": 1,
+      "elapsedSeconds": 17.55,
+      "log": "docs/standalone/production-20261214-c/qa/npm-lint-first-attempt.log",
+      "resolution": "Removed one unused variable from the new Bible authoring helper; no runtime behavior changed."
+    }
+  ],
+  "typecheck": "passed",
+  "lint": "passed",
+  "tests": {
+    "suites": 51,
+    "passed": 443,
+    "failed": 0
+  },
+  "managerBuild": "passed",
+  "standaloneBuild": "passed",
+  "standaloneIntegrity": {
+    "verifiedFiles": 1397,
+    "bytes": 999388574,
+    "manifest": "docs/standalone/production-20261214-c/qa/standalone-manifest.json",
+    "manifestSha256": "48bf2ad89f7b4471b4fee896f4c40e0a76c930983bfbc08c779b505103736895"
+  },
+  "activeAssets": {
+    "command": "node scripts/audit-infernal-assets.mjs",
+    "status": "passed",
+    "report": "docs/standalone/ASSET_COVERAGE.json",
+    "trackedPublicFiles": 1379,
+    "trackedPublicFilesMissing": [],
+    "materializedPublicFiles": 1393,
+    "publicFilesOmittedFromDistribution": [],
+    "publicFilesChangedDuringCopy": []
+  },
+  "publicCopyVerification": {
+    "manager": {
+      "materializedPublicFiles": 1393,
+      "publicFilesOmittedFromDistribution": [],
+      "publicFilesChangedDuringCopy": []
+    },
+    "standalone": {
+      "materializedPublicFiles": 1393,
+      "publicFilesOmittedFromDistribution": [],
+      "publicFilesChangedDuringCopy": []
+    }
+  },
+  "sourceHashes": {
+    "src/components/PentagramLiveFight.tsx": "57810078b1c748c25d38c6b7b9a328dbaf85ded14d83be423376b0bdff45b0de",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/infernal-pose-anchors.ts": "29ac44950e727f97866cc73ef56a6c55ebf31f8ed154fe82984e4e1c8d21bfbb",
+    "src/lib/pentagram-stages.ts": "a0749e7d97bf3173378d3462d5d1454a02efebf417daed91954e3a82830966cf",
+    "src/styles/pentagram-arena.css": "3488cfc14d39f702de7e4fb7f9516dd9c20201bdb64ef1bdd73e99aa9aa151f3",
+    "src/styles/infernal-authored-poses.css": "ff580b674165bf8269459031addf800e95a077a9046601e9c97538c8d7797da5",
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/tests/standalone-progression.test.ts": "9a60f0608b69168287fc1fbc894502343889173f21245272fe825524ecb74204",
+    "art/infernal-versus/production/reserve-assets.json": "28d4dfa5cadabb684e60087ee312ac66ad910bc55d0410487c561d681b3c8215",
+    "scripts/audit-infernal-assets.mjs": "06e2e591ab46e40f5b9d9422b450d7b1ff8853f074a6c369e4177538d10cce36",
+    "package.json": "e00b540ef924857bd308c8168294091d641a8401f8677be2f3a619fc58b3461f",
+    "vite.config.ts": "e231111484e7e1244bd4f780ed9e5af03b2b49794af535138521a988844be4bd",
+    "tsconfig.json": "e6ac431e2ce5d315fb368a7b1d91a12080cf08efa3b68da2d93f313b9dd92dbf",
+    "docs/standalone/production-20261214-c/build-bible-20261214-c.mjs": "ad34a20efa1ae1709332c424e5e2b4a0097d99da39f1e68e7ab141d1fb366218"
+  },
+  "warnings": [
+    "Existing Vite JavaScript chunks exceed the recommended 500 kB size.",
+    "npm reports the host http-proxy environment option as deprecated."
+  ],
+  "environment": "Full public tree copied by ordinary Vite builds, no asset filtering and no configuration edits. Output directories symlink to temporary storage. Manager output removed after successful verification before compiling standalone to bound memory/storage.",
+  "limitations": [
+    "Browser review used the Vite development server; this report verifies compiled distributions and their integrity.",
+    "Capture-time catalogue hashes predate the final inGameChecked metadata; compiled-source hashes are recorded separately.",
+    "Historical sparse masters are identified as tracked but not materialized, not as visually reviewed.",
+    "Compiled outputs are reproducible and removed after verification; their manifest and logs are retained. The delivery is source/assets, not an uploaded production build."
+  ]
+}

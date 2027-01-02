@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "edition": "V20",
+  "date": "2026-11-27",
+  "producer": "canon_pilote_s1",
+  "corrections": [
+    {
+      "id": "news666-pilot-room-v2",
+      "assetId": "news666-pilot-room",
+      "stageId": "news666-pilot",
+      "kind": "stage",
+      "continuity": "pilot_legacy",
+      "episode": "PILOT-2019",
+      "status": "accepted_candidate_not_promoted",
+      "recommendPromotion": true,
+      "attemptCount": 1,
+      "generationTool": "image_gen built-in",
+      "candidate": {
+        "path": "production/v20/environment/corrections/news666-pilot-room-v2.png",
+        "bytes": 1852705,
+        "sha256": "1c58c3ec46425201654f73cc5000dc30ca951adb5428f8843dc7c0d86824b61a"
+      },
+      "prompt": {
+        "path": "production/v20/environment/corrections/news666-pilot-room-v2.txt",
+        "bytes": 2307,
+        "sha256": "4b53d56ea5de343d34b67887c1f7bf463303479b656c5d66043822d791a7eba1"
+      },
+      "sourceMaster": {
+        "path": "production/v20/environment/masters/news666-pilot-room.png",
+        "bytes": 2058941,
+        "sha256": "6e5aca44aee6b87a929e9237660626d20905f5153957b1cb00666aa31f6470c6"
+      },
+      "sourceMasterSha256Before": "6e5aca44aee6b87a929e9237660626d20905f5153957b1cb00666aa31f6470c6",
+      "sourceMasterUnchanged": true,
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=Zlmswo0S0e0",
+          "kind": "official_pilot_episode",
+          "title": "Hazbin Hotel · pilote officiel 2019",
+          "nativeImagesActuallyViewed": [
+            {
+              "path": "production/v20/environment/references/666-news-studio-pilot-360s.png",
+              "bytes": 70885,
+              "sha256": "bbc3888164e20c28b53a31b9c0fad5ad269895885308cf470cab2f1d9b917345"
+            },
+            {
+              "path": "production/v20/environment/references/666-news-floor-pilot-500s.png",
+              "bytes": 65916,
+              "sha256": "dd4ab48ebbfdfcfbbb4f4bb2ac5fa29d82925526dcc252a6c00d7bf48c2e61fc"
+            },
+            {
+              "path": "production/v20/environment/references/666-news-desk-pilot-330s.png",
+              "bytes": 78750,
+              "sha256": "0e48154b3c1a76bad9058ddf24781553c8fd1ef7544ef4c1a3b61f444d59fe01"
+            }
+          ]
+        }
+      ],
+      "requestedCorrections": [
+        "Remplacer l’enseigne murale gauche 666 NEWS par le pictogramme interdiction de fumer visible dans le plan source.",
+        "Teinter en rouge les lentilles des trois projecteurs, sans recolorer le bureau ou l’écran vert."
+      ],
+      "visualReview": {
+        "performed": true,
+        "sourceFramesViewedBeforeEdit": true,
+        "candidateViewedAfterEdit": true,
+        "status": "corrections_visible_no_layout_regression_observed",
+        "findings": [
+          "Le panneau gauche contient une cigarette et un cercle rouge barré ; l’ancien 666 NEWS mural et sa flèche sont absents.",
+          "Les lentilles du projecteur suspendu en haut à gauche et des deux projecteurs sur pied sont rouges avec des rehauts rosés.",
+          "Le logo rond cyan 666 NEWS du bureau, les éléments jaunes de sa façade, l’écran vert, les deux sièges, le moniteur et le panneau ON AIR sont conservés dans leur implantation.",
+          "La bande de plancher au premier plan reste continue, vide et lisible pour le combat.",
+          "Aucun personnage, collage, nouvelle coupure du bureau ni nouvelle obstruction du sol observé."
+        ],
+        "remainingLimitations": [
+          "Le pictogramme est reconstruit lisiblement ; son dessin exact et le petit texte de la capture native ne sont pas transcrits au pixel près.",
+          "Disposition des sièges, éclairages et câbles, emblèmes et extension du plancher restent des adaptations déjà signalées dans la revue V20.",
+          "L’édition peut redessiner de petits traits ou textures au-delà des deux zones demandées ; aucune identité pixel à pixel avec le master précédent n’est revendiquée."
+        ]
+      },
+      "technicalReview": {
+        "nativePngPreserved": true,
+        "dimensions": [
+          1672,
+          941
+        ],
+        "mode": "RGB",
+        "alphaExtrema": [
+          255,
+          255
+        ],
+        "sameCanvasDimensionsAsSourceMaster": true,
+        "pngDecodeVerified": true,
+        "creativePixelProcessingOutsideImagegen": false,
+        "masterReplaced": false,
+        "exportReplaced": false,
+        "catalogModified": false,
+        "browserChecked": false,
+        "inGameChecked": false
+      },
+      "fidelityOneToOneCertified": false,
+      "auditTargetIds": [
+        "HH19-STAGE-P-NEWS"
+      ]
+    }
+  ],
+  "count": 1
+}

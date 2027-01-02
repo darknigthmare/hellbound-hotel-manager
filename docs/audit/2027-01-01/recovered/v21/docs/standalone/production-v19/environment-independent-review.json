@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-27",
+  "reviewerAgent": "hazbin_lore_audit",
+  "reviewRole": "independent_visual_review",
+  "scope": "Deux sorties raster V19, comparées directement aux deux peintures de production fournies. Pas de recette navigateur ni de certification 1:1.",
+  "source": {
+    "url": "https://spectralbeacon.artstation.com/projects/bav2qG",
+    "title": "Hazbin Hotel: Husk Bar Backgrounds",
+    "kind": "primary_production_portfolio",
+    "continuity": "pilot_legacy",
+    "credits": "Designs Shannon Jordan ; encrage et peinture Nicholas (Cole) Jordan ; enseigne créditée Shannon Allen sur le portfolio.",
+    "qualification": "La page attribue explicitement le travail au pilote ; elle distingue aussi des révisions de peinture, donc l’usage d’une peinture ne prouve pas à lui seul le plan final diffusé."
+  },
+  "method": [
+    "Inspection directe des quatre images avec view_image, référence puis sortie pour chaque cible.",
+    "Lecture de la page du portfolio primaire.",
+    "Contrôle non destructif du format, des dimensions, de l’alpha et du SHA-256. Aucune retouche ou transformation de pixel."
+  ],
+  "assets": [
+    {
+      "assetId": "husk-bar-pilot-room",
+      "decision": "accepted_with_limits",
+      "deliveryRole": "single_plane_same_camera_narrative_background",
+      "sourceFile": {
+        "path": "/workspace/scratch/52d92eacad9f/hellbound-hotel-manager/production/v19/environment/references/nicholas-cole-jordan-hi-14-wm.jpg",
+        "sha256": "be609a0a1ea7de2446ed5bae67e81cb3eeaa6f2c8b83bf7fb87394b10269a702",
+        "dimensions": [
+          1920,
+          1079
+        ],
+        "mode": "RGB"
+      },
+      "candidateFile": {
+        "path": "/workspace/scratch/52d92eacad9f/generated_images/exec-f331a359-a455-47b8-afb1-a4843b214ff6.png",
+        "sha256": "0e3fb81e6439e243daa8d4d2dc0f977051b67c0f95d29073478d77df4a01f897",
+        "dimensions": [
+          1673,
+          940
+        ],
+        "mode": "RGB"
+      },
+      "matchedFeatures": [
+        "Composition inclinée et cadre général du bar reconnaissables : tonneau à gauche, vitraux verts/jaunes, comptoir à droite, mur de pierre et plancher.",
+        "Grand crâne à bois et petits crânes aux yeux verts, colonnes osseuses entourées de serpents et enseignes frontales présents.",
+        "Les trois panneaux de cartes lumineux au bas du comptoir, les bouteilles et la lueur verte des bords du décor sont conservés."
+      ],
+      "observedDifferences": [
+        "La position et l’échelle relatives du comptoir et du grand crâne diffèrent légèrement ; les contours ne se superposent pas à la référence.",
+        "Le tracé des bois, des crânes, des pierres, des vitraux et des bouteilles est redessiné et comporte des écarts locaux.",
+        "Les verts sont plus saturés et plusieurs zones de bois et de pierre sont plus chaudes/lumineuses.",
+        "Le microlettrage des panneaux et les écritures secondaires ne sont pas identiques ; ne pas certifier leur transcription exacte.",
+        "Le cadre n’est pas strictement 1920×1080 comme la référence : la sortie est 1673×940."
+      ],
+      "technicalAssessment": {
+        "imagePresent": true,
+        "opaqueBackgroundAppropriate": true,
+        "newParallaxLayers": 0,
+        "runtimeFloorAlignmentVerified": false,
+        "browserReviewPerformed": false
+      },
+      "blockers": [],
+      "remainingValidation": [
+        "Vérifier l’affichage contain/cadrage dans la galerie ou le stage choisi.",
+        "Si utilisé en duel, contrôler les appuis des combattants sur cette perspective inclinée ; aucun test de placement n’a été fait ici."
+      ],
+      "fidelityOneToOneCertified": false
+    },
+    {
+      "assetId": "husk-blackjack-sign-pilot",
+      "decision": "accepted_with_limits",
+      "deliveryRole": "isolated_static_prop",
+      "sourceFile": {
+        "path": "/workspace/scratch/52d92eacad9f/hellbound-hotel-manager/production/v19/environment/references/nicholas-cole-jordan-hi-10-wm.jpg",
+        "sha256": "7831eb15e754963bcfa3b9abd10b79b6f721fc22e09d365f577e615aab93df3c",
+        "dimensions": [
+          1920,
+          834
+        ],
+        "mode": "RGB"
+      },
+      "candidateFile": {
+        "path": "/workspace/scratch/52d92eacad9f/generated_images/exec-b74f8891-75ba-4db7-b0de-5a95712d25c2.png",
+        "sha256": "55f8f24cc1a814e74dbde2b324b4ef300fb40c3591b3971952f9c91c09202269",
+        "dimensions": [
+          1902,
+          827
+        ],
+        "mode": "RGBA",
+        "alpha": {
+          "extrema": [
+            0,
+            255
+          ],
+          "boundsAt1": [
+            33,
+            23,
+            1865,
+            776
+          ],
+          "boundsAt128": [
+            41,
+            138,
+            1862,
+            717
+          ],
+          "pixelsAt0": 631846,
+          "pixelsAt255": 1221,
+          "pixelsAtLeast250": 919607,
+          "pixelsAtLeast128": 926063,
+          "pixelsBetween1And127": 15045,
+          "cornerValues": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "matchedFeatures": [
+        "Lettrage principal BLACKJACK lisible et correctement orthographié ; neuf pastilles COME & PLAY dans le bon ordre.",
+        "Grandes lettres dorées/orangées, ombres biseautées, fond étoilé violet et support rectangulaire allant du bordeaux au bleu-vert conservés.",
+        "Enseigne isolée, sans le comptoir ni le mur du plan de référence ; marge transparente visible."
+      ],
+      "observedDifferences": [
+        "Proportions, inclinaisons et contours des lettres sont redessinés ; ne pas annoncer une typographie identique pixel à pixel.",
+        "La forme et les proportions du support et de l’étoile diffèrent légèrement. La source coupe le haut du support ; le bord supérieur complet de la sortie n’est donc pas entièrement prouvé par ce seul cadrage.",
+        "Le rendu est plus lumineux et plus saturé que le plan source.",
+        "L’alpha comporte des pixels très faibles à distance de la silhouette principale ; les coins sont transparents et la forme visible reste à l’intérieur du cadre. La majorité de l’intérieur est proche de 253–254 plutôt que 255."
+      ],
+      "technicalAssessment": {
+        "imagePresent": true,
+        "realAlphaPresent": true,
+        "cornerAlphaZero": true,
+        "opaqueEdgeClippingAt128": false,
+        "alphaNoisePreserved": true,
+        "rasterRetouchPerformed": false,
+        "browserReviewPerformed": false
+      },
+      "blockers": [],
+      "remainingValidation": [
+        "Vérifier le détourage sur fond clair et sombre dans le rendu cible.",
+        "Conserver la réserve sur le bord supérieur si la seule référence reste ce plan recadré ; rechercher une vue de production complète pour une validation géométrique finale."
+      ],
+      "fidelityOneToOneCertified": false
+    }
+  ],
+  "summary": {
+    "reviewedCandidates": 2,
+    "acceptedWithLimits": 2,
+    "blocked": 0,
+    "newDrawingsGeneratedByReviewer": 0,
+    "pixelExactMatches": 0,
+    "newParallaxLayers": 0,
+    "fidelityOneToOneCertified": false
+  },
+  "coverageBoundary": "Ces deux décisions permettent une intégration comme candidats statiques avec réserves documentées. Le handoff final doit citer les chemins de livraison ; l’audit de couverture n’est pas automatiquement modifié par cette revue."
+}

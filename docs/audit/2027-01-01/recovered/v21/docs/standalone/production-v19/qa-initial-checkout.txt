@@ -1,0 +1,139 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 qa
+> npm run typecheck && npm run lint && npm run test && npm run build && npm run build:standalone && npm run check:standalone
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 lint
+> eslint . --max-warnings=0
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 test
+> vitest run --maxWorkers=1
+
+
+ RUN  v4.1.10 /workspace/scratch/52d92eacad9f/hellbound-hotel-manager
+
+ ❯ src/tests/accessibility.test.tsx (11 tests | 3 failed) 11798ms
+     × presents Pentagram Arena as a distinct, lore-safe playable combat prototype 5140ms
+     × keeps the Arena safe when no timeline-eligible fighter exists 52ms
+     × renders the extension manager with a unique, labelled content-pack switch 27ms
+ ❯ src/tests/hazbin-sprite-manifest.test.ts (0 test)
+ ❯ src/tests/hazbin-animation-banks.test.ts (0 test)
+ ❯ src/tests/helluva-animation-banks.test.ts (0 test)
+ ❯ src/tests/hazbin-cinematic-banks.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/tests/hazbin-animation-banks.test.ts [ src/tests/hazbin-animation-banks.test.ts ]
+Error: ENOENT: no such file or directory, open '/workspace/scratch/52d92eacad9f/hellbound-hotel-manager/art/sprite-sheets/hazbin-animation-banks-manifest.json'
+ ❯ src/tests/hazbin-animation-banks.test.ts:41:29
+     39| }
+     40|
+     41| const manifest = JSON.parse(readFileSync(
+       |                             ^
+     42|   new URL('../../art/sprite-sheets/hazbin-animation-banks-manifest.jso…
+     43|   'utf8',
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/7]⎯
+
+ FAIL  src/tests/hazbin-cinematic-banks.test.ts [ src/tests/hazbin-cinematic-banks.test.ts ]
+Error: ENOENT: no such file or directory, open '/workspace/scratch/52d92eacad9f/hellbound-hotel-manager/art/sprite-sheets/hazbin-cinematic-banks-manifest.json'
+ ❯ src/tests/hazbin-cinematic-banks.test.ts:39:38
+     37| }
+     38|
+     39| const cinematicManifest = JSON.parse(readFileSync(
+       |                                      ^
+     40|   new URL('../../art/sprite-sheets/hazbin-cinematic-banks-manifest.jso…
+     41|   'utf8',
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/7]⎯
+
+ FAIL  src/tests/hazbin-sprite-manifest.test.ts [ src/tests/hazbin-sprite-manifest.test.ts ]
+Error: ENOENT: no such file or directory, open '/workspace/scratch/52d92eacad9f/hellbound-hotel-manager/art/sprite-sheets/hazbin-expansion-manifest.json'
+ ❯ src/tests/hazbin-sprite-manifest.test.ts:40:29
+     38| }
+     39|
+     40| const manifest = JSON.parse(readFileSync(
+       |                             ^
+     41|   new URL('../../art/sprite-sheets/hazbin-expansion-manifest.json', im…
+     42|   'utf8',
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/7]⎯
+
+ FAIL  src/tests/helluva-animation-banks.test.ts [ src/tests/helluva-animation-banks.test.ts ]
+Error: ENOENT: no such file or directory, open '/workspace/scratch/52d92eacad9f/hellbound-hotel-manager/art/sprite-sheets/helluva-animation-banks-manifest.json'
+ ❯ src/tests/helluva-animation-banks.test.ts:49:29
+     47| }
+     48|
+     49| const manifest = JSON.parse(readFileSync(
+       |                             ^
+     50|   new URL('../../art/sprite-sheets/helluva-animation-banks-manifest.js…
+     51|   'utf8',
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/7]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/tests/accessibility.test.tsx > automated accessibility contracts > presents Pentagram Arena as a distinct, lore-safe playable combat prototype
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ src/tests/accessibility.test.tsx:216:3
+    214|   });
+    215|
+    216|   it('presents Pentagram Arena as a distinct, lore-safe playable comba…
+       |   ^
+    217|     const user = userEvent.setup();
+    218|     const state = getSeedData();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/7]⎯
+
+ FAIL  src/tests/accessibility.test.tsx > automated accessibility contracts > keeps the Arena safe when no timeline-eligible fighter exists
+Error: Axe is already running. Use `await axe.run()` to wait for the previous run to finish before starting a new run.
+ ❯ assert node_modules/axe-core/axe.js:7423:15
+ ❯ Object.run4 [as run] node_modules/axe-core/axe.js:29804:9
+ ❯ expectNoSeriousAccessibilityViolation src/tests/accessibility.test.tsx:64:28
+     62|
+     63| async function expectNoSeriousAccessibilityViolation(container: HTMLEl…
+     64|   const result = await axe.run(container, {
+       |                            ^
+     65|     // jsdom has no canvas layout engine, so color contrast is covered…
+     66|     rules: { 'color-contrast': { enabled: false } },
+ ❯ src/tests/accessibility.test.tsx:365:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/7]⎯
+
+ FAIL  src/tests/accessibility.test.tsx > automated accessibility contracts > renders the extension manager with a unique, labelled content-pack switch
+Error: Axe is already running. Use `await axe.run()` to wait for the previous run to finish before starting a new run.
+ ❯ assert node_modules/axe-core/axe.js:7423:15
+ ❯ Object.run4 [as run] node_modules/axe-core/axe.js:29804:9
+ ❯ expectNoSeriousAccessibilityViolation src/tests/accessibility.test.tsx:64:28
+     62|
+     63| async function expectNoSeriousAccessibilityViolation(container: HTMLEl…
+     64|   const result = await axe.run(container, {
+       |                            ^
+     65|     // jsdom has no canvas layout engine, so color contrast is covered…
+     66|     rules: { 'color-contrast': { enabled: false } },
+ ❯ src/tests/accessibility.test.tsx:382:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/7]⎯
+
+
+ Test Files  5 failed | 46 passed (51)
+      Tests  3 failed | 426 passed (429)
+   Start at  10:45:30
+   Duration  136.80s (transform 4.92s, setup 0ms, import 13.25s, tests 92.86s, environment 18.10s)
+
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

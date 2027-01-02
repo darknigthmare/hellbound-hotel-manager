@@ -1,0 +1,1415 @@
+{
+  "date": "2026-12-14",
+  "batchId": "continuation-20261214",
+  "baseCommit": "77fc3a5925511e3bfafe19cf61b7157ad94bce7c",
+  "branch": "feat/infernal-versus-continuation-20261214",
+  "register": "docs/standalone/production-20261214/delivery-register.json",
+  "status": "verified_locally",
+  "counts": {
+    "distinctDrawings": 15,
+    "masterPng": 15,
+    "losslessWebp": 15,
+    "thumbnails": 4,
+    "deliveredImageFiles": 34,
+    "newStandaloneBases": 6,
+    "newStaticCostumes": 5,
+    "newStages": 4,
+    "newPlayableKits": 0,
+    "newAnimationCycles": 0,
+    "newIdentities": 0,
+    "generationAttempts": 19,
+    "supersededCandidates": 4
+  },
+  "cumulativeCounts": {
+    "catalogueIds": 209,
+    "distinctProductionIdentitiesAfterKnownAlias": 208,
+    "activeFighters": 208,
+    "standaloneBases": 121,
+    "catalogueIdsWithoutStandaloneBase": 88,
+    "distinctProductionIdentitiesWithoutStandaloneBase": 87,
+    "reserveGalleryEntries": 160,
+    "activeStages": 55,
+    "additionalStaticWardrobeChoices": 89
+  },
+  "fidelityOneToOneCertified": false,
+  "scope": "Six premières bases entières, cinq costumes et quatre stages. Toutes les incarnations sont statiques ; zones masquées documentées comme reconstruites.",
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "hz_kitty-s1-fullbody",
+      "sourceIdentityId": "hz_kitty",
+      "productionIdentityId": "hz_kitty",
+      "name": "Kitty — Robo Fizz des Vees, S1",
+      "kind": "character_base",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Hazbin Hotel S1E2 · extrait officiel Prime Video",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=GIp3E_O_1DA",
+          "kind": "official_episode_public_storyboard",
+          "title": "Hazbin Hotel S1E2 · extrait officiel Prime Video",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/hazbin/portraits/hz_kitty.png",
+          "kind": "historical_project_portrait",
+          "title": "hz_kitty — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hz_kitty-s1-fullbody.png",
+      "export": "public/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-6e026aea-26e4-4556-b055-d6ff8c0305d9.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        205,
+        31,
+        832,
+        1507
+      ],
+      "marginsPixels": [
+        205,
+        31,
+        192,
+        29
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "1d3499d239b4bc5e1176fa6ed64e0c7d47c78007ee6703f50f672cf3c60e314e",
+      "exportSha256": "b3a391a61bb3abcacf09dc0b864173baec3f5b8afb5ad45de879a65481eba913",
+      "masterBytes": 1321468,
+      "exportBytes": 872134,
+      "fidelityNotes": [
+        "Le cutout historique entier fournit la silhouette, les motifs asymétriques et les pieds ; sa provenance de production officielle n’est pas certifiée.",
+        "L’extrait officiel S1E2 a été vérifié et ses planches publiques consultées ; les cellules utilisées corroborent le contexte de Valentino, mais ne résolvent pas le corps entier de Kitty. Ne pas traiter cette référence comme une preuve du modèle complet.",
+        "Une réinterprétation statique haute définition du cutout, pas un modèle de production tracé ; petits détails des dents, doigts, revers et motifs du bonnet adaptés.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-initial.json"
+      ],
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hz_ethan-s1-fullbody",
+      "sourceIdentityId": "hz_ethan",
+      "productionIdentityId": "hz_ethan",
+      "name": "Ethan — assistant de Vox, S1",
+      "kind": "character_base",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Hazbin Hotel S1E2 · assistant auprès de Vox, 235–240 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=GIp3E_O_1DA&t=235s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Hazbin Hotel S1E2 · assistant auprès de Vox, 235–240 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/hazbin/portraits/hz_ethan.png",
+          "kind": "historical_project_portrait",
+          "title": "hz_ethan — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hz_ethan-s1-fullbody-right-v2.png",
+      "export": "public/assets/production/continuation-20261214/characters/hz_ethan-s1-fullbody-right-v2.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-c17731d1-b6f1-49eb-9e17-cc232970e5be.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        198,
+        27,
+        730,
+        1498
+      ],
+      "marginsPixels": [
+        198,
+        27,
+        294,
+        38
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "23631e6121ea81f4f956b63ae4ed0588d49bb1ffc2684f655285913f553c82aa",
+      "exportSha256": "6f2076c0cbcd7a8ebe77aec3fb8eba7277cf87c80d4dcae8278df1535e735f91",
+      "masterBytes": 1162883,
+      "exportBytes": 748312,
+      "fidelityNotes": [
+        "Les cellules officielles à 235 et 240 s corroborent la tête, le torse, le presse-papiers et le rôle visuel ; les jambes et chaussures entières ne sont pas prouvées par ces cadrages.",
+        "Pantalon prolongé et chaussures simples reconstruits dans le prolongement du cutout historique ; accessoire de cheveux et détail du bord de la queue repris de cette référence secondaire.",
+        "La première sortie regardait à gauche ; une seconde génération a corrigé l’orientation vers la droite en conservant l’identité et le costume.",
+        "La tenue provient ici de S1E2. La fiche de roster historique porte saison 2 ; ce dessin ne requalifie pas automatiquement tout le contenu de cette fiche.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-initial.json",
+        "production/continuation-20261214/characters/prompts-corrections.json"
+      ],
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hz_velvette_assistant-s1-fullbody",
+      "sourceIdentityId": "hz_velvette_assistant",
+      "productionIdentityId": "hz_velvette_assistant",
+      "name": "Assistant de Velvette — atelier, S1",
+      "kind": "character_base",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Hazbin Hotel S1E2 · silhouette à la porte de l’atelier, 285 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=GIp3E_O_1DA&t=285s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Hazbin Hotel S1E2 · silhouette à la porte de l’atelier, 285 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/hazbin/portraits/hz_velvette_assistant.png",
+          "kind": "historical_project_portrait",
+          "title": "hz_velvette_assistant — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hz_velvette_assistant-s1-fullbody-right-v2.png",
+      "export": "public/assets/production/continuation-20261214/characters/hz_velvette_assistant-s1-fullbody-right-v2.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-f3493cc3-c413-4c09-a86c-29d79d0ddaea.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds16": [
+        146,
+        83,
+        1012,
+        1287
+      ],
+      "marginsPixels": [
+        146,
+        83,
+        187,
+        25
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "d9ed793a27f1b63720648371f948552daf60122aea752ab805e477660aa5fbfb",
+      "exportSha256": "73ed42d6605454636a87cb06cc12bf3386cfb6c3efc6288ec62d5d60ce870a9f",
+      "masterBytes": 632779,
+      "exportBytes": 362854,
+      "fidelityNotes": [
+        "La silhouette grise au haut rose est visible dans le plan officiel à 285 s ; le visage, les doigts, le téléphone, les pieds et la queue sont principalement repris du cutout historique non certifié.",
+        "Coiffure asymétrique, haut rose, pantalon violet, bottines et queue ont été redessinés en conservant les formes de la référence. Aucun nouveau nom personnel ou pouvoir n’est attribué.",
+        "La première sortie regardait à gauche ; correction au générateur pour orienter le museau et le téléphone à droite, avec la queue à gauche.",
+        "Incarnation datée S1E2 ; la fiche de roster historique porte saison 2 et reste une donnée distincte.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-second.json",
+        "production/continuation-20261214/characters/prompts-corrections.json"
+      ],
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hb_vikki-queen-bee-s1-fullbody",
+      "sourceIdentityId": "hb_vikki",
+      "productionIdentityId": "hb_vikki",
+      "name": "Vikki — soirée Queen Bee, S1",
+      "kind": "character_base",
+      "franchise": "Helluva Boss",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Helluva Boss S1E8 Queen Bee · 60–120 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=D-2799Y07Zc&t=90s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Helluva Boss S1E8 Queen Bee · 60–120 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/helluva/portraits/hb_vikki.png",
+          "kind": "historical_project_portrait",
+          "title": "hb_vikki — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hb_vikki-queen-bee-s1-fullbody.png",
+      "export": "public/assets/production/continuation-20261214/characters/hb_vikki-queen-bee-s1-fullbody.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-f0892f86-0a2b-470e-a11d-5bb2465eb839.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        210,
+        30,
+        813,
+        1497
+      ],
+      "marginsPixels": [
+        210,
+        30,
+        211,
+        39
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "ef3a4f95fa5bc1a2fbe6ed6b690310b87cb7c889cff53573ad4eeb9c9cb93af9",
+      "exportSha256": "2d8bb06faa72ce97746a0c0cf0a1f58fe0deb4f23eb25bf8b159aefccdf4cd4f",
+      "masterBytes": 1312729,
+      "exportBytes": 850904,
+      "fidelityNotes": [
+        "Visage, coiffure, blouse à manches bouffantes et jupe corroborés par les aperçus officiels de Queen Bee ; pieds et chaussures reconstruits depuis le cutout historique.",
+        "Le contour de la coiffure et les détails du collier, des doigts, du bas de jupe et des chaussures sont adaptés ; le modèle officiel complet n’a pas été retrouvé.",
+        "Le portrait narratif V13 existant reste conservé. Cette livraison ajoute un dessin entier distinct ; aucune animation de danse ni nouvelle identité.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-second.json"
+      ],
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hb_better_than_blitzo_guy-apology-s2-fullbody",
+      "sourceIdentityId": "hb_better_than_blitzo_guy",
+      "productionIdentityId": "hb_better_than_blitzo_guy",
+      "name": "Better Than Blitzo Guy — Apology Tour, S2",
+      "kind": "character_base",
+      "franchise": "Helluva Boss",
+      "continuity": "season_2",
+      "spoilerScope": "season_2",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "front",
+      "batchId": "continuation-20261214",
+      "reference": "Helluva Boss S2E9 Apology Tour · 970–980 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=tLD-OUkYtk4&t=970s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Helluva Boss S2E9 Apology Tour · 970–980 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/helluva/portraits/hb_better_than_blitzo_guy.png",
+          "kind": "historical_project_portrait",
+          "title": "hb_better_than_blitzo_guy — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hb_better_than_blitzo_guy-apology-s2-fullbody.png",
+      "export": "public/assets/production/continuation-20261214/characters/hb_better_than_blitzo_guy-apology-s2-fullbody.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-1dd0d68c-9d1d-4f7b-98e6-0c5ef2e06588.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds16": [
+        219,
+        30,
+        993,
+        1279
+      ],
+      "marginsPixels": [
+        219,
+        30,
+        206,
+        33
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "7ba5a20fe72d15fa8a73c4c255637951c07624f12593450ccda7c71c0592888f",
+      "exportSha256": "16ce1b347c5211ee3998e7fe7bc5c34c42e84d683ba6d521cd833b364af398a3",
+      "masterBytes": 918507,
+      "exportBytes": 583722,
+      "fidelityNotes": [
+        "Tête, cheveux, cornes, carrure, ailes et débardeur corroborés par les cellules officielles à 970 et 980 s. Jambes, sandales et extrémité de queue complétées d’après le cutout historique.",
+        "Le texte BETTER / THAN / BLITZØ remplace les trois griffures rouges du cutout historique pour suivre le débardeur montré dans l’épisode ; disposition exacte et typographie sont adaptées depuis des images 320×180.",
+        "Le portrait V11 reste conservé. Une seule pose frontale statique, sans nouveau kit, danse ou cycle animé ; les proportions et détails fins ne sont pas certifiés 1:1.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-second.json"
+      ],
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hb_tour_guide_guy-cherub-s1-fullbody",
+      "sourceIdentityId": "hb_tour_guide_guy",
+      "productionIdentityId": "hb_tour_guide_guy",
+      "name": "Guide touristique — C.H.E.R.U.B., S1",
+      "kind": "character_base",
+      "franchise": "Helluva Boss",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Helluva Boss S1E4 C.H.E.R.U.B. · 250–270 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=1ZFseYPmkAk&t=250s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Helluva Boss S1E4 C.H.E.R.U.B. · 250–270 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/helluva/portraits/hb_tour_guide_guy.png",
+          "kind": "historical_project_portrait",
+          "title": "hb_tour_guide_guy — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.png",
+      "export": "public/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-32cd09a7-8423-4975-b5b4-226577d3ae5e.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        244,
+        65,
+        843,
+        1448
+      ],
+      "marginsPixels": [
+        244,
+        65,
+        181,
+        88
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "2a8a87d30e97a973d4d5a101a6d17f0e46d7f4b0fdb25c860611bbab5b2ae6a3",
+      "exportSha256": "696c3b112e20c12baa81ccdedfc3c7a0e40da54e352e6f713e34adb550c8d2cb",
+      "masterBytes": 1257716,
+      "exportBytes": 804608,
+      "fidelityNotes": [
+        "Visage, cheveux orange, casquette verte, chemise et geste de guide corroborés par les plans officiels à 250 et 270 s. Le bus masque le bas : jambes, short et chaussures se fondent sur le cutout historique.",
+        "La première sortie omettait la visière saillante de la casquette ; une correction ciblée au générateur l’a rétablie. Aucun autre accessoire ni pouvoir ajouté.",
+        "Le geste de la main est adapté à une pose isolée de jeu ; la position exacte des doigts, de la visière et les détails des chaussures ne sont pas certifiés 1:1.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-second.json",
+        "production/continuation-20261214/characters/prompt-tour-guide-correction.json"
+      ],
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hb_moxxie-antarctica",
+      "name": "Moxxie · Mission: Antarctica",
+      "kind": "costume_base",
+      "category": "costume",
+      "franchise": "Helluva Boss",
+      "sourceIdentityId": "hb_moxxie",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "runtimeUsage": "Apparence statique sélectionnable via le vestiaire automatique, avec les règles et le kit existants du porteur.",
+      "sourceWorkTitle": "HELLUVA SHORTS 2: MISSION: ANTARCTICA (2024)",
+      "reference": "HELLUVA SHORTS 2: MISSION: ANTARCTICA (2024)",
+      "spoilerScope": "season_2",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=uSDG4K1ycvc",
+          "kind": "official_episode_or_short",
+          "title": "HELLUVA SHORTS 2: MISSION: ANTARCTICA (2024)"
+        },
+        {
+          "url": "https://sharkrobot.com/products/antarctica-standee",
+          "kind": "official_licensed_merchandise",
+          "title": "HELLUVA SHORTS 2: MISSION: ANTARCTICA (2024)"
+        }
+      ],
+      "referenceUrls": [
+        "https://www.youtube.com/watch?v=uSDG4K1ycvc",
+        "https://sharkrobot.com/products/antarctica-standee"
+      ],
+      "sourceReferences": [
+        {
+          "path": "production/v14/characters/references/deferred/antarctica-board-5.jpg",
+          "sha256": "0e914f390ef044dde22c90ff0115912aafefb65458ee0319f97622b6ada65e36",
+          "bytes": 79065,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        },
+        {
+          "path": "production/v14/characters/references/deferred/antarctica-board-7.jpg",
+          "sha256": "969897268dd8a15d1dcee0773aa5cfc0c1587ec4ea296890f0844d16503ae2b1",
+          "bytes": 75124,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        },
+        {
+          "path": "production/v14/characters/references/deferred/antarctica-standee.png",
+          "sha256": "b6b479eae65aa56cec3c2b24b392e553adaf7ed11a2fd95ef2b5cafb3bd7a042",
+          "bytes": 1624023,
+          "dimensions": [
+            1500,
+            1500
+          ],
+          "mode": "RGBA",
+          "viewed": true
+        }
+      ],
+      "fidelityNotes": [
+        "Vêtements recoupés entre le court officiel et le standee. Bas des jambes, bottes, appuis et détails de sac à dos reconstruits lorsque les vues sont masquées.",
+        "Le filtre season_2 est une précaution d'accès ; il ne situe pas ce court dans une saison numérotée.",
+        "Une pose entière statique, sans cycle d'animation supplémentaire ni kit propre.",
+        "PNG natif préservé et export WebP sans perte vérifié par égalité de tous les octets RGBA. Alpha native conservée, y compris les très faibles pixels de frange.",
+        "Redessin depuis les sources inspectées avec zones occultées reconstruites ; fidélité artistique exacte 1:1 non certifiée."
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "mode": "builtin",
+        "prompt": "Use case: stylized-concept. Production asset for Infernal Versus, a 2D Helluva Boss fighting game. Create ONE isolated full-body sprite of MOXXIE in his exact cold-weather outfit from the official short MISSION: ANTARCTICA. Input images 1 and 2 are official episode preview sheets: MOXXIE is the SHORT male red imp with thick BLACK-AND-WHITE striped bent horns and WHITE hair concealed under a navy trapper hat with a pale gray fluffy forehead band and long dark ear flaps. Do not copy taller Blitz or female Millie. Image 3 official licensed standee: Moxxie is leftmost with the fur-lined trapper hat, navy winter jacket, small red IMP shoulder badge, burgundy scarf and chunky dark backpack. Reference the episode cells for his short slim proportions, yellow eyes with vertical pupils, white cheek freckles, white hair, navy jacket, dark trousers, dark winter boots, gray gloves and thin red pointed tail. Draw his own full body standing in a relaxed combat-ready stance, three-quarter view facing RIGHT, both feet resting on one imaginary baseline, slightly bent knees, hands visible with loosely closed glove fists. No weapon, no backpack obscuring body, retain backpack behind shoulders. Small character-specific clothing details faithfully traced visually from sources; lower leg construction conservative. Entire horns, tail, hands, boots within canvas with 7 percent clear margin. Clean official-series angular 2D line art, precise black contours, simple flat colors with one cel shadow, no 3D, no textured paint, no glow. Portrait 1024x1536 canvas, actual transparent RGBA alpha outside figure. NO scenery, snow, ice, penguins, text, letters, labels, logo title, ground plane, border, checkerboard drawing, contact shadow, duplicates or reference-sheet layout. Image must contain exactly one complete Moxxie with outfit details legible at game scale.",
+        "referencedImagePaths": [
+          "production/v14/characters/references/deferred/antarctica-board-5.jpg",
+          "production/v14/characters/references/deferred/antarctica-board-7.jpg",
+          "production/v14/characters/references/deferred/antarctica-standee.png"
+        ],
+        "transparentBackground": true,
+        "nativeOutputPreserved": true,
+        "attempts": 1
+      },
+      "master": "production/continuation-20261214/costumes/masters/hb_moxxie-antarctica.png",
+      "export": "public/assets/production/continuation-20261214/costumes/hb_moxxie-antarctica.webp",
+      "masterSha256": "944404cf1316a6abe813c42c39cf73db610f6f8b775fb3e5db0457a35b063762",
+      "exportSha256": "7e24020a82777c8c41ef4bc7cc4714a7cbca05855c847f9f5beab1c081ef16e9",
+      "masterBytes": 1415977,
+      "exportBytes": 922936,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "rgbaPixelSha256": "eb0cc670544459db39f1191e14065052f0571709e03e27f4ddf2376edd06b532",
+      "pixelExactExport": true,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        69,
+        44,
+        822,
+        1511
+      ],
+      "fullyTransparentPixels": 987317,
+      "faintAlphaPixels1To7": 19404,
+      "batchId": "continuation-20261214",
+      "accepted": true,
+      "status": "accepted_with_documented_limits",
+      "nativeVisualReviewed": true,
+      "inGameChecked": true,
+      "fidelityOneToOneCertified": false,
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "newAnimationCycles": 0,
+      "newPlayableKits": 0,
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hb_millie-antarctica",
+      "name": "Millie · Mission: Antarctica",
+      "kind": "costume_base",
+      "category": "costume",
+      "franchise": "Helluva Boss",
+      "sourceIdentityId": "hb_millie",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "runtimeUsage": "Apparence statique sélectionnable via le vestiaire automatique, avec les règles et le kit existants du porteur.",
+      "sourceWorkTitle": "HELLUVA SHORTS 2: MISSION: ANTARCTICA (2024)",
+      "reference": "HELLUVA SHORTS 2: MISSION: ANTARCTICA (2024)",
+      "spoilerScope": "season_2",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=uSDG4K1ycvc",
+          "kind": "official_episode_or_short",
+          "title": "HELLUVA SHORTS 2: MISSION: ANTARCTICA (2024)"
+        },
+        {
+          "url": "https://sharkrobot.com/products/antarctica-standee",
+          "kind": "official_licensed_merchandise",
+          "title": "HELLUVA SHORTS 2: MISSION: ANTARCTICA (2024)"
+        }
+      ],
+      "referenceUrls": [
+        "https://www.youtube.com/watch?v=uSDG4K1ycvc",
+        "https://sharkrobot.com/products/antarctica-standee"
+      ],
+      "sourceReferences": [
+        {
+          "path": "production/v14/characters/references/deferred/antarctica-board-5.jpg",
+          "sha256": "0e914f390ef044dde22c90ff0115912aafefb65458ee0319f97622b6ada65e36",
+          "bytes": 79065,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        },
+        {
+          "path": "production/v14/characters/references/deferred/antarctica-board-7.jpg",
+          "sha256": "969897268dd8a15d1dcee0773aa5cfc0c1587ec4ea296890f0844d16503ae2b1",
+          "bytes": 75124,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        },
+        {
+          "path": "production/v14/characters/references/deferred/antarctica-standee.png",
+          "sha256": "b6b479eae65aa56cec3c2b24b392e553adaf7ed11a2fd95ef2b5cafb3bd7a042",
+          "bytes": 1624023,
+          "dimensions": [
+            1500,
+            1500
+          ],
+          "mode": "RGBA",
+          "viewed": true
+        }
+      ],
+      "fidelityNotes": [
+        "Silhouette, capuche, cornes et palette recoupées entre le court officiel et le standee. Bottes, jambes, motifs fins et appuis reconstruits dans les zones masquées.",
+        "Le filtre season_2 est une précaution d'accès ; il ne situe pas ce court dans une saison numérotée.",
+        "Une pose entière statique, sans cycle d'animation supplémentaire ni kit propre.",
+        "PNG natif préservé et export WebP sans perte vérifié par égalité de tous les octets RGBA. Alpha native conservée, y compris les très faibles pixels de frange.",
+        "Redessin depuis les sources inspectées avec zones occultées reconstruites ; fidélité artistique exacte 1:1 non certifiée."
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "mode": "builtin",
+        "prompt": "Use case: stylized-concept. Production asset for Infernal Versus, a 2D Helluva Boss fighting game. Create ONE isolated full-body sprite of MILLIE in her precise cold-weather outfit in official short MISSION: ANTARCTICA. Input images 1 and 2 are official episode preview sheets: Millie is the female red imp with short black hair, small curved BLACK horns with narrow WHITE rings, long eyelashes and yellow eyes with vertical pupils, wearing a close-fitting dark winter hood edged by a very prominent pale gray fluffy fur halo around her face, black/navy coat with pale gray furry collar and cuffs, fitted dark trousers and dark winter boots with small gray fur tops, gray gloves, and a slender red heart-tipped tail. Image3 official licensed standee: Millie is CENTRAL short female between Moxxie left and Blitz right, NOT any of the men. Preserve Millie's proportions, face shape, horn rings, hood shape, small red round IMP shoulder badge, neckline fastener, gloves, boots and winter clothing as reference. Full-body relaxed fight-ready stance, three-quarter view facing RIGHT, feet together on a level imaginary baseline with slight fighting separation, both hands clearly visible, natural neutral/confident expression, no weapon or props. Both horns, entire hood, both hands, whole tail and boots within frame with 7 percent transparent margin. Crisp official-series angular 2D artwork, black clean contour, flat saturated series colors with one simple cel shadow. Portrait 1024x1536 image with real transparent RGBA outside figure. No environment, snow, penguins, ground plane, drop shadow, checkerboard pattern, text, title, labels, logos, border, duplicate characters or sprite sheet. Exactly one complete MILLIE.",
+        "referencedImagePaths": [
+          "production/v14/characters/references/deferred/antarctica-board-5.jpg",
+          "production/v14/characters/references/deferred/antarctica-board-7.jpg",
+          "production/v14/characters/references/deferred/antarctica-standee.png"
+        ],
+        "transparentBackground": true,
+        "nativeOutputPreserved": true,
+        "attempts": 1
+      },
+      "master": "production/continuation-20261214/costumes/masters/hb_millie-antarctica.png",
+      "export": "public/assets/production/continuation-20261214/costumes/hb_millie-antarctica.webp",
+      "masterSha256": "9e9f496495b3da27bbf2fb212614291dd4b4c56d55019e88a9ae4ef260780a00",
+      "exportSha256": "6edbb1f3776892b31f93e0946864e65d00151386d3f64fe626b047b187e2a613",
+      "masterBytes": 1323551,
+      "exportBytes": 859452,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "rgbaPixelSha256": "4b10925da64577530be93097de080fd0d356ba8400235cb8c46a5be834fd46fc",
+      "pixelExactExport": true,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        125,
+        39,
+        830,
+        1509
+      ],
+      "fullyTransparentPixels": 1095216,
+      "faintAlphaPixels1To7": 18546,
+      "batchId": "continuation-20261214",
+      "accepted": true,
+      "status": "accepted_with_documented_limits",
+      "nativeVisualReviewed": true,
+      "inGameChecked": true,
+      "fidelityOneToOneCertified": false,
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "newAnimationCycles": 0,
+      "newPlayableKits": 0,
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hb_stolas-ozzies-formal",
+      "name": "Stolas · Tenue de soirée chez Ozzie",
+      "kind": "costume_base",
+      "category": "costume",
+      "franchise": "Helluva Boss",
+      "sourceIdentityId": "hb_stolas",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "runtimeUsage": "Apparence statique sélectionnable via le vestiaire automatique, avec les règles et le kit existants du porteur.",
+      "sourceWorkTitle": "HELLUVA BOSS — OZZIE'S // S1: Episode 7",
+      "reference": "HELLUVA BOSS — OZZIE'S // S1: Episode 7",
+      "spoilerScope": "season_1",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=8zyGQquL8VM&t=820s",
+          "kind": "official_episode_or_short",
+          "title": "HELLUVA BOSS — OZZIE'S // S1: Episode 7"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8zyGQquL8VM",
+          "kind": "official_episode_or_short",
+          "title": "HELLUVA BOSS — OZZIE'S // S1: Episode 7"
+        }
+      ],
+      "referenceUrls": [
+        "https://www.youtube.com/watch?v=8zyGQquL8VM&t=820s",
+        "https://www.youtube.com/watch?v=8zyGQquL8VM"
+      ],
+      "sourceReferences": [
+        {
+          "path": "production/v8/helluva/references/ozzies-board-9.jpg",
+          "sha256": "8662ace00259d44c921832cd5570cd0b43ccc1ad0d3765b01e33ce64fde8d548",
+          "bytes": 71620,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        },
+        {
+          "path": "production/v8/helluva/references/ozzies-board-3.jpg",
+          "sha256": "2262e5842e44b79430e62dd99dd76dff1015e1e17f294ffbcd6152aee972242a",
+          "bytes": 67853,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        },
+        {
+          "path": "production/v8/helluva/references/ozzies-board-4.jpg",
+          "sha256": "17fa7789f1ecbc8ee7c9fed0bad9693ca45a63aeca2a94db11d84362cbe04aeb",
+          "bytes": 94434,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        },
+        {
+          "path": "production/v8/helluva/references/ozzies-board-8.jpg",
+          "sha256": "7a55e9e0a5b74a164e1e46a0fb234e3ead29dc81361b5c045f86bbe5b6aab610",
+          "bytes": 74637,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        }
+      ],
+      "fidelityNotes": [
+        "La correction remplace la chaîne inventée par six boutons séparés en deux colonnes et élargit la marge autour de la silhouette.",
+        "Plis, mèches, pieds et forme de la queue restent redessinés depuis les cellules officielles de 320 × 180 pixels ; pose complète adaptée pour la sélection en combat.",
+        "Une pose entière statique, sans cycle d'animation supplémentaire ni kit propre.",
+        "PNG natif préservé et export WebP sans perte vérifié par égalité de tous les octets RGBA. Alpha native conservée, y compris les très faibles pixels de frange.",
+        "Redessin depuis les sources inspectées avec zones occultées reconstruites ; fidélité artistique exacte 1:1 non certifiée."
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "mode": "builtin",
+        "prompt": "Use case: stylized-concept. Production asset, Infernal Versus 2D fighting game. Create a SINGLE full-body transparent sprite of STOLAS in his OZZIE'S FORMAL DATE OUTFIT from Helluva Boss S1 Episode7. Attached images are official episode preview sheets. Image1 (board9) is the authoritative reference: top-middle cell shows his full-length formal costume; middle-right/bottom-left/bottom-right cells show his head and collar close-up. Image2 (board3) is complementary only. NOT his default royal tunic, not tourist shirt, not vampire costume. Stolas is the very tall slender owl demon with a pale heart-shaped face, dark slate-blue head plumage swept back with a very light gray streak at front, black beak, two large red almond eyes plus two small red eyes in his forehead. EXACT evening clothes in the provided cells: elegant dark charcoal/plum long-tailed fitted coat with high dark feathery shoulders and collar, dusty rose pink waistcoat front, pale gray cravat/ruff collar and pearl-gray small round linked coat fastenings as actually visible, extremely long dark slender legs ending in black bird feet. Preserve elongated official proportions, subtle blue/gray cheek feather tufts, proportions and details. A clean standing three-quarter combat selection pose facing RIGHT, relaxed hands visibly held around hip/waist level, fully covered clothed body, long feathery tail behind. Faithfully reproduce shapes/colors from attached episode rather than invent jewelry or extra patterns. All feathers, hands and feet contained with at least7 percent padding; entire standing silhouette. Portrait1024x1536, one figure, clean smooth crisp black series linework, flat cel colors with minimal single shadow, saturated but accurate original episode colors without purple room light. Real transparent background alpha; NO scenery, base, pedestal, floor, drop shadow, fog, glow, gradient around silhouette, no text, label, border, collage, duplicate figure or extra pose. Exactly ONE Stolas, no other character.",
+        "referencedImagePaths": [
+          "production/v8/helluva/references/ozzies-board-9.jpg",
+          "production/v8/helluva/references/ozzies-board-3.jpg",
+          "production/v8/helluva/references/ozzies-board-4.jpg",
+          "production/v8/helluva/references/ozzies-board-8.jpg"
+        ],
+        "transparentBackground": true,
+        "nativeOutputPreserved": true,
+        "attempts": 2,
+        "correctionPrompt": "Edit the supplied complete Stolas formal Ozzie's outfit sprite (first image) with two precise corrections, keeping the character identity, 4 red eyes, white heart-shaped face, dark slate feather shape, slim long bird legs, plum tailcoat colours, drawing style and right-facing pose unchanged. The other supplied images are official Ozzie's episode previews for outfit reference. CORRECTION 1: the waistcoat/front jacket has SIX small pale circular buttons arranged as TWO VERTICAL COLUMNS of THREE buttons each. Remove the invented linked chain and the two very large clasp buttons from the first sprite. Replace them with six separate small round cream-silver buttons, following the top-left closeup on the second reference image. Preserve the white ruffled cravat and dusty rose front panel. No chain and no added jewellery. CORRECTION 2: provide a little more true transparent margin by fitting the entire same tall figure, all feathers and bird toe tips, within about 87 percent of the canvas height. No cropping at top or bottom. Keep the proportions long and slender, no enlarged head. Only this one character on true transparent RGBA. No backdrop, glow, floor, cast shadow, labels or extra view. Native full-body 2D game costume sprite with crisp cel linework.",
+        "supersededNativeSha256": "d98ed56765285e0dc649ca55ae2cf278f266817fc231c1e8ca797f19348a3a04"
+      },
+      "master": "production/continuation-20261214/costumes/masters/hb_stolas-ozzies-formal.png",
+      "export": "public/assets/production/continuation-20261214/costumes/hb_stolas-ozzies-formal.webp",
+      "masterSha256": "a5ffe9914a2a49d247caea7aa67e40080e54a1e1578c0108fe8e67c4c508d967",
+      "exportSha256": "f675cb24e1531d79046f1d40f29d328e9bfbfb7ed2b1dfc5d931f828af19fc52",
+      "masterBytes": 1220915,
+      "exportBytes": 777244,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "rgbaPixelSha256": "20507c3c06da81fdb8c67ed5dc904ac0164d8344df8b2e7488fa297efe951181",
+      "pixelExactExport": true,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        178,
+        73,
+        770,
+        1497
+      ],
+      "fullyTransparentPixels": 1253719,
+      "faintAlphaPixels1To7": 17015,
+      "batchId": "continuation-20261214",
+      "accepted": true,
+      "status": "accepted_with_documented_limits",
+      "nativeVisualReviewed": true,
+      "inGameChecked": true,
+      "fidelityOneToOneCertified": false,
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "newAnimationCycles": 0,
+      "newPlayableKits": 0,
+      "continuity": "season_1",
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hb_moxxie-human-disguise-karen",
+      "name": "Moxxie · Déguisement Karen",
+      "kind": "costume_base",
+      "category": "costume",
+      "franchise": "Helluva Boss",
+      "sourceIdentityId": "hb_moxxie",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "runtimeUsage": "Apparence statique sélectionnable via le vestiaire automatique, avec les règles et le kit existants du porteur.",
+      "sourceWorkTitle": "HELLUVA BOSS — C.H.E.R.U.B // S1: Episode 4",
+      "reference": "HELLUVA BOSS — C.H.E.R.U.B // S1: Episode 4",
+      "spoilerScope": "season_1",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=1ZFseYPmkAk&t=510s",
+          "kind": "official_episode_or_short",
+          "title": "HELLUVA BOSS — C.H.E.R.U.B // S1: Episode 4"
+        },
+        {
+          "url": "https://sharkrobot.com/products/moxxie-human-disguise-enamel-pin",
+          "kind": "official_licensed_merchandise",
+          "title": "HELLUVA BOSS — C.H.E.R.U.B // S1: Episode 4"
+        }
+      ],
+      "referenceUrls": [
+        "https://www.youtube.com/watch?v=1ZFseYPmkAk&t=510s",
+        "https://sharkrobot.com/products/moxxie-human-disguise-enamel-pin"
+      ],
+      "sourceReferences": [
+        {
+          "path": "production/continuation-20261214/costumes/references/cherub-board-5.jpg",
+          "sha256": "a8619e7a6f8f28def9cc594a42b21107623c3827ae1fe1b9195e0cdf21ae7e22",
+          "bytes": 69302,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        },
+        {
+          "path": "production/v14/characters/references/deferred/moxxie-human-disguise.png",
+          "sha256": "4b8ac0fc6c8e851c2ce710f5836dc902d31a23f62ce64e13e0bee1e42ff75424",
+          "bytes": 1369723,
+          "dimensions": [
+            1500,
+            1500
+          ],
+          "mode": "RGBA",
+          "viewed": true
+        }
+      ],
+      "fidelityNotes": [
+        "Le visage est recoupé avec le pin officiel ; robe, perruque et sac sont recoupés avec les cellules de l'épisode.",
+        "Pose frontale de trois quarts, mains, chaussures, ourlet et fermeture du sac reconstruits ; cette vue ne constitue pas un modèle officiel complet.",
+        "Une pose entière statique, sans cycle d'animation supplémentaire ni kit propre.",
+        "PNG natif préservé et export WebP sans perte vérifié par égalité de tous les octets RGBA. Alpha native conservée, y compris les très faibles pixels de frange.",
+        "Redessin depuis les sources inspectées avec zones occultées reconstruites ; fidélité artistique exacte 1:1 non certifiée."
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "mode": "builtin",
+        "prompt": "Create one isolated full-body 2D game costume sprite of MOXXIE wearing his Karen human disguise from the official Helluva Boss S1 episode C.H.E.R.U.B. Strictly use the supplied official episode preview and licensed pin as design references. The pin is a face reference only, do not draw a pin. In the episode preview, this is the pink-dressed white-haired character in the bottom row: the lower left cell shows his dress and handbag and the bottom middle cell shows his wig and face. Only draw this one character, no cherub or anyone else. Maintain the show's sharp angular black contour and flat cel colours. Red imp face, yellow eyes, small white cheek freckles, huge upswept white wig with a curled white lock alongside each cheek, pink sunglasses resting above forehead on the wig, unimpressed frown. He wears a short-sleeved rich pink dress with round puff shoulder sleeves, a broad high waist and flared long skirt, light pink ruffled hem visible in the official lower-left cell; small pale pink handbag with narrow darker strap held at his side. He is a short adult imp wearing a comic disguise, not a human woman; preserve his angular face and compact adult Moxxie proportions. Show both little pointed dark shoes and complete silhouette, hands, entire wig and bag. Subtle 3/4 game stance looking RIGHT, feet together enough for stable grounded stance, both hands legible, no action and no weapon. Follow details visible in the episode and keep hidden details conservative. Exactly one character centered on a portrait canvas with generous true transparent margins on all sides at least 6 percent above wig and below feet. True transparent background. No floor, shadow, decor, text, frame, glitter, enamel texture, watermark, duplicate views or sprite sheet. Crisp 2D animation character art, no 3D, no photorealism.",
+        "referencedImagePaths": [
+          "production/continuation-20261214/costumes/references/cherub-board-5.jpg",
+          "production/v14/characters/references/deferred/moxxie-human-disguise.png"
+        ],
+        "transparentBackground": true,
+        "nativeOutputPreserved": true,
+        "attempts": 1
+      },
+      "master": "production/continuation-20261214/costumes/masters/hb_moxxie-human-disguise-karen.png",
+      "export": "public/assets/production/continuation-20261214/costumes/hb_moxxie-human-disguise-karen.webp",
+      "masterSha256": "8313209f846aec1d42eeb703936b41b8c0d5b39f4c88354119c67d7655d8059b",
+      "exportSha256": "d87a8780c7eeaadaf3641af0946cff4389978171afafd36fdf74d0da73c7e997",
+      "masterBytes": 1444109,
+      "exportBytes": 958262,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "rgbaPixelSha256": "fbc9256f32f92e72cb2148b542fb586377b5c8fc29e27be15b842b257ee59025",
+      "pixelExactExport": true,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        168,
+        45,
+        810,
+        1506
+      ],
+      "fullyTransparentPixels": 945305,
+      "faintAlphaPixels1To7": 13603,
+      "batchId": "continuation-20261214",
+      "accepted": true,
+      "status": "accepted_with_documented_limits",
+      "nativeVisualReviewed": true,
+      "inGameChecked": true,
+      "fidelityOneToOneCertified": false,
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "newAnimationCycles": 0,
+      "newPlayableKits": 0,
+      "continuity": "season_1",
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "hb_blitzo-cat-disguise-cherub",
+      "name": "Blitzø · Déguisement de chat",
+      "kind": "costume_base",
+      "category": "costume",
+      "franchise": "Helluva Boss",
+      "sourceIdentityId": "hb_blitzo",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "runtimeUsage": "Apparence statique sélectionnable via le vestiaire automatique, avec les règles et le kit existants du porteur.",
+      "sourceWorkTitle": "HELLUVA BOSS — C.H.E.R.U.B // S1: Episode 4",
+      "reference": "HELLUVA BOSS — C.H.E.R.U.B // S1: Episode 4",
+      "spoilerScope": "season_1",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=1ZFseYPmkAk&t=420s",
+          "kind": "official_episode_or_short",
+          "title": "HELLUVA BOSS — C.H.E.R.U.B // S1: Episode 4"
+        },
+        {
+          "url": "https://sharkrobot.com/products/cherub-cat-disguise-blitz-enamel-pin",
+          "kind": "official_licensed_merchandise",
+          "title": "HELLUVA BOSS — C.H.E.R.U.B // S1: Episode 4"
+        }
+      ],
+      "referenceUrls": [
+        "https://www.youtube.com/watch?v=1ZFseYPmkAk&t=420s",
+        "https://sharkrobot.com/products/cherub-cat-disguise-blitz-enamel-pin"
+      ],
+      "sourceReferences": [
+        {
+          "path": "production/v14/characters/references/deferred/blitz-cat.png",
+          "sha256": "674934b39cb04729fcd1e590d20225a3ddf6d294370fb7c3bcd8584f6e0ba497",
+          "bytes": 2271592,
+          "dimensions": [
+            1500,
+            1500
+          ],
+          "mode": "RGBA",
+          "viewed": true
+        },
+        {
+          "path": "production/continuation-20261214/costumes/references/cherub-board-4.jpg",
+          "sha256": "81eada44c0940f8b8fc49ccd3aaec890d38090678ffd4666adca0b0a103dfa77",
+          "bytes": 86191,
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "viewed": true
+        }
+      ],
+      "fidelityNotes": [
+        "Le pin officiel documente tête, collier et pattes avant ; la prévisualisation officielle recoupe la tête et le haut du déguisement.",
+        "Bas du costume, jambes, pattes arrière et queue reconstruits ; les sources disponibles ne prouvent pas ces détails en pied. Une révision future avec plan complet restera utile.",
+        "Une pose entière statique, sans cycle d'animation supplémentaire ni kit propre.",
+        "PNG natif préservé et export WebP sans perte vérifié par égalité de tous les octets RGBA. Alpha native conservée, y compris les très faibles pixels de frange.",
+        "Redessin depuis les sources inspectées avec zones occultées reconstruites ; fidélité artistique exacte 1:1 non certifiée."
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "mode": "builtin",
+        "prompt": "Create one isolated full-body static 2D fighting-game costume sprite: BLITZO in his cat disguise from the official Helluva Boss season 1 episode C.H.E.R.U.B. Use the supplied licensed cat pin for the precise head, paws and colours and the supplied official episode preview board for the actual costume, especially bottom-left and bottom-right cells. Do not copy the merchandise pin format or surrounding forest. Preserve Blitzo's long narrow adult imp proportions and tall striped black-and-white curved horns emerging behind the head. His comically artificial ginger-orange cat headpiece has huge angular swept tufts, long pointed ears with pale interiors, a cream muzzle and small dark nose, whisker lines, Blitzo's own narrow yellow eyes and asymmetrical white/red face markings inside. A red collar with short pale spikes is visible at the neck. Ginger-tan furry costume body with pale chest patch, slim elongated limbs, dark brown furry paw gloves and dark brown paw feet with small pale claws, a long slim tail ending in a ginger tuft; conservative body construction in keeping with the official episode, do not add armour, belts, weapons or invented patterns. Keep character's signature sly irritated expression and slim hunched posture, 3/4 view looking RIGHT, both feet grounded and both hands down with paw claws readable. Maintain the show's crisp angular black linework, flat cel fill colours, minimal shadow. Whole entire character including horn tips, ears, paws and tail must be inside image with at least 6 percent true transparent margin top/bottom and sides. Exactly one character, transparent RGBA background, no background, floor, grounded shadow, trees, pin border, glitter, enamel texture, text, labels or extra character. Full-body source-derived redraw, not a bust, no cropping, no sprite sheet.",
+        "referencedImagePaths": [
+          "production/v14/characters/references/deferred/blitz-cat.png",
+          "production/continuation-20261214/costumes/references/cherub-board-4.jpg"
+        ],
+        "transparentBackground": true,
+        "nativeOutputPreserved": true,
+        "attempts": 1
+      },
+      "master": "production/continuation-20261214/costumes/masters/hb_blitzo-cat-disguise-cherub.png",
+      "export": "public/assets/production/continuation-20261214/costumes/hb_blitzo-cat-disguise-cherub.webp",
+      "masterSha256": "6298d43e4dc9bf70d02b78c5faaf4574686e58188e1e40c8309393cb2e4cd05d",
+      "exportSha256": "808743bc93dd4cec76159c7e70a82761d9018ce4b8f5d4318e41e24dd8b34185",
+      "masterBytes": 1442364,
+      "exportBytes": 945768,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "rgbaPixelSha256": "ba88de8f52d98d8732ad5d18cb7293251cd85daa503306c988978f0731839778",
+      "pixelExactExport": true,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        54,
+        24,
+        881,
+        1528
+      ],
+      "fullyTransparentPixels": 1107922,
+      "faintAlphaPixels1To7": 25485,
+      "batchId": "continuation-20261214",
+      "accepted": true,
+      "status": "accepted_with_documented_limits",
+      "nativeVisualReviewed": true,
+      "inGameChecked": true,
+      "fidelityOneToOneCertified": false,
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "newAnimationCycles": 0,
+      "newPlayableKits": 0,
+      "continuity": "season_1",
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "alastor-room-s1",
+      "stageId": "alastor-room-s1",
+      "auditId": "HH19-STAGE-ALASTOR-ROOM",
+      "name": "Alastor · Chambre et bayou",
+      "reference": "Hazbin Hotel S1E3 — Scrambled Eggs, étude et bayou de la chambre d’Alastor",
+      "sourceWorkTitle": "Scrambled Eggs",
+      "floorStartFraction": 0.65,
+      "references": [
+        {
+          "url": "https://www.primevideo.com/detail/0HZWTBZYQQXYW48YBANMDM2MZE",
+          "kind": "official_series_page",
+          "episode": "S1E3 — Scrambled Eggs",
+          "visualUsed": false
+        },
+        {
+          "url": "https://www.pinterest.com/pin/38421403066944364/",
+          "kind": "secondary_episode_frame",
+          "title": "Alastor room — jonction de l’étude et du bayou",
+          "visualUsed": true,
+          "localReference": "alastor-room-wide-secondary.jpg"
+        },
+        {
+          "url": "https://www.pinterest.com/pin/720646377902783711/",
+          "kind": "secondary_episode_frame",
+          "title": "Alastor room — cheminée et bibliothèque",
+          "visualUsed": true,
+          "localReference": "alastor-study-secondary.jpg"
+        },
+        {
+          "url": "https://ph.pinterest.com/pin/alastor-in-his-bayou-room--215187688439839074/",
+          "kind": "secondary_episode_frame",
+          "title": "Alastor room — bayou et banc",
+          "visualUsed": true,
+          "localReference": "alastor-bayou-secondary.jpg"
+        }
+      ],
+      "fidelityNotes": [
+        "Les trois vues de référence de la même pièce sont recomposées en un plan large jouable. Cette caméra panoramique est une adaptation de jeu.",
+        "Bibliothèque, cheminée, spécimens suspendus, bureau, bord irrégulier et bayou bleu sont repris des cadres inspectés; petites sculptures et raccords de sol reconstruits.",
+        "Alastor, Vaggie et le corps du cerf retirés; banc conservé vide.",
+        "Références visuelles accessibles via réhébergements de cadres de l’épisode; pas de modèle de production HD ni d’inspection directe de l’épisode complet.",
+        "Fidélité artistique 1:1 non certifiée; comparaison native réalisée, contrôle dans le jeu à effectuer par intégration."
+      ],
+      "native": "/workspace/scratch/9f9df52fc08f/generated_images/exec-ddbd3f78-e40d-4a04-bceb-e87876d7dcbd.png",
+      "master": "production/continuation-20261214/stages/masters/alastor-room-s1.png",
+      "export": "public/assets/production/continuation-20261214/stages/alastor-room-s1.webp",
+      "thumb": "public/assets/production/continuation-20261214/stages/alastor-room-s1-thumb.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "pixelExactExport": true,
+      "masterSha256": "62b92e1fba346c89292d594707e09de3f84ffa2b703ce8e7ffb2f8777fee1d65",
+      "exportSha256": "0864c5d8507bcbc5fd9f9a873555da4779ac33cc0e2a53f9927558354831108e",
+      "bytes": {
+        "master": 2082110,
+        "export": 1562564,
+        "thumb": 147062
+      },
+      "kind": "stage_scenery",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "runtimeStatus": "stage_scenery",
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "nativeVisualReviewed": true,
+      "backgroundPosition": "center bottom",
+      "layers": 1,
+      "promptsFile": "production/continuation-20261214/stages/prompts.json",
+      "runtimeBackground": "/assets/production/continuation-20261214/stages/alastor-room-s1.webp",
+      "runtimeThumbnail": "/assets/production/continuation-20261214/stages/alastor-room-s1-thumb.webp",
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "valentino-lounge-s1",
+      "stageId": "valentino-lounge-s1",
+      "auditId": "HH19-STAGE-VALENTINO-ROOM",
+      "name": "Valentino · Salon des Vees",
+      "reference": "Hazbin Hotel S1E2 — Radio Killed the Video Star, salon privé de Valentino",
+      "sourceWorkTitle": "Radio Killed the Video Star",
+      "floorStartFraction": 0.85,
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=GIp3E_O_1DA",
+          "kind": "official_episode_clip",
+          "title": "First 11 minutes of Hazbin Hotel Episode 2 | Prime Video",
+          "episode": "S1E2",
+          "visualUsed": true,
+          "approximatePreviewTimesSeconds": [
+            300,
+            340,
+            375,
+            390
+          ],
+          "method": "Métadonnées publiques de lecture; cellules 320×180 des planches de prévisualisation officielles inspectées. Pas une lecture vidéo intégrale."
+        },
+        {
+          "url": "https://cdni.fancaps.net/file/fancaps-tvimages/17050461.jpg",
+          "kind": "secondary_episode_frame",
+          "title": "Cadre HD de Valentino devant les arcades du salon",
+          "visualUsed": true,
+          "localReference": "valentino-lounge-secondary.jpg"
+        }
+      ],
+      "fidelityNotes": [
+        "Salon de la saison 1; pas de pièce de réunion de la saison 2. Les vues sources montrent le mobilier, les doubles arcades, la mezzanine et les luminaires en forme de cœur.",
+        "Valentino, Vox et la fumée retirés; portions masquées du canapé et du mur reconstruites.",
+        "Caméra et bande de sol élargies pour le duel. Détails fins des tableaux et du damas redessinés; aucune identité de personnage n’est livrée dans ces tableaux.",
+        "Mobilier intégré au fond unique, sans collision ni plans de parallaxe distincts.",
+        "Fidélité artistique 1:1 non certifiée; comparaison native réalisée, contrôle dans le jeu à effectuer par intégration."
+      ],
+      "native": "/workspace/scratch/9f9df52fc08f/generated_images/exec-b889b674-a4ba-4908-bc42-f855c07917f1.png",
+      "master": "production/continuation-20261214/stages/masters/valentino-lounge-s1.png",
+      "export": "public/assets/production/continuation-20261214/stages/valentino-lounge-s1.webp",
+      "thumb": "public/assets/production/continuation-20261214/stages/valentino-lounge-s1-thumb.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "pixelExactExport": true,
+      "masterSha256": "4cbbca39984aa0eebd663dd516361ca645d8a274f6b5ec39ebcc776d2af08655",
+      "exportSha256": "55d5439ff8ab67f8ad8131f1a252213e98f26ef82368a123f24130a90e78a4e3",
+      "bytes": {
+        "master": 2502541,
+        "export": 1860932,
+        "thumb": 163072
+      },
+      "kind": "stage_scenery",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "runtimeStatus": "stage_scenery",
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "nativeVisualReviewed": true,
+      "backgroundPosition": "center bottom",
+      "layers": 1,
+      "promptsFile": "production/continuation-20261214/stages/prompts.json",
+      "runtimeBackground": "/assets/production/continuation-20261214/stages/valentino-lounge-s1.webp",
+      "runtimeThumbnail": "/assets/production/continuation-20261214/stages/valentino-lounge-s1-thumb.webp",
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "lilith-heaven-beach-s1",
+      "stageId": "lilith-heaven-beach-s1",
+      "auditId": "HH19-STAGE-LILITH-BEACH",
+      "name": "Paradis · Plage de Lilith",
+      "reference": "Hazbin Hotel S1E8 — The Show Must Go On, plage du dernier plan de Lilith",
+      "sourceWorkTitle": "The Show Must Go On",
+      "floorStartFraction": 0.7,
+      "references": [
+        {
+          "url": "https://www.primevideo.com/detail/0HZWTBZYQQXYW48YBANMDM2MZE",
+          "kind": "official_series_page",
+          "episode": "S1E8 — The Show Must Go On",
+          "visualUsed": false
+        },
+        {
+          "url": "https://elcomercio.pe/mag/fama/que-ver/hazbin-hotel-donde-esta-escondida-lilith-morningstar-nndaml-noticia/",
+          "kind": "secondary_episode_frame",
+          "title": "Cadre du final S1, Lilith sur la plage céleste",
+          "visualUsed": true,
+          "localReference": "lilith-beach-secondary.png"
+        }
+      ],
+      "fidelityNotes": [
+        "Le cadre du final S1 fournit la palette pêche/or/rose, la mer calme, le ruban céleste blanc et la chaise dorée.",
+        "Lilith, ses cheveux et son chapeau intégralement retirés. Une chaise vide et le décor seul sont livrés.",
+        "Plage élargie, chaise décalée dans l’arrière-plan droit et zones cachées reconstruites pour une bande de combat vide.",
+        "Aucune conclusion sur un lieu précis tel que le Jardin d’Éden n’est tirée de cette image.",
+        "Fidélité artistique 1:1 non certifiée; comparaison native réalisée, contrôle dans le jeu à effectuer par intégration."
+      ],
+      "native": "/workspace/scratch/9f9df52fc08f/generated_images/exec-e76c0169-ddea-4d06-921c-63d735cf3915.png",
+      "master": "production/continuation-20261214/stages/masters/lilith-heaven-beach-s1.png",
+      "export": "public/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp",
+      "thumb": "public/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1-thumb.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "pixelExactExport": true,
+      "masterSha256": "765f515c40fe560f68b1167f734addcb0147d8d91f67bca034e194f228ddb346",
+      "exportSha256": "8862d356123c0af6dfd8978ecf9de061ca262c1eb08a1e4e601c949df30421b3",
+      "bytes": {
+        "master": 1835994,
+        "export": 1298704,
+        "thumb": 107758
+      },
+      "kind": "stage_scenery",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "runtimeStatus": "stage_scenery",
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "nativeVisualReviewed": true,
+      "backgroundPosition": "center bottom",
+      "layers": 1,
+      "promptsFile": "production/continuation-20261214/stages/prompts.json",
+      "runtimeBackground": "/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp",
+      "runtimeThumbnail": "/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1-thumb.webp",
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    },
+    {
+      "id": "extermination-roof",
+      "stageId": "extermination-roof",
+      "auditId": "extermination-roof",
+      "name": "Hazbin Hotel · Toit de l’extermination",
+      "reference": "Hazbin Hotel S1E8 — The Show Must Go On, toit de l’ancien hôtel avant destruction",
+      "sourceWorkTitle": "The Show Must Go On",
+      "floorStartFraction": 0.75,
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=IKUfXKnfEpA",
+          "kind": "official_episode_clip_metadata",
+          "title": "Alastor & Adam's Head To Head Battle Causes Havoc | Hazbin Hotel — Prime Video UK & IE",
+          "episode": "S1E8",
+          "visualUsed": false,
+          "accessObservation": "La page publique confirme le clip; lecture directe LOGIN_REQUIRED, aucune tentative de contournement."
+        },
+        {
+          "url": "https://tvtropes.org/pmwiki/pmwiki.php/VideoExamples/HazbinHotelS1E8TheShowMustGoOn",
+          "kind": "secondary_episode_frame",
+          "title": "Alastor vs Adam sur le toit de l’hôtel",
+          "visualUsed": true,
+          "imageUrl": "https://tvtropes.org/pmwiki/pub/images/hh_s1e08_alastor_vs_adam.png",
+          "localReference": "rooftop-secondary.png"
+        }
+      ],
+      "fidelityNotes": [
+        "Parapet bas, retour droit, lucarne métallique à gauche, larges dalles bordeaux et ciel rouge repris du cadre inspecté.",
+        "Personnages, ailes, armes, ombres de personnages et débris du premier plan retirés; zones occultées reconstruites.",
+        "Lucarne ramenée dans l’arrière-plan gauche pour dégager les appuis du duel. Aucun bâtiment, enseigne ni symbole supplémentaire inventé.",
+        "Clip officiel identifié, mais comparaison visuelle utilisant le cadre réhébergé; aucune lecture complète du clip revendiquée.",
+        "Fidélité artistique 1:1 non certifiée; comparaison native réalisée, contrôle dans le jeu à effectuer par intégration."
+      ],
+      "native": "/workspace/scratch/9f9df52fc08f/generated_images/exec-b41d7256-569f-488f-8df4-f5f970389d2f.png",
+      "master": "production/continuation-20261214/stages/masters/extermination-roof.png",
+      "export": "public/assets/production/continuation-20261214/stages/extermination-roof.webp",
+      "thumb": "public/assets/production/continuation-20261214/stages/extermination-roof-thumb.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "pixelExactExport": true,
+      "masterSha256": "bad842c2a4e3c72e88c6f4aa7f723f99aa2358f1e65dc2d0be52c040fc7db7c4",
+      "exportSha256": "5b6a97e42184e0e6c866e7f86ea42f751a8c657ed980628b7e7d3676b7e1df93",
+      "bytes": {
+        "master": 1858696,
+        "export": 1245282,
+        "thumb": 103762
+      },
+      "kind": "stage_scenery",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "runtimeStatus": "stage_scenery",
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": true,
+      "nativeVisualReviewed": true,
+      "backgroundPosition": "center bottom",
+      "layers": 1,
+      "promptsFile": "production/continuation-20261214/stages/prompts.json",
+      "runtimeBackground": "/assets/production/continuation-20261214/stages/extermination-roof.webp",
+      "runtimeThumbnail": "/assets/production/continuation-20261214/stages/extermination-roof-thumb.webp",
+      "inGameEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json"
+    }
+  ],
+  "verification": {
+    "nativeVisualReview": "passed_with_documented_limits",
+    "pixelExactExports": 15,
+    "browser": "passed",
+    "technical": "passed",
+    "browserEvidence": "docs/standalone/production-20261214-b/qa/browser-qa.json",
+    "nativeImageEvidence": "docs/standalone/production-20261214-b/qa/native-image-qa.json",
+    "technicalEvidence": "docs/standalone/production-20261214-b/qa/technical-qa.json"
+  },
+  "sourceHandoffs": [
+    "production/continuation-20261214/characters/handoff.json",
+    "production/continuation-20261214/costumes/handoff.json",
+    "production/continuation-20261214/stages/handoff.json"
+  ]
+}

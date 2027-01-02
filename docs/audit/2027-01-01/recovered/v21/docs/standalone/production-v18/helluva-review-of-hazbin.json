@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "batchId": "static-v18-hazbin-2026-11-27",
+  "reviewedAtUtc": "2026-11-27T08:25:14Z",
+  "reviewer": "recover_assets",
+  "independentOfProducer": true,
+  "scope": "Independent visual comparison of two selected Hazbin assets against the locally archived source images, with light/dark review composites actually opened. Read-only source/assets; only this report written.",
+  "status": "accepted_with_documented_limits",
+  "handoff": "docs/standalone/production-v18/hazbin-handoff.json",
+  "actuallyOpenedImageCount": 7,
+  "technicalMethod": "Recomputed SHA-256 of each selected PNG and WebP and compared every decoded RGBA byte, including RGB at alpha zero. Read local source snapshots; no further source-network request. JPEG review composites are visual inspection aids, not lossless masters.",
+  "assets": [
+    {
+      "id": "hz_arackniss-creator-2025-seated",
+      "decision": "accepted_for_seated_creator_concept_archive",
+      "master": "production/v18/hazbin/masters/hz_arackniss-creator-2025-seated-v2.png",
+      "export": "production/v18/hazbin/exports/hz_arackniss-creator-2025-seated-v2.webp",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "masterSha256": "428e939b6969c4d024459ea07ca429311ecb672a81f58e7d91be1d25995def8a",
+      "exportSha256": "a6115e77c3797f0ae84857f25fdb128f0f784efbf8697948cb0f7b99c0f9ad64",
+      "matchesHandoffHashes": true,
+      "rgbaExact": true,
+      "nativeAlphaRange": [
+        0,
+        255
+      ],
+      "sourceUrl": "https://bsky.app/profile/vivziepop.bsky.social/post/3lpqsod6yi224",
+      "sourceSnapshotRead": "production/v18/hazbin/references/3lpqsod6yi224.json",
+      "actuallyInspected": [
+        "production/v18/hazbin/references/3lpqsod6yi224.jpg",
+        "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-light-review.jpg",
+        "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-dark-review.jpg"
+      ],
+      "observations": [
+        "The same seated pose, hat, swept spiky hair, pink eye cluster, olive bow and brooch, bent limbs, braced hand and long paired black tips remain visible.",
+        "The exterior contour is complete with generous margins; no visible clipping, opaque background residue or bright halo on either composite.",
+        "Background bubbles, lettering and signature have been removed from the character presentation."
+      ],
+      "limits": [
+        "Head/eye proportions, small hair points, shading and line placement differ slightly from the source.",
+        "Archived 2025 creator concept, not a series production model or standing combat base.",
+        "The prior missing whole series-base gap remains open. No new identity, kit or animation is provided."
+      ],
+      "fidelityOneToOneCertified": false,
+      "browserReviewed": false
+    },
+    {
+      "id": "adam-maskless-pr07-portrait",
+      "decision": "accepted_for_head_and_collar_portrait",
+      "master": "production/v18/hazbin/masters/adam-maskless-pr07-portrait.png",
+      "export": "production/v18/hazbin/exports/adam-maskless-pr07-portrait.webp",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "masterSha256": "fafa59dff6835768e01ceaafa056188c60803069684a9f2a6e349442fee217a7",
+      "exportSha256": "068e83cfcec91c4907949b3b4f03a9f66ae8d982a46a888b22e8eed641a39535",
+      "matchesHandoffHashes": true,
+      "rgbaExact": true,
+      "nativeAlphaRange": [
+        0,
+        255
+      ],
+      "sourceUrl": "https://hazbinhotel.com/products/hazbin-hotel-trading-cards-adam-maskless-promo",
+      "actuallyInspected": [
+        "production/v18/hazbin/references/hazbin-hotel-trading-cards-adam-maskless-promo.jpg",
+        "production/v18/hazbin/references/adam-pr07-art-crop.png",
+        "production/v18/hazbin/qa/adam-maskless-pr07-portrait-light-review.jpg",
+        "production/v18/hazbin/qa/adam-maskless-pr07-portrait-dark-review.jpg"
+      ],
+      "sourceCropCheck": {
+        "sourceBox": [
+          642,
+          726,
+          1480,
+          1755
+        ],
+        "dimensions": [
+          838,
+          1029
+        ],
+        "rgbExactRectangularCrop": true
+      },
+      "observations": [
+        "The unmasked expression, swept brown hair, yellow eyes, cheek scratches, beard, high double-edged collar and entire halo ring/projecting segment are present.",
+        "All selected portrait contours are inside the canvas. Top halo tip and bottom collar margin are narrow but visibly intact.",
+        "No unwanted white/product border, opaque backdrop or colored cutout halo appears on either composite.",
+        "Body, wings, instrument and legs are not reconstructed; the output is clearly a head/collar portrait."
+      ],
+      "limits": [
+        "Foil product photography prevents an exact animation-color claim; palette, halo thickness and some face/hair contours differ.",
+        "The portrait intentionally ends at the collar and does not supply a full body or complete costume.",
+        "This does not close VAR-012 facial-animation requirements."
+      ],
+      "fidelityOneToOneCertified": false,
+      "browserReviewed": false
+    }
+  ],
+  "conclusion": "Both selected assets pass this independent visual and RGBA export review for the stated limited uses. Runtime/browser validation and global integration remain with root. No source, master, export or raw production evidence was modified."
+}

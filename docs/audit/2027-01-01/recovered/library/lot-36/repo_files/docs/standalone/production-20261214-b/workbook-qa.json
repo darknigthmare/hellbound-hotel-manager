@@ -1,0 +1,823 @@
+{
+  "date": "2026-12-14",
+  "status": "passed",
+  "mode": "--final",
+  "baselineCommit": "77fc3a5925511e3bfafe19cf61b7157ad94bce7c",
+  "output": "docs/standalone/production-20261214-b/INFERNAL_VERSUS_BIBLE_2026-12-14.xlsx",
+  "outputSha256": "d64f8a60e231c85bab1413975df3173314455261662b944abf731113d1e9eba0",
+  "outputBytes": 849015,
+  "baselineSha256": "d7e00ef9529d28e8df61ee78a043809418074f4478275c1a60069a5e91295bff",
+  "addedSheets": [
+    "Lots 2026-12-14",
+    "Livraisons 2026-12-14",
+    "Accès et sélection",
+    "Roster en combat"
+  ],
+  "expectedCounts": [
+    26,
+    9,
+    10,
+    7,
+    59,
+    9,
+    26,
+    26,
+    26,
+    0,
+    15,
+    11
+  ],
+  "rows": 26,
+  "oldLotRows": 15,
+  "newLotRows": 11,
+  "newTables": 4,
+  "runtimeTableRows": {
+    "access": 16,
+    "roster": 208
+  },
+  "rosterAtlasFilesExist": true,
+  "publicationReconciliation": "passed_accepted_ids_image_counts_base_costume_stage_counts_and_runtime_totals",
+  "cumulativeCounts": {
+    "catalogueIds": 209,
+    "distinctProductionIdentitiesAfterKnownAlias": 208,
+    "activeFighters": 208,
+    "standaloneBases": 124,
+    "catalogueIdsWithoutStandaloneBase": 85,
+    "distinctProductionIdentitiesWithoutStandaloneBase": 84,
+    "reserveGalleryEntries": 168,
+    "activeStages": 58,
+    "additionalStaticWardrobeChoices": 97
+  },
+  "fixedHyperlinkCount": 86,
+  "recalculation": "Artifact Tool",
+  "inputChangeCheck": "passed_missing_id_base_delta_browser_flag_restore",
+  "additionsExportReimportCheck": "passed_2000_cells_and_12_formula_values",
+  "nativeExcelRecalculation": "not_run",
+  "qaState": {
+    "status": "verified_locally",
+    "integratedIds": [
+      "hz_kitty-s1-fullbody",
+      "hz_ethan-s1-fullbody",
+      "hz_velvette_assistant-s1-fullbody",
+      "hb_vikki-queen-bee-s1-fullbody",
+      "hb_better_than_blitzo_guy-apology-s2-fullbody",
+      "hb_tour_guide_guy-cherub-s1-fullbody",
+      "hb_moxxie-antarctica",
+      "hb_millie-antarctica",
+      "hb_stolas-ozzies-formal",
+      "hb_moxxie-human-disguise-karen",
+      "hb_blitzo-cat-disguise-cherub",
+      "alastor-room-s1",
+      "valentino-lounge-s1",
+      "lilith-heaven-beach-s1",
+      "extermination-roof",
+      "hz_odette_carmine-s1-fullbody",
+      "hz_clara_carmine-s1-fullbody",
+      "hz_travis-pilot-fullbody",
+      "lucifer-six-wings-battle-s1",
+      "angel-six-arms-arsenal-s1e4",
+      "vaggie-battle-s1",
+      "adam-unmasked-s1",
+      "alastor-broken-staff-s1",
+      "hh-pentious-airship",
+      "lucifer-workshop-s1",
+      "rosie-emporium-s1"
+    ],
+    "inGameCheckedIds": [
+      "hz_kitty-s1-fullbody",
+      "hz_ethan-s1-fullbody",
+      "hz_velvette_assistant-s1-fullbody",
+      "hb_vikki-queen-bee-s1-fullbody",
+      "hb_better_than_blitzo_guy-apology-s2-fullbody",
+      "hb_tour_guide_guy-cherub-s1-fullbody",
+      "hb_moxxie-antarctica",
+      "hb_millie-antarctica",
+      "hb_stolas-ozzies-formal",
+      "hb_moxxie-human-disguise-karen",
+      "hb_blitzo-cat-disguise-cherub",
+      "alastor-room-s1",
+      "valentino-lounge-s1",
+      "lilith-heaven-beach-s1",
+      "extermination-roof",
+      "hz_odette_carmine-s1-fullbody",
+      "hz_clara_carmine-s1-fullbody",
+      "hz_travis-pilot-fullbody",
+      "lucifer-six-wings-battle-s1",
+      "angel-six-arms-arsenal-s1e4",
+      "vaggie-battle-s1",
+      "adam-unmasked-s1",
+      "alastor-broken-staff-s1",
+      "hh-pentious-airship",
+      "lucifer-workshop-s1",
+      "rosie-emporium-s1"
+    ],
+    "runtimeSummary": "26 dessins intégrés : 9 bases,10 costumes statiques,7 stages. Cumul : 208 entrées,45 kits propres,163 profils d’exhibition,58 stages,97 apparences statiques de réserve.",
+    "coverageSummary": "124 bases individuelles par défaut ; 85 IDs de catalogue, soit 84 identités distinctes après l’alias Travis, restent sans cette base. Les costumes ne sont pas comptés comme bases par défaut.",
+    "browserSummary": "280 contrôles passent ; 93 captures, dont 89 explicitement relues dans les deux rapports visuels. Les 26 dessins sont vus en jeu ; 4 apparences et 3 nouveaux décors disposent aussi de captures mobile émulé. Marges de Lucifer et échelle d’Adam corrigées puis contrôlées.",
+    "technicalSummary": "npm run qa réussi après les corrections finales : 443 tests dans 51 suites, TypeScript, ESLint, builds manager/standalone et 1 383 empreintes. 26 exports WebP exacts en RGBA ; aucun chemin actif ou export de réserve cassé.",
+    "sourceReports": [
+      "docs/standalone/production-20261214-b/qa/native-image-qa.json",
+      "docs/standalone/production-20261214-b/qa/technical-qa.json",
+      "docs/standalone/production-20261214-b/qa/browser-qa.json",
+      "docs/standalone/production-20261214-b/qa/prior-visual-review.json",
+      "docs/standalone/production-20261214-b/qa/new-visual-review.json",
+      "docs/standalone/ASSET_COVERAGE.json"
+    ]
+  },
+  "sourceFiles": [
+    {
+      "path": "production/continuation-20261214/characters/handoff.json",
+      "sha256": "67cfa2ec5ab9a8c3f5a828ee83a764d8071c236c6544fa966daaa936bd522c40",
+      "bytes": 25082
+    },
+    {
+      "path": "production/continuation-20261214/costumes/handoff.json",
+      "sha256": "9c8265ecc8dc2a994852d8a6bb580d7496faa7aa06d4a0285ce6c017a579fbc4",
+      "bytes": 34192
+    },
+    {
+      "path": "production/continuation-20261214/stages/handoff.json",
+      "sha256": "992c0ea8a23e73c3f2adaaf7be08b0dc328c8c859cf565f65a1f86a7169d9156",
+      "bytes": 14998
+    },
+    {
+      "path": "production/continuation-20261214-b/characters/handoff.json",
+      "sha256": "bb0815d043dade71bd544cb9038082a77a0b8afdc8a94b7e0b0fbbd6d6acf82f",
+      "bytes": 19843
+    },
+    {
+      "path": "production/continuation-20261214-b/costumes/handoff.json",
+      "sha256": "dd3385e532ac2f1ab318947fab9b59957f3dc3f2b6a6cd770e1785bf1ec1edd6",
+      "bytes": 52506
+    },
+    {
+      "path": "production/continuation-20261214-b/stages/handoff.json",
+      "sha256": "7cc4343d2aec9cb32f9d5fc507e2af17c7e2a13a584994323c2f6230977dce88",
+      "bytes": 14941
+    },
+    {
+      "path": "docs/standalone/extension-plan.json",
+      "sha256": "42b48aed0358f5177f1bb99ab2e187b63a752c7013490ef88c4e1c2cb0912e13",
+      "bytes": 1177660
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/publication-register.json",
+      "sha256": "8b3f81da2dc6e34d2e53320cac65b3083f45efcff594487cace6ae029e1bfb16",
+      "bytes": 153793
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/workbook-qa-state.json",
+      "sha256": "ef6439669c1e56d8124d8dde9a5d98985decce7c32503893718535af4d359ad2",
+      "bytes": 3140
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/native-image-qa.json",
+      "sha256": "eafcbac0f94b62be85b6d7119b9b04c653f8d0c25f455f96bced58dac6d57ab9",
+      "bytes": 11631
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/technical-qa.json",
+      "sha256": "7f5699640bb6aaccfbcb64b2c9d8cebd6e38fac4e5ef72347c9e9d4df32c14a3",
+      "bytes": 2754
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/browser-qa.json",
+      "sha256": "b4af43ff1ab040b419681ea814cfab8c2e8b987b267bfd74f39297093d3d0e4a",
+      "bytes": 4942
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/prior-visual-review.json",
+      "sha256": "6c488ca67237a33a7861d72d77bda546c666f2c6ed504a0dc26159fcd928e6d8",
+      "bytes": 34135
+    },
+    {
+      "path": "docs/standalone/production-20261214-b/qa/new-visual-review.json",
+      "sha256": "1140634b68a393c07f34c6b928527bc3d196165b073dffb05a048545fd00b928",
+      "bytes": 40417
+    },
+    {
+      "path": "docs/standalone/ASSET_COVERAGE.json",
+      "sha256": "adfbb90d4b568534e8798dd8a1f56ed1e122845d1009435866261da41f250581",
+      "bytes": 386850
+    }
+  ],
+  "imageFiles": [
+    {
+      "path": "production/continuation-20261214/characters/masters/hz_kitty-s1-fullbody.png",
+      "sha256": "1d3499d239b4bc5e1176fa6ed64e0c7d47c78007ee6703f50f672cf3c60e314e",
+      "bytes": 1321468
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+      "sha256": "b3a391a61bb3abcacf09dc0b864173baec3f5b8afb5ad45de879a65481eba913",
+      "bytes": 872134
+    },
+    {
+      "path": "production/continuation-20261214/characters/masters/hz_ethan-s1-fullbody-right-v2.png",
+      "sha256": "23631e6121ea81f4f956b63ae4ed0588d49bb1ffc2684f655285913f553c82aa",
+      "bytes": 1162883
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/characters/hz_ethan-s1-fullbody-right-v2.webp",
+      "sha256": "6f2076c0cbcd7a8ebe77aec3fb8eba7277cf87c80d4dcae8278df1535e735f91",
+      "bytes": 748312
+    },
+    {
+      "path": "production/continuation-20261214/characters/masters/hz_velvette_assistant-s1-fullbody-right-v2.png",
+      "sha256": "d9ed793a27f1b63720648371f948552daf60122aea752ab805e477660aa5fbfb",
+      "bytes": 632779
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/characters/hz_velvette_assistant-s1-fullbody-right-v2.webp",
+      "sha256": "73ed42d6605454636a87cb06cc12bf3386cfb6c3efc6288ec62d5d60ce870a9f",
+      "bytes": 362854
+    },
+    {
+      "path": "production/continuation-20261214/characters/masters/hb_vikki-queen-bee-s1-fullbody.png",
+      "sha256": "ef3a4f95fa5bc1a2fbe6ed6b690310b87cb7c889cff53573ad4eeb9c9cb93af9",
+      "bytes": 1312729
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/characters/hb_vikki-queen-bee-s1-fullbody.webp",
+      "sha256": "2d8bb06faa72ce97746a0c0cf0a1f58fe0deb4f23eb25bf8b159aefccdf4cd4f",
+      "bytes": 850904
+    },
+    {
+      "path": "production/continuation-20261214/characters/masters/hb_better_than_blitzo_guy-apology-s2-fullbody.png",
+      "sha256": "7ba5a20fe72d15fa8a73c4c255637951c07624f12593450ccda7c71c0592888f",
+      "bytes": 918507
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/characters/hb_better_than_blitzo_guy-apology-s2-fullbody.webp",
+      "sha256": "16ce1b347c5211ee3998e7fe7bc5c34c42e84d683ba6d521cd833b364af398a3",
+      "bytes": 583722
+    },
+    {
+      "path": "production/continuation-20261214/characters/masters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.png",
+      "sha256": "2a8a87d30e97a973d4d5a101a6d17f0e46d7f4b0fdb25c860611bbab5b2ae6a3",
+      "bytes": 1257716
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+      "sha256": "696c3b112e20c12baa81ccdedfc3c7a0e40da54e352e6f713e34adb550c8d2cb",
+      "bytes": 804608
+    },
+    {
+      "path": "production/continuation-20261214/costumes/masters/hb_moxxie-antarctica.png",
+      "sha256": "944404cf1316a6abe813c42c39cf73db610f6f8b775fb3e5db0457a35b063762",
+      "bytes": 1415977
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/costumes/hb_moxxie-antarctica.webp",
+      "sha256": "7e24020a82777c8c41ef4bc7cc4714a7cbca05855c847f9f5beab1c081ef16e9",
+      "bytes": 922936
+    },
+    {
+      "path": "production/continuation-20261214/costumes/masters/hb_millie-antarctica.png",
+      "sha256": "9e9f496495b3da27bbf2fb212614291dd4b4c56d55019e88a9ae4ef260780a00",
+      "bytes": 1323551
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/costumes/hb_millie-antarctica.webp",
+      "sha256": "6edbb1f3776892b31f93e0946864e65d00151386d3f64fe626b047b187e2a613",
+      "bytes": 859452
+    },
+    {
+      "path": "production/continuation-20261214/costumes/masters/hb_stolas-ozzies-formal.png",
+      "sha256": "a5ffe9914a2a49d247caea7aa67e40080e54a1e1578c0108fe8e67c4c508d967",
+      "bytes": 1220915
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/costumes/hb_stolas-ozzies-formal.webp",
+      "sha256": "f675cb24e1531d79046f1d40f29d328e9bfbfb7ed2b1dfc5d931f828af19fc52",
+      "bytes": 777244
+    },
+    {
+      "path": "production/continuation-20261214/costumes/masters/hb_moxxie-human-disguise-karen.png",
+      "sha256": "8313209f846aec1d42eeb703936b41b8c0d5b39f4c88354119c67d7655d8059b",
+      "bytes": 1444109
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/costumes/hb_moxxie-human-disguise-karen.webp",
+      "sha256": "d87a8780c7eeaadaf3641af0946cff4389978171afafd36fdf74d0da73c7e997",
+      "bytes": 958262
+    },
+    {
+      "path": "production/continuation-20261214/costumes/masters/hb_blitzo-cat-disguise-cherub.png",
+      "sha256": "6298d43e4dc9bf70d02b78c5faaf4574686e58188e1e40c8309393cb2e4cd05d",
+      "bytes": 1442364
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/costumes/hb_blitzo-cat-disguise-cherub.webp",
+      "sha256": "808743bc93dd4cec76159c7e70a82761d9018ce4b8f5d4318e41e24dd8b34185",
+      "bytes": 945768
+    },
+    {
+      "path": "production/continuation-20261214/stages/masters/alastor-room-s1.png",
+      "sha256": "62b92e1fba346c89292d594707e09de3f84ffa2b703ce8e7ffb2f8777fee1d65",
+      "bytes": 2082110
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/stages/alastor-room-s1.webp",
+      "sha256": "0864c5d8507bcbc5fd9f9a873555da4779ac33cc0e2a53f9927558354831108e",
+      "bytes": 1562564
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/stages/alastor-room-s1-thumb.webp",
+      "sha256": "dc06a2ef0f214c615077d6bdfc8d9169c6775927a0dd285582a24d4548e09dfa",
+      "bytes": 147062
+    },
+    {
+      "path": "production/continuation-20261214/stages/masters/valentino-lounge-s1.png",
+      "sha256": "4cbbca39984aa0eebd663dd516361ca645d8a274f6b5ec39ebcc776d2af08655",
+      "bytes": 2502541
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/stages/valentino-lounge-s1.webp",
+      "sha256": "55d5439ff8ab67f8ad8131f1a252213e98f26ef82368a123f24130a90e78a4e3",
+      "bytes": 1860932
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/stages/valentino-lounge-s1-thumb.webp",
+      "sha256": "01c120ab06faacf4e16b3590a65718a6c2a2bb60bdd7b0d154a0d86d054504bd",
+      "bytes": 163072
+    },
+    {
+      "path": "production/continuation-20261214/stages/masters/lilith-heaven-beach-s1.png",
+      "sha256": "765f515c40fe560f68b1167f734addcb0147d8d91f67bca034e194f228ddb346",
+      "bytes": 1835994
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp",
+      "sha256": "8862d356123c0af6dfd8978ecf9de061ca262c1eb08a1e4e601c949df30421b3",
+      "bytes": 1298704
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1-thumb.webp",
+      "sha256": "d5bf4235e05e795195665330f02c0bdb1317700acb0e0c99a22f7a8a16372186",
+      "bytes": 107758
+    },
+    {
+      "path": "production/continuation-20261214/stages/masters/extermination-roof.png",
+      "sha256": "bad842c2a4e3c72e88c6f4aa7f723f99aa2358f1e65dc2d0be52c040fc7db7c4",
+      "bytes": 1858696
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/stages/extermination-roof.webp",
+      "sha256": "5b6a97e42184e0e6c866e7f86ea42f751a8c657ed980628b7e7d3676b7e1df93",
+      "bytes": 1245282
+    },
+    {
+      "path": "public/assets/production/continuation-20261214/stages/extermination-roof-thumb.webp",
+      "sha256": "6a5c9abc230a7dfd20136e5aee3f89f53e87269e0b1ac258bb9c10215835e831",
+      "bytes": 103762
+    },
+    {
+      "path": "production/continuation-20261214-b/characters/masters/hz_odette_carmine-s1-fullbody.png",
+      "sha256": "1ae4c1d46ac7d6d8b294c94269ee35294845292bc531015cbc9dd266d196020c",
+      "bytes": 1147268
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+      "sha256": "240c0f31c51ba53b96ecffd01c9b9735553048f235f2abc4806b02ba236b9152",
+      "bytes": 694890
+    },
+    {
+      "path": "production/continuation-20261214-b/characters/masters/hz_clara_carmine-s1-fullbody.png",
+      "sha256": "9e1d9b270c1b7b5c88d4945ce60ecd76ede5a00167c32e86d3725e51dd571a38",
+      "bytes": 1143428
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/characters/hz_clara_carmine-s1-fullbody.webp",
+      "sha256": "eb5b96641507145ab40f5891500007349ffc5482d0a66a0bbaf4cd01ba551ad2",
+      "bytes": 687744
+    },
+    {
+      "path": "production/continuation-20261214-b/characters/masters/hz_travis-pilot-fullbody.png",
+      "sha256": "15b28a6b72eb6f6927a4d6ea49db58bb6d3a9dbc63cae0c976fa371a92f1958a",
+      "bytes": 1061546
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/characters/hz_travis-pilot-fullbody.webp",
+      "sha256": "9d394ebe3eb6e8f71a56a7005d1409fd62e420894435f0801714f224f04c403a",
+      "bytes": 630492
+    },
+    {
+      "path": "production/continuation-20261214-b/costumes/masters/lucifer-six-wings-battle-s1.png",
+      "sha256": "a95400d199505d61ee81ccbfb11694a925dc993efff90101119fac54e2bb4826",
+      "bytes": 1630457
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/costumes/lucifer-six-wings-battle-s1.webp",
+      "sha256": "33caad3bb94a4f6b3914ff771c2d22b33b3eeb9c557baaa2f908e4e96ef5d91a",
+      "bytes": 1073910
+    },
+    {
+      "path": "production/continuation-20261214-b/costumes/masters/angel-six-arms-arsenal-s1e4.png",
+      "sha256": "8b1dde1c55c1ce8e8694e13b7487667e3e750f530f07bad05956f7858cf824e7",
+      "bytes": 1083516
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/costumes/angel-six-arms-arsenal-s1e4.webp",
+      "sha256": "35699463cba8d291a4e10082ec14c2036d053ee5d95eecf4c9e7011bd33e685f",
+      "bytes": 736274
+    },
+    {
+      "path": "production/continuation-20261214-b/costumes/masters/vaggie-battle-s1.png",
+      "sha256": "3423d444962df9a74df29130c34cf0d77d572b4c32a30bbcbfcd15be79457fd0",
+      "bytes": 961509
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/costumes/vaggie-battle-s1.webp",
+      "sha256": "2dddb5bf0886052acf27788c674cfd1933cf36e729313258bbb11a9a1db170dd",
+      "bytes": 572470
+    },
+    {
+      "path": "production/continuation-20261214-b/costumes/masters/adam-unmasked-s1.png",
+      "sha256": "cc436e4fe3ef36a66d96ea273fee73dd71314e6201d43317cfe4e3d72cc7cdc2",
+      "bytes": 1389751
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/costumes/adam-unmasked-s1.webp",
+      "sha256": "567d2d87af8d949a307dbb3cc16989fa1456b47278e72776271b74f14e01a239",
+      "bytes": 865598
+    },
+    {
+      "path": "production/continuation-20261214-b/costumes/masters/alastor-broken-staff-s1.png",
+      "sha256": "8f07c73786674a695ad7c74af34270ccaa30aba9a98174a197c1e09aa3de973d",
+      "bytes": 547543
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/costumes/alastor-broken-staff-s1.webp",
+      "sha256": "14690ba2287addd57536996427bb4a71ebb2b4506898419526f07955d6aeadaa",
+      "bytes": 380862
+    },
+    {
+      "path": "production/continuation-20261214-b/stages/masters/hh-pentious-airship.png",
+      "sha256": "c9e89825ed65dd54c6198ebd4821e7776dd27cb218a99b64b42aa893e8d04d33",
+      "bytes": 1832284
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/stages/hh-pentious-airship.webp",
+      "sha256": "7b433eed14466d63eeb7597ee03fa8023c05e486c691d99feab57036c18e5b43",
+      "bytes": 1310654
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/stages/hh-pentious-airship-thumb.webp",
+      "sha256": "3369e830920a616487726a3c71cacc559e855c33b054f95667725dad7402c548",
+      "bytes": 40744
+    },
+    {
+      "path": "production/continuation-20261214-b/stages/masters/lucifer-workshop-s1.png",
+      "sha256": "f8db3b813024aaf198dcdff49a6fa5ea32b7e0b894ece3dcf394dbf48ce013a9",
+      "bytes": 2118612
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/stages/lucifer-workshop-s1.webp",
+      "sha256": "7a6b1daa9e99509a93f3e4ffcf73ea2b5846e905286af76239edf665c9923175",
+      "bytes": 1554316
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/stages/lucifer-workshop-s1-thumb.webp",
+      "sha256": "9d303ea83e9ae387a8a1bfb8e8e54b4e0f2a10bf901500c3c8a749137d5d32ff",
+      "bytes": 38244
+    },
+    {
+      "path": "production/continuation-20261214-b/stages/masters/rosie-emporium-s1.png",
+      "sha256": "c5a1df2382b919e59cf756da0cb39ddf5e10f7b05e83e28a76c03db73b751817",
+      "bytes": 2865054
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/stages/rosie-emporium-s1.webp",
+      "sha256": "469fff57e410583cef16ea17e7c3a56bdc57f4e49481d5bb869bcea0bd406e60",
+      "bytes": 2001124
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-b/stages/rosie-emporium-s1-thumb.webp",
+      "sha256": "f6c7bca1e87c5dbc32655424b0057d4898f5ce8f85516b8b30c7f788a6588b8a",
+      "bytes": 56848
+    }
+  ],
+  "packaging": {
+    "baseline": "/workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/INFERNAL_VERSUS_BIBLE_V17.xlsx",
+    "baselineSha256": "d7e00ef9529d28e8df61ee78a043809418074f4478275c1a60069a5e91295bff",
+    "output": "/workspace/scratch/8d8e1424fdc0/outputs/infernal-bible-20261214-b/INFERNAL_VERSUS_BIBLE_2026-12-14.xlsx",
+    "outputSha256": "d64f8a60e231c85bab1413975df3173314455261662b944abf731113d1e9eba0",
+    "originalSheetCount": 72,
+    "originalSheetOrder": [
+      "Guide V3",
+      "Modes V2",
+      "Histoires",
+      "Duels de campagne",
+      "Données moteur",
+      "Techniques signatures",
+      "Tenues et gardes",
+      "Finitions",
+      "Plans des arènes",
+      "Illustrations",
+      "Atelier et recette",
+      "Références V3",
+      "Campagnes V3",
+      "Chapitres V3",
+      "Illustrations V3",
+      "Movesets V3",
+      "Derniers Actes",
+      "Continuité V3",
+      "Synthèse",
+      "Chantiers",
+      "Parité CQC",
+      "Personnages",
+      "Kits combat",
+      "Variantes",
+      "Techniques",
+      "Arènes",
+      "Parcours",
+      "Recette",
+      "Sources",
+      "Guide V4",
+      "Fiches V4",
+      "Campagne globale",
+      "Réserves V4",
+      "Recette V4",
+      "Production V5",
+      "Catalogue V5",
+      "Variantes V5",
+      "Illustrations V5",
+      "Livraisons V5",
+      "Suites V5",
+      "Production V6",
+      "Cibles V6",
+      "Repères V6",
+      "Production V7",
+      "Cibles V7",
+      "Repères V7",
+      "Production V8",
+      "Cibles V8",
+      "Production V9",
+      "Cibles V9",
+      "Production V10",
+      "Cibles V10",
+      "Production V11",
+      "Cibles V11",
+      "Production V12",
+      "Cibles V12",
+      "Production V13",
+      "Cibles V13",
+      "Production V14",
+      "Cibles V14",
+      "Production V15",
+      "Cibles V15",
+      "Guides_Sources_20261127",
+      "Extensions_01_02",
+      "Ext_Fiches",
+      "Ext_Duos_Bonus",
+      "Ext_Recette",
+      "Ext_Runtime",
+      "Production V16",
+      "Cibles V16",
+      "Production V17",
+      "Cibles V17"
+    ],
+    "addedSheets": [
+      "Lots 2026-12-14",
+      "Livraisons 2026-12-14",
+      "Accès et sélection",
+      "Roster en combat"
+    ],
+    "addedPrintNames": [
+      {
+        "name": "_xlnm.Print_Area",
+        "localSheetId": "73",
+        "value": "'Livraisons 2026-12-14'!$A$1"
+      },
+      {
+        "name": "_xlnm.Print_Area",
+        "localSheetId": "75",
+        "value": "'Roster en combat'!$A$1"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "72",
+        "value": "'Lots 2026-12-14'!$1:$5"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "74",
+        "value": "'Accès et sélection'!$1:$5"
+      }
+    ],
+    "finalSheetCount": 76,
+    "openingSheet": "Lots 2026-12-14",
+    "openingSheetIndex": 72,
+    "preservedOriginalParts": 226,
+    "preservedWorksheetXmlParts": 72,
+    "preservedWorksheetSha256": {
+      "xl/worksheets/sheet1.xml": "3cf0654a83b400483875ce26c6888545b8e69ea2e7ba58adcd3a52f955b45f67",
+      "xl/worksheets/sheet2.xml": "f7f28d05d24df5fc916da546d9a6156e640adc2adea04c7d4ee63d72eb21ce53",
+      "xl/worksheets/sheet3.xml": "15b0a78b937a31cd7646657063bec2319fd5b6c4b76a76ba242fa7ff4edbcf29",
+      "xl/worksheets/sheet4.xml": "3f2bf2eb457099aec3f34f99268c9451942db44dcef6317f1cf25057d8b11d38",
+      "xl/worksheets/sheet5.xml": "761f61fe5380b3a66a61a94fcd3a21142928cba1c63a0a630ff19cc861d6d9d7",
+      "xl/worksheets/sheet6.xml": "4381cddf48093e42dd1782325a4cc00995e43c7c169fdfa7e6564ad97cad0cf0",
+      "xl/worksheets/sheet7.xml": "e079ba22938b6c72ba753e87b0018fbfd677abfdf75a0936f28eccfef430a1bb",
+      "xl/worksheets/sheet8.xml": "b8cb1b46c901a5b04b423b486f975f371522d62b98398730e205def1db013da0",
+      "xl/worksheets/sheet9.xml": "a516957a0e7c3e070a8e8eb5b07cdf19e348a8e91afc237eb206602970fe6f13",
+      "xl/worksheets/sheet10.xml": "f5d3a78cc157d8d0f90151273ccf88b6cca92fded2ed07653a9e39a9425ff456",
+      "xl/worksheets/sheet11.xml": "cb35c910670e7d59301da917521c15a6bf0ee19385779478271130d66e20753a",
+      "xl/worksheets/sheet12.xml": "3a2f59b0b8a229954d8e4f25ad9e1e862c610b3c9c63a0760695d8e4abe89976",
+      "xl/worksheets/sheet13.xml": "ab003fcbf204af1c11dd1e468a858139bf0f3f819b070efcd70786c1976aff31",
+      "xl/worksheets/sheet14.xml": "b1845a6af0b48f11438d836b43adc69c81902fe7fd203ee6a9ebeb46ffc512b9",
+      "xl/worksheets/sheet15.xml": "e35026a6cf3a1e388b2c5f1c02605b0ea56bf7396e20f0e965681e2060675a3e",
+      "xl/worksheets/sheet16.xml": "d4e572544ff411c3c5cfefe4bdc92907b2897e42a4e2a4aabb603837c5d273b9",
+      "xl/worksheets/sheet17.xml": "1293e22f05121962e0a3d67f830dbadd4f4ec7411ac592c9ce2b77f1357024ca",
+      "xl/worksheets/sheet18.xml": "673aa63354777b1f24986d9d5165b9088f32512119a569031d90f5f44d91bf86",
+      "xl/worksheets/sheet19.xml": "0ca123ebf3f79b0a54d99f6f9308ab72b737bf6e79f24c08823411d8420d3747",
+      "xl/worksheets/sheet20.xml": "861b9cde9b4ada4ef72f4168113d052363ed8133d51abb9814012461c4e4a68a",
+      "xl/worksheets/sheet21.xml": "3600fc2dd42fa61fe32fd2939d365fd3600a1c20e0da1e93cf2ccc13b08b1f26",
+      "xl/worksheets/sheet22.xml": "c4650e784ce728da091e822d809a93e3541cef8f401d42c1efa60d8568a663d2",
+      "xl/worksheets/sheet23.xml": "82d48e8fcce9c080d7d799ae64dd2fdcef65e24a33713bcf2deea23209262cc0",
+      "xl/worksheets/sheet24.xml": "dbe3ff059190b3adb48a6c02cc9a7d9ff5b86c49138950de51e42a531237ed20",
+      "xl/worksheets/sheet25.xml": "340fd57ea509fc92da0d1622a901f85645b82e00d5e82d950d6545046aae5ee5",
+      "xl/worksheets/sheet26.xml": "5a60d9cdf6f83453b5de1ae3019aa167ed8cbd45f523fd38c61511a1cc625f07",
+      "xl/worksheets/sheet27.xml": "96225d90bc05499316433d0098e860d36c42d031a9560f924170e7eca6013f00",
+      "xl/worksheets/sheet28.xml": "8f0944b55d72aa5eba06ebdf967057f4c8d63edf7c162975191946ad881a35e7",
+      "xl/worksheets/sheet29.xml": "8b2cdd073bb47789c40996db2ed7e1c43d00b9217fb233af7d044c08bacafc2a",
+      "xl/worksheets/sheet30.xml": "8737aa70238e1ee4ed5f5f229bd5e91b0980e5e5a06fa9a3b8a9b52af0938572",
+      "xl/worksheets/sheet31.xml": "a4869d6c52a709fd60f20021f321b6e6e8315bee393570ff11c114042cd7a849",
+      "xl/worksheets/sheet32.xml": "a89fd5d0486f9e1a5fb9477bf8695933672bafb99865b5cce0ba6b2559ac09f0",
+      "xl/worksheets/sheet33.xml": "fa50e1ae8b103ec30f006c428168ee0f9ecf9114728924527dc1b8de59bf8b48",
+      "xl/worksheets/sheet34.xml": "3a4c7b085aaae943f8150eddd31d6757c151bd98c552dd0edcd8ce02e0fb6c49",
+      "xl/worksheets/sheet35.xml": "a31d02b40b8348d0c0cffe66899a67e02de577e01d1849cebb496991ac7fd05d",
+      "xl/worksheets/sheet36.xml": "a894be96ffed6e0793a3201576b2788415d469c1452125b49e59180206d09056",
+      "xl/worksheets/sheet37.xml": "7d70349e4445a0ccd8d16017839a443fefb4328f7e10dcceb48d31690813a6e3",
+      "xl/worksheets/sheet38.xml": "9b99123da316aeb27cf11f94150abda0d0bb53fef74604a96c5bce004c96049a",
+      "xl/worksheets/sheet39.xml": "ec9d6ba03212ad0d88a27ff258b1b0cd96aa6396e3860b8b7e32241e13618180",
+      "xl/worksheets/sheet40.xml": "791f6605ad366f049ad0f7400b195c7d95676d42029f24cc28e0b4862ff3caa5",
+      "xl/worksheets/sheet41.xml": "33d89b5beed1e6da0ed5f92c7e1cc011072571a3b4f8865c15e55a3b1eb11229",
+      "xl/worksheets/sheet42.xml": "053e64b7cc9d32cb7294f1faf37a78e84705f887cfda9c84efa1e22b3c057f60",
+      "xl/worksheets/sheet43.xml": "3d112bee3376a4e97c83f72340ab41d816a35a65817168e2699795de548e7cee",
+      "xl/worksheets/sheet44.xml": "e80c1a1862c8255c0e9499b2cc36e6491a66846ed5c43c2b57875c7462e7300f",
+      "xl/worksheets/sheet45.xml": "15256b6a2933a55df941ad34dd5ec905d56a4a0935fe35c611ce930fdaef5c90",
+      "xl/worksheets/sheet46.xml": "744a05abb352d58887f20c8c27541e25a0c0dd0208be4ad92b72918a65d73470",
+      "xl/worksheets/sheet47.xml": "a61e9e8a38d0ba2526079989d66b95bfa5d078ccea7d06e41d269209e03dbb27",
+      "xl/worksheets/sheet48.xml": "5deafe639c98610bba3d96921dce606f7d7683778572f0d3807c3f930e0c98c6",
+      "xl/worksheets/sheet49.xml": "d9af98dedb2cb8b800cdae8183bbaeec4e51daaa5ef803353eb6ba8b8d90dfa4",
+      "xl/worksheets/sheet50.xml": "4ba061e1cfd85088a6e979c9b14069eed669304f432cf5169eb2d17cb36b9ee0",
+      "xl/worksheets/sheet51.xml": "83d0d8a6e9bf2b64f9a1489aca9ec4a8c5caf693f10e767b869374fcc7abb038",
+      "xl/worksheets/sheet52.xml": "1c1339dde55daeb6db7ed3abbf0e3506d6866221d60da42a81f0c00e2f07c986",
+      "xl/worksheets/sheet53.xml": "f957c64542a84346c5eec891336734bf83266229e88c1b58a9c91db4155e4a45",
+      "xl/worksheets/sheet54.xml": "2b09215c45a0cf1244cc77643399a9900a61998e2bf1749236766b0be877c2ae",
+      "xl/worksheets/sheet55.xml": "a6e244082c80d07c855a9a68ed864a3697a660253b18964070e1bac89b7b339e",
+      "xl/worksheets/sheet56.xml": "3ef5027e33764198db227be6f8a246d3ac70502cad511393bd3609e33b5f6c99",
+      "xl/worksheets/sheet57.xml": "7e13699a1920b5e331cfa232e35e99499db53ca063bd49f8d18c2419e8ac65a8",
+      "xl/worksheets/sheet58.xml": "754d09707b5321f420f3b7811876c46fa89c8c8c9bc1d72438681725cf12bb09",
+      "xl/worksheets/sheet59.xml": "30e4f26f6f0f8bf70ac0d639f60e1f8a3876190cd6ac8ec0cc7e49b1e4b3a4a7",
+      "xl/worksheets/sheet60.xml": "d5863a8f442826d21fe21480f3b3aa589c04264657514344a2be8cf69c7902c5",
+      "xl/worksheets/sheet61.xml": "2e8f8ec89b41316455e15315b51a65319f130960383f058567de9f2874c85208",
+      "xl/worksheets/sheet62.xml": "c077f9f768e4dd5419157e776ab0edc55aa16c3512b5444c0dfcf8a6cb67e7e3",
+      "xl/worksheets/sheet63.xml": "1f6070b566d6ce95f4b21b87c3d8a258688611cfcafddb388c330ce3bde3e463",
+      "xl/worksheets/sheet64.xml": "6071c6909246903a8ecfa594afec0a4a953c539692a27eaec7d2c572ade6b9a4",
+      "xl/worksheets/sheet65.xml": "0e5f23952cb447ad5c37e987cba176c06cad29031f086b0ef0c49f9fedf2fda5",
+      "xl/worksheets/sheet66.xml": "38c3644cef2af619e3344e692244f76324a118fdd7a6e1a25f1fc8ade79ce6e6",
+      "xl/worksheets/sheet67.xml": "e5394cac0361a636af361e4b2c6beb1b70bd68d07496cc280939b37c66dde55e",
+      "xl/worksheets/sheet68.xml": "46731e3a35c04d74f8e74c2ff405387a2e2021e5e089c301dbb7279b8661c63b",
+      "xl/worksheets/sheet69.xml": "0b8fcf81fc3e0710be81715b418b2305ba12a003e07e3e55204920c4409c106d",
+      "xl/worksheets/sheet70.xml": "fa0337dc92caed57f56ee1684684c9e9a3ef0c983197516b099dae5051d6b7bb",
+      "xl/worksheets/sheet71.xml": "c6d67741cd2ef3438f056529f16605910c565ab90fd2780e56ffadaa6718275b",
+      "xl/worksheets/sheet72.xml": "59743b571369f69721e85e855f8e7fe7d1efcb3c839b9c728a671919ed571d30"
+    },
+    "preservedTableXmlParts": 81,
+    "originalPartsChangedUnexpectedly": [],
+    "formulasInAddedSheets": {
+      "Lots 2026-12-14": 12,
+      "Livraisons 2026-12-14": 0,
+      "Accès et sélection": 0,
+      "Roster en combat": 0
+    },
+    "newFormulaErrorCells": 0,
+    "zipAndXmlValidation": "passed",
+    "nativeExcelRecalculation": "not_run",
+    "preservationMethod": "Original OOXML parts retained byte for byte except append-only package manifests, shared strings and styles."
+  },
+  "renderedViews": [
+    {
+      "label": "summary",
+      "sheetName": "Lots 2026-12-14",
+      "range": "A1:C20",
+      "final": true
+    },
+    {
+      "label": "context",
+      "sheetName": "Lots 2026-12-14",
+      "range": "A22:C33",
+      "final": true
+    },
+    {
+      "label": "deliveries",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "A1:E8",
+      "final": true
+    },
+    {
+      "label": "sources-limits",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "L5:M7",
+      "final": false
+    },
+    {
+      "label": "identity-0",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "A6:K9",
+      "final": false
+    },
+    {
+      "label": "identity-1",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "A10:K13",
+      "final": false
+    },
+    {
+      "label": "identity-2",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "A14:K17",
+      "final": false
+    },
+    {
+      "label": "identity-3",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "A18:K21",
+      "final": false
+    },
+    {
+      "label": "identity-4",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "A22:K25",
+      "final": false
+    },
+    {
+      "label": "identity-5",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "A26:K29",
+      "final": false
+    },
+    {
+      "label": "identity-6",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "A30:K31",
+      "final": false
+    },
+    {
+      "label": "new-stage-limits",
+      "sheetName": "Livraisons 2026-12-14",
+      "range": "L29:M31",
+      "final": true
+    },
+    {
+      "label": "access-top",
+      "sheetName": "Accès et sélection",
+      "range": "A1:C12",
+      "final": true
+    },
+    {
+      "label": "access-bottom",
+      "sheetName": "Accès et sélection",
+      "range": "A13:C21",
+      "final": false
+    },
+    {
+      "label": "roster-top",
+      "sheetName": "Roster en combat",
+      "range": "A1:G13",
+      "final": true
+    },
+    {
+      "label": "roster-middle",
+      "sheetName": "Roster en combat",
+      "range": "A109:G119",
+      "final": false
+    },
+    {
+      "label": "roster-bottom",
+      "sheetName": "Roster en combat",
+      "range": "A204:G213",
+      "final": false
+    }
+  ],
+  "savedChecks": {
+    "style": {
+      "status": "passed",
+      "output": "{\n  \"workbook\": \"/tmp/iv-bible-8d8e1424/additions-20261214-b.xlsx\",\n  \"expected\": \"Arial\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 4,\n    \"cells\": 2083\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Lots 2026-12-14\": {\n      \"bodySizePt\": 11.0,\n      \"checkedCells\": 24\n    },\n    \"Acc\\u00e8s et s\\u00e9lection\": {\n      \"bodySizePt\": 11.0,\n      \"checkedCells\": 10\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}"
+    },
+    "formulas": {
+      "status": "passed",
+      "output": "Formula checks passed (0 declared Active Selection ranges)."
+    },
+    "worksheetOrder": {
+      "status": "passed",
+      "output": "Worksheet order and error-cache checks passed (76 worksheet parts checked)."
+    },
+    "package": {
+      "status": "passed",
+      "output": "{\"status\": \"passed\", \"outputSha256\": \"d64f8a60e231c85bab1413975df3173314455261662b944abf731113d1e9eba0\", \"finalSheets\": 76, \"finalTables\": 85, \"allFrozenOriginalPartsPreservedByteForByte\": 226}"
+    }
+  }
+}

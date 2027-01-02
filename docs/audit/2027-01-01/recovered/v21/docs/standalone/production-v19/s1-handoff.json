@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "edition": "V19",
+  "date": "2026-11-27",
+  "scope": "Hazbin Hotel season 1 only; episode 5 prop and episode 8 costume",
+  "repository": "darknigthmare/hellbound-hotel-manager",
+  "baselineCommit": "2e85507976a3448e0e881f6eaa7678f7015705f7",
+  "method": "Built-in image_gen only; one isolated asset per call; one targeted visual correction per asset; source references inspected before generation. Native generated PNGs copied byte-for-byte; Pillow lossless exact WebP conversion only.",
+  "status": "artwork_and_alpha_review_complete_runtime_pending",
+  "counts": {
+    "generationAttempts": 4,
+    "generatedCandidates": 4,
+    "refusedAttempts": 0,
+    "retainedDrawings": 2,
+    "rejectedCandidates": 2,
+    "retainedNativePng": 2,
+    "retainedLosslessWebp": 2,
+    "deliveredImageFiles": 4,
+    "deliveredImageBytes": 1927157,
+    "newPlayableKits": 0,
+    "newIdentities": 0,
+    "newStandaloneBases": 0,
+    "newAnimationCycles": 0,
+    "newStaticCostumes": 1,
+    "newStaticProps": 1
+  },
+  "assets": [
+    {
+      "id": "lucifer-rubber-duck-s1e5",
+      "sourceIdentityId": "lucifer",
+      "name": "Canard de Lucifer · S1E5",
+      "category": "prop",
+      "kind": "prop",
+      "master": "production/v19/s1/masters/lucifer-rubber-duck-s1e5.png",
+      "export": "public/assets/production/v19/s1/lucifer-rubber-duck-s1e5.webp",
+      "productionExport": "production/v19/s1/exports/lucifer-rubber-duck-s1e5.webp",
+      "nativeOriginal": "/workspace/scratch/52d92eacad9f/generated_images/exec-db5258f6-6ad8-49b9-ad9e-1b9f787861c0.png",
+      "selectedVersion": 2,
+      "nativePngPreserved": true,
+      "rgbaExact": true,
+      "webpLossless": true,
+      "webpExact": true,
+      "productionAndPublicCopiesExact": true,
+      "creativePixelProcessingOutsideImagegen": false,
+      "width": 1254,
+      "height": 1254,
+      "masterBytes": 555961,
+      "exportBytes": 311276,
+      "masterSha256": "2f34249efb4fc09e3b954f3ae9313c730d162d2f4d86f8e029c3a0e0b79a4ed7",
+      "exportSha256": "60beb20a086efc45c47d7f374559e822035e775a2e426d3470baf587f610d615",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBox": [
+        49,
+        175,
+        1107,
+        1254
+      ],
+      "alphaBoxGt16": [
+        276,
+        178,
+        953,
+        1075
+      ],
+      "alphaZeroPixels": 1162714,
+      "alphaPartialPixels": 408608,
+      "alphaOpaquePixels": 1194,
+      "nativeAlphaAtCanvasEdgeMax": 1,
+      "intendedRuntimeStatus": "reserve_gallery",
+      "runtimeIntegrationStatus": "pending_parent_integration",
+      "gameplayEligibility": "reference_only",
+      "continuity": "season_1",
+      "episode": 5,
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_object",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newIdentity": false,
+      "addsStandaloneBase": false,
+      "newCombatKit": false,
+      "inGameChecked": false,
+      "fidelityOneToOneCertified": false,
+      "recommendedRendering": "contain; preserve complete native silhouette; no cover crop",
+      "references": [
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=dYw9LArY690&t=32s",
+          "publisher": "Prime Video",
+          "title": "Lucifer and His Daughter Charlie Reunite | Hazbin Hotel | Prime Video",
+          "sourceContinuity": "season_1",
+          "sourceFrameSeconds": 32,
+          "timeAccuracy": "Derived from public 1- or 2-second storyboard sampling; not a frame-accurate timecode.",
+          "path": "production/v19/s1/references/lucifer-duck-32s-native.png",
+          "sha256": "3036a69ef74c5d2ebb3901e8559324c5ece97dd745381b1146a51e07767e51cb",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/s1/references/lucifer-duck-storyboard-M1.jpg",
+          "crop": [
+            320,
+            360,
+            640,
+            540
+          ],
+          "inspection": "Native storyboard sheet and unscaled crop visually inspected before generation."
+        },
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=dYw9LArY690&t=36s",
+          "publisher": "Prime Video",
+          "title": "Lucifer and His Daughter Charlie Reunite | Hazbin Hotel | Prime Video",
+          "sourceContinuity": "season_1",
+          "sourceFrameSeconds": 36,
+          "timeAccuracy": "Derived from public 1- or 2-second storyboard sampling; not a frame-accurate timecode.",
+          "path": "production/v19/s1/references/lucifer-duck-36s-native.png",
+          "sha256": "e6e54ad64c014df0dc43b07c3c39e5aad3d59319c1fb21f41208c4fe6b060eb4",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/s1/references/lucifer-duck-storyboard-M2.jpg",
+          "crop": [
+            0,
+            0,
+            320,
+            180
+          ],
+          "inspection": "Native storyboard sheet and unscaled crop visually inspected before generation."
+        }
+      ],
+      "prompts": [
+        "production/v19/s1/lucifer-duck-prompt.txt",
+        "production/v19/s1/lucifer-duck-correction-01-prompt.txt"
+      ],
+      "qaComposite": "production/v19/s1/qa/lucifer-rubber-duck-s1e5-light-dark.png",
+      "technicalReview": {
+        "masterPreservedByteForByte": true,
+        "losslessWebpAllRgbaBytesEqual": true,
+        "rgbUnderZeroAlphaPreserved": true,
+        "noPixelCleanupOrAlphaNormalization": true,
+        "diagnosticCompositesOnly": true
+      },
+      "limitations": [
+        "Native reference frames are 320×180 public preview cells, not HD episode frames.",
+        "The high-resolution generated drawing cannot establish finer source detail than its references.",
+        "One static image only; no new animation, combat kit or certified 1:1 reconstruction.",
+        "Artwork and actual RGBA composites checked; game viewing remains for parent integration."
+      ],
+      "sourcePose": "Canard entier tenu sur le gant de Lucifer à 32 s ; vue à 36 s en corroboration. Le gant et le halo sont retirés.",
+      "review": "Corps jaune, bec orange, haut-de-forme violet incliné, petit nœud rouge et queue relevée conservés. La correction supprime un sourcil supplémentaire, les rubans pendants du nœud et les trois pointes de plume inventées, remplacées par un contour d’aile arrondi. Proportions, angle du bec, contours du chapeau et teintes restent redessinés depuis un très petit objet dans les sources.",
+      "alphaObservation": "Composition native sur fond clair et bleu-noir inspectée : contour complet, pas de halo visible significatif ni fond rectangulaire. Quelques pixels d’alpha très faible peuvent atteindre les marges ; aucun nettoyage n’est appliqué.",
+      "specialScope": "Accessoire statique S1E5 uniquement ; aucun feu, mécanisme, salto ou effet animé n’est revendiqué."
+    },
+    {
+      "id": "sir-pentious-general-s1e8",
+      "sourceIdentityId": "sirpentious",
+      "name": "Sir Pentious · uniforme de général S1E8",
+      "category": "costume",
+      "kind": "costume",
+      "master": "production/v19/s1/masters/sir-pentious-general-s1e8.png",
+      "export": "public/assets/production/v19/s1/sir-pentious-general-s1e8.webp",
+      "productionExport": "production/v19/s1/exports/sir-pentious-general-s1e8.webp",
+      "nativeOriginal": "/workspace/scratch/52d92eacad9f/generated_images/exec-0d61bbaf-5373-4de6-815d-c43104f8e698.png",
+      "selectedVersion": 2,
+      "nativePngPreserved": true,
+      "rgbaExact": true,
+      "webpLossless": true,
+      "webpExact": true,
+      "productionAndPublicCopiesExact": true,
+      "creativePixelProcessingOutsideImagegen": false,
+      "width": 1168,
+      "height": 1346,
+      "masterBytes": 644478,
+      "exportBytes": 415442,
+      "masterSha256": "6b9ed6eb6e2eb66df154c7c1d44dad08014201131bc7671eb3b87586d3807414",
+      "exportSha256": "412a37f0f64a512609956b4e2d30410a08ba38d356b37e705d1169ea620e8ee8",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBox": [
+        57,
+        35,
+        1130,
+        1328
+      ],
+      "alphaBoxGt16": [
+        139,
+        69,
+        1051,
+        1226
+      ],
+      "alphaZeroPixels": 1194409,
+      "alphaPartialPixels": 376643,
+      "alphaOpaquePixels": 1076,
+      "nativeAlphaAtCanvasEdgeMax": 0,
+      "intendedRuntimeStatus": "selectable_static_costume",
+      "runtimeIntegrationStatus": "pending_parent_integration",
+      "gameplayEligibility": "wearable",
+      "continuity": "season_1",
+      "episode": 8,
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newIdentity": false,
+      "addsStandaloneBase": false,
+      "newCombatKit": false,
+      "inGameChecked": false,
+      "fidelityOneToOneCertified": false,
+      "recommendedRendering": "contain; preserve complete native silhouette; no cover crop",
+      "references": [
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=9Zm-mLHoHBw&t=10s",
+          "publisher": "Prime Video Canada",
+          "title": "Season Finale First Look - Hazbin Hotel | Prime Video",
+          "sourceContinuity": "season_1",
+          "sourceFrameSeconds": 10,
+          "timeAccuracy": "Derived from public 1- or 2-second storyboard sampling; not a frame-accurate timecode.",
+          "path": "production/v19/s1/references/pentious-general-full-10s-native.png",
+          "sha256": "d64016c2d825598d4fbb73625c146699ce9b6ea649bf4f14c540b1471145c227",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/s1/references/9Zm-mLHoHBw-M0.jpg",
+          "crop": [
+            640,
+            180,
+            960,
+            360
+          ],
+          "inspection": "Native storyboard sheet and unscaled crop visually inspected before generation."
+        },
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=9Zm-mLHoHBw&t=12s",
+          "publisher": "Prime Video Canada",
+          "title": "Season Finale First Look - Hazbin Hotel | Prime Video",
+          "sourceContinuity": "season_1",
+          "sourceFrameSeconds": 12,
+          "timeAccuracy": "Derived from public 1- or 2-second storyboard sampling; not a frame-accurate timecode.",
+          "path": "production/v19/s1/references/pentious-general-full-12s-native.png",
+          "sha256": "17be6e5e8a599091b61b4435bdc4b5ca121abe8fbbadcee16bd8079cdf0cba2c",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/s1/references/9Zm-mLHoHBw-M0.jpg",
+          "crop": [
+            0,
+            360,
+            320,
+            540
+          ],
+          "inspection": "Native storyboard sheet and unscaled crop visually inspected before generation."
+        },
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=9Zm-mLHoHBw&t=18s",
+          "publisher": "Prime Video Canada",
+          "title": "Season Finale First Look - Hazbin Hotel | Prime Video",
+          "sourceContinuity": "season_1",
+          "sourceFrameSeconds": 18,
+          "timeAccuracy": "Derived from public 1- or 2-second storyboard sampling; not a frame-accurate timecode.",
+          "path": "production/v19/s1/references/pentious-general-uniform-18s-native.png",
+          "sha256": "e802e6fb11fedaacd8d4b2a7ee03c6bffbbcae4f8ab0baed00ff1d1eae6ec313",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/s1/references/9Zm-mLHoHBw-M1.jpg",
+          "crop": [
+            0,
+            0,
+            320,
+            180
+          ],
+          "inspection": "Native storyboard sheet and unscaled crop visually inspected before generation."
+        },
+        {
+          "type": "official_video_public_storyboard",
+          "url": "https://www.youtube.com/watch?v=xESMgoQc1gE&t=2s",
+          "publisher": "Prime Video Philippines",
+          "title": "Hazbin Hotel: A Job For Nifty | Prime Video",
+          "sourceContinuity": "season_1",
+          "sourceFrameSeconds": 2,
+          "timeAccuracy": "Derived from public 1- or 2-second storyboard sampling; not a frame-accurate timecode.",
+          "path": "production/v19/s1/references/pentious-general-face-2s-native.png",
+          "sha256": "5f7f7267c945701bfc5e5977e22e56dcaf5a557c9bba7d60dc1f41ac51197ff0",
+          "nativeDimensions": [
+            320,
+            180
+          ],
+          "sourceSheet": "production/v19/s1/references/xESMgoQc1gE-M0.jpg",
+          "crop": [
+            640,
+            0,
+            960,
+            180
+          ],
+          "inspection": "Native storyboard sheet and unscaled crop visually inspected before generation."
+        }
+      ],
+      "prompts": [
+        "production/v19/s1/sir-pentious-general-prompt.txt",
+        "production/v19/s1/sir-pentious-general-correction-01-prompt.txt"
+      ],
+      "qaComposite": "production/v19/s1/qa/sir-pentious-general-s1e8-light-dark.png",
+      "technicalReview": {
+        "masterPreservedByteForByte": true,
+        "losslessWebpAllRgbaBytesEqual": true,
+        "rgbUnderZeroAlphaPreserved": true,
+        "noPixelCleanupOrAlphaNormalization": true,
+        "diagnosticCompositesOnly": true
+      },
+      "limitations": [
+        "Native reference frames are 320×180 public preview cells, not HD episode frames.",
+        "The high-resolution generated drawing cannot establish finer source detail than its references.",
+        "One static image only; no new animation, combat kit or certified 1:1 reconstruction.",
+        "Artwork and actual RGBA composites checked; game viewing remains for parent integration."
+      ],
+      "sourcePose": "Silhouette entière à 10 s, mains sur les hanches, queue étirée à droite ; plan entier 12 s et gros plans officiels pour détails.",
+      "review": "Uniforme bleu et or, bicorne à œil rose, plume saumon, épaulettes, cordon, ceinture rouge et queue entière présents. La première image avait un écusson ovale et trois petits losanges ; correction appliquée vers un grand losange et deux petits vus dans la source. Expression, angle du visage, longueur de la queue et de la plume, proportions du chapeau et détails de galons restent adaptés et ne sont pas certifiés 1:1.",
+      "alphaObservation": "Compositions native RGBA clair/sombre inspectées. Chapeau, plume et queue contenus, pas de fond, pas de halo significatif à taille de revue. Marge supérieure plus faible que 10 % demandés, sans coupe du contour.",
+      "specialScope": "Costume militaire S1E8 de l’identité Sir Pentious déjà existante ; aucun personnage ou kit ajouté. Aucun lien avec la variante rachetée VAR-010 refusée."
+    }
+  ],
+  "refusals": [],
+  "rejectedCandidates": [
+    {
+      "id": "lucifer-rubber-duck-s1e5-attempt-01",
+      "path": "production/v19/s1/masters/lucifer-rubber-duck-s1e5-attempt-01.png",
+      "reason": "Extra eyebrow, long red bow tails and scalloped feather outline corrected in selected native version 2."
+    },
+    {
+      "id": "sir-pentious-general-s1e8-attempt-01",
+      "path": "production/v19/s1/masters/sir-pentious-general-s1e8-attempt-01.png",
+      "reason": "Oval chest emblem and one extra small diamond corrected in selected native version 2."
+    }
+  ],
+  "deferredTargets": [
+    {
+      "id": "alastor-broken-staff-s1e8",
+      "status": "official_reference_signin_wall_no_generation",
+      "url": "https://www.youtube.com/watch?v=IKUfXKnfEpA",
+      "evidence": "production/v19/s1/references/IKUfXKnfEpA-player-metadata.json",
+      "reason": "Official battle clip returned LOGIN_REQUIRED age-check status and no inspectable storyboard; no attempt to bypass. Distinct prop remains open.",
+      "generationAttempted": false
+    },
+    {
+      "id": "niffty-angelic-dagger-s1e8",
+      "status": "reference_incomplete_no_generation",
+      "url": "https://www.youtube.com/watch?v=xESMgoQc1gE",
+      "evidence": [
+        "production/v19/s1/references/niffty-dagger-official-thumbnail.jpg",
+        "production/v19/s1/references/xESMgoQc1gE-M2.jpg",
+        "production/v19/s1/references/niffty-pr03-official.jpg"
+      ],
+      "reason": "Official HD thumbnail establishes narrow blade and curved guard but hand and graphic obscure the grip; reviewed clip frames and official PR03 card do not establish entire handle cleanly. No invented complete prop.",
+      "generationAttempted": false
+    }
+  ],
+  "duplicateCheck": {
+    "searchLocations": [
+      "src/lib/infernal-appearances.ts",
+      "art/infernal-versus/production/reserve-assets.json",
+      "docs/standalone/extension-plan.json",
+      "tracked asset path inventory"
+    ],
+    "queries": [
+      "general",
+      "général",
+      "pentious.*uniform",
+      "canard",
+      "rubber.duck",
+      "niffty.*dagger"
+    ],
+    "finding": "No matching general costume or isolated duck prop found. Existing ordinary Alastor microphone cane and Vaggie exorcist spear were identified and not duplicated. General costume does not replace ordinary Sir Pentious base."
+  },
+  "noRetryCompliance": {
+    "previousRefusalsRespected": true,
+    "targetedRefusalRelaunches": 0,
+    "note": "Existing no-retry Hazbin targets and VAR-007, VAR-010, VAR-011 excluded. Sir Pentious general costume is a separate documented S1E8 uniform, not a redeemed form. No new refusals in this S1 batch."
+  },
+  "sourceEvidence": "production/v19/s1/references/selected-cells.json",
+  "sourceMetadata": [
+    "production/v19/s1/references/dYw9LArY690-player-metadata.json",
+    "production/v19/s1/references/9Zm-mLHoHBw-player-metadata.json",
+    "production/v19/s1/references/xESMgoQc1gE-player-metadata.json"
+  ],
+  "exportQa": "production/v19/s1/export-qa.json",
+  "files": [
+    {
+      "path": "production/v19/s1/export-qa.json",
+      "bytes": 1775,
+      "sha256": "81464b67778324dc7a17ae8c8b145e8b49e5b044a44011885a259436f3a46ff6"
+    },
+    {
+      "path": "production/v19/s1/exports/lucifer-rubber-duck-s1e5.webp",
+      "bytes": 311276,
+      "sha256": "60beb20a086efc45c47d7f374559e822035e775a2e426d3470baf587f610d615"
+    },
+    {
+      "path": "production/v19/s1/exports/sir-pentious-general-s1e8.webp",
+      "bytes": 415442,
+      "sha256": "412a37f0f64a512609956b4e2d30410a08ba38d356b37e705d1169ea620e8ee8"
+    },
+    {
+      "path": "production/v19/s1/lucifer-duck-correction-01-prompt.txt",
+      "bytes": 1175,
+      "sha256": "4663b5311b486e6cc897635e4a1f695f485dbbcb6c874805a2a22c1a845094ff"
+    },
+    {
+      "path": "production/v19/s1/lucifer-duck-prompt.txt",
+      "bytes": 1716,
+      "sha256": "4739e3cb15ed8b001677aaeb5c75fc4fb90a896cad3775395ce70efaf7ab884c"
+    },
+    {
+      "path": "production/v19/s1/masters/lucifer-rubber-duck-s1e5-attempt-01.png",
+      "bytes": 618095,
+      "sha256": "34af2116d46ad2db446e2b2ced856eafc1ef2fb13f33e91f92b2abf6e1071870"
+    },
+    {
+      "path": "production/v19/s1/masters/lucifer-rubber-duck-s1e5.png",
+      "bytes": 555961,
+      "sha256": "2f34249efb4fc09e3b954f3ae9313c730d162d2f4d86f8e029c3a0e0b79a4ed7"
+    },
+    {
+      "path": "production/v19/s1/masters/sir-pentious-general-s1e8-attempt-01.png",
+      "bytes": 673447,
+      "sha256": "3a86368a6ca1af0698b667e37461e89fa8cd23db572dd02b6a03920002e1467d"
+    },
+    {
+      "path": "production/v19/s1/masters/sir-pentious-general-s1e8.png",
+      "bytes": 644478,
+      "sha256": "6b9ed6eb6e2eb66df154c7c1d44dad08014201131bc7671eb3b87586d3807414"
+    },
+    {
+      "path": "production/v19/s1/qa/lucifer-rubber-duck-s1e5-light-dark.png",
+      "bytes": 169275,
+      "sha256": "92dd1c1c03c060b82fbbff3c32c7bc6e685519c92f827a7344b5485bff226ff2"
+    },
+    {
+      "path": "production/v19/s1/qa/sir-pentious-general-s1e8-light-dark.png",
+      "bytes": 261728,
+      "sha256": "208ccbb60605e308228ed31fd383643a02bd6b7126eb61b4e716c0c1e3135031"
+    },
+    {
+      "path": "production/v19/s1/references/9Zm-mLHoHBw-M0.jpg",
+      "bytes": 75594,
+      "sha256": "b84f84cc6a71472b92f94a9e3fcce933bed4b822764891754db09c524297ab38"
+    },
+    {
+      "path": "production/v19/s1/references/9Zm-mLHoHBw-M1.jpg",
+      "bytes": 65322,
+      "sha256": "aff61da60f22cdab9232f54c589d5fb7a7b44f6f7b809a0439dfcf60f5051d49"
+    },
+    {
+      "path": "production/v19/s1/references/9Zm-mLHoHBw-M2.jpg",
+      "bytes": 73290,
+      "sha256": "088ea769744a2811f9ce4c2b2242e924e5290008c4903786809e3ee0ae6dd346"
+    },
+    {
+      "path": "production/v19/s1/references/9Zm-mLHoHBw-M3.jpg",
+      "bytes": 80328,
+      "sha256": "9c9a3361014631b5dc743da877ad756eabf12e98de0bbe177c83fea430576a04"
+    },
+    {
+      "path": "production/v19/s1/references/9Zm-mLHoHBw-M4.jpg",
+      "bytes": 67806,
+      "sha256": "69f642c6d2decd1357a2bc67a2f22b7ea9537d8d1251bc987014556a1da3c82c"
+    },
+    {
+      "path": "production/v19/s1/references/9Zm-mLHoHBw-M5.jpg",
+      "bytes": 64357,
+      "sha256": "4da096ab346f9f8aef5e1d6c5fac8fa52a64eba582f77dcde84ceff8b5dbadb0"
+    },
+    {
+      "path": "production/v19/s1/references/9Zm-mLHoHBw-player-metadata.json",
+      "bytes": 2963,
+      "sha256": "263a7695f631ea065fa52db54567b316d96ac9640595131a483fedf0ea5730cc"
+    },
+    {
+      "path": "production/v19/s1/references/IKUfXKnfEpA-player-metadata.json",
+      "bytes": 11536,
+      "sha256": "f84fa567a24680d4ec37cd9b2bdaa30641bb4051223cdb871269813533950d80"
+    },
+    {
+      "path": "production/v19/s1/references/dYw9LArY690-player-metadata.json",
+      "bytes": 10342,
+      "sha256": "5541c585dce8249b183b1528fdfc19642ab8760d3a695fd82c2a4656bd0a7cb3"
+    },
+    {
+      "path": "production/v19/s1/references/lucifer-duck-32s-native.png",
+      "bytes": 129270,
+      "sha256": "3036a69ef74c5d2ebb3901e8559324c5ece97dd745381b1146a51e07767e51cb"
+    },
+    {
+      "path": "production/v19/s1/references/lucifer-duck-36s-native.png",
+      "bytes": 119126,
+      "sha256": "e6e54ad64c014df0dc43b07c3c39e5aad3d59319c1fb21f41208c4fe6b060eb4"
+    },
+    {
+      "path": "production/v19/s1/references/lucifer-duck-storyboard-M0.jpg",
+      "bytes": 116822,
+      "sha256": "8aee1b046a243afb14ae0c65fee7363768392fc72c950318f7ff93b4987f8ec1"
+    },
+    {
+      "path": "production/v19/s1/references/lucifer-duck-storyboard-M1.jpg",
+      "bytes": 64583,
+      "sha256": "049b7917335a44162a275b13489e6a7deaa634fce6e8bbe4c5ceeb3ad9697bbf"
+    },
+    {
+      "path": "production/v19/s1/references/lucifer-duck-storyboard-M2.jpg",
+      "bytes": 79507,
+      "sha256": "af1f78a3b9e505aba504e4c2856bc6f2610f878cc4c038db3de515f415d4300d"
+    },
+    {
+      "path": "production/v19/s1/references/niffty-dagger-official-thumbnail.jpg",
+      "bytes": 101129,
+      "sha256": "6fa612dec5df3550ae34ffea77f4b631e162072f01229dda95a88684847188e2"
+    },
+    {
+      "path": "production/v19/s1/references/niffty-pr03-official.jpg",
+      "bytes": 365989,
+      "sha256": "844173f1031c6b470c4e4047d61ea248ea3ca570990bd3fa7bc30f9e97ab5a5d"
+    },
+    {
+      "path": "production/v19/s1/references/pentious-general-face-2s-native.png",
+      "bytes": 69368,
+      "sha256": "5f7f7267c945701bfc5e5977e22e56dcaf5a557c9bba7d60dc1f41ac51197ff0"
+    },
+    {
+      "path": "production/v19/s1/references/pentious-general-full-10s-native.png",
+      "bytes": 92519,
+      "sha256": "d64016c2d825598d4fbb73625c146699ce9b6ea649bf4f14c540b1471145c227"
+    },
+    {
+      "path": "production/v19/s1/references/pentious-general-full-12s-native.png",
+      "bytes": 93489,
+      "sha256": "17be6e5e8a599091b61b4435bdc4b5ca121abe8fbbadcee16bd8079cdf0cba2c"
+    },
+    {
+      "path": "production/v19/s1/references/pentious-general-uniform-18s-native.png",
+      "bytes": 74605,
+      "sha256": "e802e6fb11fedaacd8d4b2a7ee03c6bffbbcae4f8ab0baed00ff1d1eae6ec313"
+    },
+    {
+      "path": "production/v19/s1/references/selected-cells.json",
+      "bytes": 5152,
+      "sha256": "eeebabc8213b3df29af53089a8a16f7d6093a036bc6a6a73f81ee8f34c20dbaf"
+    },
+    {
+      "path": "production/v19/s1/references/xESMgoQc1gE-M0.jpg",
+      "bytes": 63254,
+      "sha256": "8070c770691ce59d78b219b87bbcb84d764725d57638bff9ca3dee829e200698"
+    },
+    {
+      "path": "production/v19/s1/references/xESMgoQc1gE-M1.jpg",
+      "bytes": 76306,
+      "sha256": "c9741fb6f04d8439bd385b3ef5200d34c5c21957c6c4bfbbdc746ae84d46a386"
+    },
+    {
+      "path": "production/v19/s1/references/xESMgoQc1gE-M2.jpg",
+      "bytes": 70595,
+      "sha256": "39f6cbc7304fa8c33fdc7b9cc44b97abaef8a7c5aa23f700f7ed93b87a84f234"
+    },
+    {
+      "path": "production/v19/s1/references/xESMgoQc1gE-M3.jpg",
+      "bytes": 9593,
+      "sha256": "3cb503ab5e772794c770397dab9d1ec4ca20334ba7072d6c2de5e3aff180fb4c"
+    },
+    {
+      "path": "production/v19/s1/references/xESMgoQc1gE-player-metadata.json",
+      "bytes": 3185,
+      "sha256": "a4f5584cce2694ba0e0aeff9d8dbf44b72df9f828b38d9db587a7f1c5c3bcdbd"
+    },
+    {
+      "path": "production/v19/s1/sir-pentious-general-correction-01-prompt.txt",
+      "bytes": 1180,
+      "sha256": "2faa11aea2f5777a3be492a38e6092f171ca1c308a00af94d1bd674ab36b82ad"
+    },
+    {
+      "path": "production/v19/s1/sir-pentious-general-prompt.txt",
+      "bytes": 2674,
+      "sha256": "0053fb58189b76162febd8b686865f69bb5407f1385d4f9454c29b6fd3784cd4"
+    },
+    {
+      "path": "public/assets/production/v19/s1/lucifer-rubber-duck-s1e5.webp",
+      "bytes": 311276,
+      "sha256": "60beb20a086efc45c47d7f374559e822035e775a2e426d3470baf587f610d615"
+    },
+    {
+      "path": "public/assets/production/v19/s1/sir-pentious-general-s1e8.webp",
+      "bytes": 415442,
+      "sha256": "412a37f0f64a512609956b4e2d30410a08ba38d356b37e705d1169ea620e8ee8"
+    }
+  ]
+}

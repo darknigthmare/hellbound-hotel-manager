@@ -1,0 +1,18 @@
+import './diagnostic-loader.mjs';
+import {readFileSync,writeFileSync} from 'node:fs';
+const {CAMPAIGN_ILLUSTRATIONS_V4:art}=await import('./source/src/standalone/campaign-illustrations-v4.ts');
+const {STORY_ROUTES:stories}=await import('./source/src/standalone/campaign.ts');
+const {GLOBAL_CAMPAIGN:global}=await import('./source/src/standalone/campaign-global.ts');
+const {INFERNAL_COSTUMES,INFERNAL_ACTION_POSES,INFERNAL_STANCES}=await import('./source/src/lib/infernal-appearances.ts');
+const historical=JSON.parse(readFileSync(new URL('./source/docs/standalone/ASSET_COVERAGE.json',import.meta.url)));
+const rows=historical.fighters.flatMap(f=>['intro','rival','ending'].filter(beat=>!f.story?.[beat]).map(beat=>{
+ const match=art.find(a=>a.scope==='personal'&&a.fighterId===f.id&&a.beat===beat);
+ return {id:f.id,name:f.name,beat,historicalStatus:'Illustration non déclarée',currentStatus:match?'registered_v4':'fallback',currentArtwork:match?.src??null};
+}));
+const missing=Object.keys(stories).flatMap(id=>['intro','rival','ending'].filter(beat=>!art.some(a=>a.scope==='personal'&&a.fighterId===id&&a.beat===beat)).map(beat=>({id,beat})));
+const result={commit:'a933259a12cb393577edb5b16e6e31540c706848',historicalSummary:historical.summary,currentNarrative:{personalRoutes:Object.keys(stories).length,personalSlots:Object.keys(stories).length*3,personalArtwork:art.filter(a=>a.scope==='personal').length,globalChapters:global.chapters.length,globalArtwork:art.filter(a=>a.scope==='global').length,totalArtwork:art.length,missing},historicalGapRows:rows.length,nowRegistered:rows.filter(r=>r.currentArtwork).length,stillFallback:rows.filter(r=>!r.currentArtwork).length,rows,poseSpecificChecks:{stellaHasAuthoredActionPoses:Boolean(INFERNAL_ACTION_POSES.hb_stella),glamHasStrike:Boolean(INFERNAL_ACTION_POSES.hb_glam.strike),carmillaLooseHairHasCrouch:Boolean(INFERNAL_COSTUMES.carmilla.find(x=>x.id==='carmilla-loose-hair').crouch)}};
+writeFileSync(new URL('./document-drift-results.json',import.meta.url),JSON.stringify(result,null,2)+'\n');
+const coveragePath=new URL('./coverage-results.json',import.meta.url);
+const coverage=JSON.parse(readFileSync(coveragePath));coverage.narrativeArtwork=result.currentNarrative;
+writeFileSync(coveragePath,JSON.stringify(coverage,null,2)+'\n');
+console.log(JSON.stringify({...result,rows:undefined},null,2));

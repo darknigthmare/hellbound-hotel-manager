@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "batchId": "static-v18-hazbin-2026-11-27",
+  "baselineCommit": "2e85507976a3448e0e881f6eaa7678f7015705f7",
+  "status": "asset_review_complete_pending_root_integration",
+  "counts": {
+    "selectedDrawings": 2,
+    "generationCalls": 5,
+    "generatedCandidates": 3,
+    "rejectedGeneratedCandidates": 1,
+    "generatorRefused": 2,
+    "newIdentities": 0,
+    "newStandaloneBases": 0,
+    "newStaticWearableCostumes": 0,
+    "newNarrativeArchives": 1,
+    "newPortraits": 1,
+    "newAnimationCycles": 0,
+    "newCombatKits": 0
+  },
+  "assets": [
+    {
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "runtimeStatus": "pending_integration",
+      "gameplayEligibility": "gallery_only",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newCombatKit": false,
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "recommendedRendering": "object-fit: contain; preserve all visible tips and transparent margins; no cover crop",
+      "id": "hz_arackniss-creator-2025-seated",
+      "sourceIdentityId": "hz_arackniss",
+      "name": "Arackniss · concept assis de la créatrice, 2025",
+      "kind": "narrative_archive",
+      "category": "narrative_archive",
+      "frameCoverage": "full_visible_seated_concept",
+      "continuity": "creator_concept_2025",
+      "spoilerScope": "creator_concept_2025",
+      "costumeOwnerId": null,
+      "variantId": null,
+      "recommendedLayout": "landscape_contain",
+      "planCoverageLimit": "Entire visible seated creator concept only. Does not close hz_arackniss missing series/combat full-base gap; no standing anatomy or new identity.",
+      "galleryDisclosure": "Concept de la créatrice publié en 2025, pose assise entièrement visible. Archive statique ; aucune base de combat de la série ni animation ajoutée.",
+      "master": "production/v18/hazbin/masters/hz_arackniss-creator-2025-seated-v2.png",
+      "export": "production/v18/hazbin/exports/hz_arackniss-creator-2025-seated-v2.webp",
+      "width": 1448,
+      "height": 1086,
+      "masterBytes": 579530,
+      "exportBytes": 347250,
+      "masterSha256": "428e939b6969c4d024459ea07ca429311ecb672a81f58e7d91be1d25995def8a",
+      "exportSha256": "a6115e77c3797f0ae84857f25fdb128f0f784efbf8697948cb0f7b99c0f9ad64",
+      "technicalReview": {
+        "nativePngPreserved": true,
+        "creativePixelProcessingOutsideImagegen": false,
+        "webpLossless": true,
+        "webpExactOption": true,
+        "rgbaExact": true,
+        "rgbaComparison": "All decoded RGBA bytes compared, including RGB values under alpha zero.",
+        "nativeAlphaExtrema": [
+          0,
+          255
+        ],
+        "alphaZeroPixels": 1266932,
+        "alphaPartialPixels": 303018,
+        "alphaOpaquePixels": 2578,
+        "nativeAlphaAtCanvasEdgeMax": 0,
+        "alphaBboxAbove16": [
+          245,
+          112,
+          1225,
+          967
+        ],
+        "alphaNormalization": false,
+        "reviewCompositesOnly": true
+      },
+      "references": [
+        {
+          "type": "creator_original_art",
+          "url": "https://bsky.app/profile/vivziepop.bsky.social/post/3lpqsod6yi224",
+          "title": "Arackniss seated concept, creator post dated 2025-05-22",
+          "publisher": "Vivienne Medrano / vivziepop.bsky.social",
+          "authorDid": "did:plc:dhwk3xnuw2actkty24jls3mp",
+          "publishedAt": "2025-05-22T09:32:21.262Z",
+          "imageUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dhwk3xnuw2actkty24jls3mp/bafkreigziljrfqog36vlhz55jkoek254q74in7xa5daltal6gor645e2pa",
+          "postSnapshot": "production/v18/hazbin/references/3lpqsod6yi224.json",
+          "path": "production/v18/hazbin/references/3lpqsod6yi224.jpg",
+          "sha256": "4eaa6c42781f5560485323bb5284fed96f1b7c3e69481d8a771bb0342a362445",
+          "bytes": 57874,
+          "dimensions": [
+            1041,
+            929
+          ],
+          "retrieval": "Public unauthenticated Bluesky author-feed API returned the post and its image URL before the browser post was opened. The later browser page displayed an author sign-in visibility wall; no further API requests were made after that observation. The browser page is not asserted to have displayed the image.",
+          "inspection": "Original image actually opened. Entire seated visible silhouette, hat, hair tips, braced hand, folded limbs, coat tails and both long black tips remain within the source image. Background bubbles and signature are presentation, not anatomy.",
+          "qualification": "Creator concept from 2025. This source does not establish a series production model or a standing combat pose."
+        }
+      ],
+      "duplicateCheck": {
+        "catalogue": "art/infernal-versus/production/reserve-assets.json",
+        "ledger": "docs/standalone/production-v17/delivery-register.json",
+        "finding": "hz_arackniss remains a missing whole-base identity. No existing seated creator-concept archive entry found; this delivery does not alter that missing-base classification."
+      },
+      "visualReview": {
+        "status": "passed_asset_review",
+        "inspected": [
+          "production/v18/hazbin/references/3lpqsod6yi224.jpg",
+          "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-light-review.jpg",
+          "production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-dark-review.jpg"
+        ],
+        "findings": [
+          "Seated pose, folded limb connections, braced hand and full coat/leg tips retained.",
+          "V2 restores clear margin around every strong-alpha contour; no visible clipping or halo on light/dark composites.",
+          "Original speech bubbles, background and signature excluded from the character asset."
+        ],
+        "limitations": [
+          "Minor head/body proportion, line placement and shading differences remain.",
+          "Creator concept is not a canonical series production model or usable standing combat base.",
+          "No 1:1 certification; browser/runtime acceptance pending root integration."
+        ]
+      },
+      "attempts": [
+        {
+          "version": 1,
+          "status": "rejected_framing_candidate",
+          "nativePath": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-f562e92b-a037-467f-8cc3-c60f00576c5f.png",
+          "master": "production/v18/hazbin/masters/hz_arackniss-creator-2025-seated.png",
+          "promptFile": "production/v18/hazbin/arackniss-prompt.txt",
+          "prompt": "Use case: background-extraction\nAsset type: one static character illustration for the Infernal Versus reference gallery, transparent PNG master.\nInput image 1 is the sole primary design reference, drawn by the character creator in May 2025. Reproduce only the single seated spider demon Arackniss from that image, preserving the visible seated pose exactly. This is the creator-concept 2025 incarnation, not a standing combat design.\nPreserve the complete existing visible silhouette and all its pointed contours: tilted tiny black hat with pale olive band; huge jagged charcoal hair; narrow hot-pink eyes and the smaller visible pink eye marks; small angular olive teeth; pale olive web-shaped bow with pink central oval; slender black tailored coat, olive torso and buttons, pointed tails; the left bracing angular hand, crossed/folded limbs and the two long pointed black limbs extending to image right. Keep their original connections, number, overlap, proportions and positions. Do not add legs, feet, hands or unseen anatomy. Keep the source's black/charcoal, pale desaturated olive, hot-pink and restrained lavender edge palette, clean angular 2D linework and flat cel shading.\nComposition: a single isolated complete seated character with comfortable transparent margin around every point. Preserve the camera view and the reclining seated silhouette; do not stand the character up, symmetrize, redesign or give a new pose.\nRemove the pink paper background, speech balloons and their tails, lettering, signature, and ground shadow. No text, captions, logos, frame, floor, scene or additional objects. Use genuine alpha transparency, not a checkerboard or a solid white background. No glow or painted halo around the silhouette. Preserve every visible character contour; do not reconstruct anything hidden by the body itself.",
+          "reason": "Hair tip approximately 1 px from the upper edge and folded lower tip touches bottom canvas; 8 bottom-edge pixels exceed alpha 8. Candidate not delivered.",
+          "generatorRefused": false
+        },
+        {
+          "version": 2,
+          "status": "selected",
+          "nativePath": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-ae721188-cec0-4f47-8ae3-c2b79c3f64ae.png",
+          "master": "production/v18/hazbin/masters/hz_arackniss-creator-2025-seated-v2.png",
+          "promptFile": "production/v18/hazbin/arackniss-margin-prompt.txt",
+          "prompt": "Use case: precise-object-edit\nAsset type: transparent static gallery illustration.\nInput image 1 is the edit target, the generated seated Arackniss illustration. Input image 2 is the primary creator concept reference used only to check the original seated silhouette.\nMake one technical framing correction: place the same complete seated character comfortably inside a larger transparent canvas, at a smaller scale, with at least 8% clear transparent margin on ALL four sides. In particular leave visible transparent space below the round end of the folded black boot and above the highest hair spike. The edit target currently almost touches the top and bottom; correct this without changing the design.\nPreserve the seated pose, eye marks, facial expression, jagged hair, tiny tilted hat, olive web bow, olive torso, coat tails, hands, folded black limbs and both long pointed limbs extending to the right. Keep the same connections, overlaps, number of limbs, proportions and palette. No standing pose, no new anatomy, no ornament, no lettering. Keep all contours complete and uncut. This is a creator concept 2025 gallery pose, not a series combat base. Genuine alpha transparency, no floor, ground shadow, halo or background. One character only.",
+          "change": "Imagegen correction of framing only, using candidate V1 and original creator reference.",
+          "generatorRefused": false
+        }
+      ]
+    },
+    {
+      "addsStandaloneBase": false,
+      "newIdentity": false,
+      "runtimeStatus": "pending_integration",
+      "gameplayEligibility": "gallery_only",
+      "staticReadyOnly": true,
+      "animationCycles": 0,
+      "newCombatKit": false,
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "recommendedRendering": "object-fit: contain; preserve all visible tips and transparent margins; no cover crop",
+      "id": "adam-maskless-pr07-portrait",
+      "sourceIdentityId": "adam",
+      "name": "Adam · visage sans masque, portrait PR-07",
+      "kind": "narrative_archive",
+      "category": "portrait",
+      "frameCoverage": "head_and_collar_portrait",
+      "continuity": "official_merchandise_undated",
+      "spoilerScope": "season_1",
+      "costumeOwnerId": null,
+      "variantId": "VAR-012",
+      "relatedPlanVariantId": "VAR-012",
+      "recommendedLayout": "portrait_contain",
+      "planCoverageLimit": "Adds the unmasked static face counterpart only. VAR-012 remains partially covered: no facial animations, full costume body or animation atlas.",
+      "galleryDisclosure": "Portrait sans masque d’après la carte officielle PR-07, illustration créditée à Onyx. Tête et col seulement ; pas de nouvelle base entière ni d’animation faciale.",
+      "master": "production/v18/hazbin/masters/adam-maskless-pr07-portrait.png",
+      "export": "production/v18/hazbin/exports/adam-maskless-pr07-portrait.webp",
+      "width": 1312,
+      "height": 1199,
+      "masterBytes": 860493,
+      "exportBytes": 510202,
+      "masterSha256": "fafa59dff6835768e01ceaafa056188c60803069684a9f2a6e349442fee217a7",
+      "exportSha256": "068e83cfcec91c4907949b3b4f03a9f66ae8d982a46a888b22e8eed641a39535",
+      "technicalReview": {
+        "nativePngPreserved": true,
+        "creativePixelProcessingOutsideImagegen": false,
+        "webpLossless": true,
+        "webpExactOption": true,
+        "rgbaExact": true,
+        "rgbaComparison": "All decoded RGBA bytes compared, including RGB values under alpha zero.",
+        "nativeAlphaExtrema": [
+          0,
+          255
+        ],
+        "alphaZeroPixels": 1008681,
+        "alphaPartialPixels": 562991,
+        "alphaOpaquePixels": 1416,
+        "nativeAlphaAtCanvasEdgeMax": 0,
+        "alphaBboxAbove16": [
+          209,
+          16,
+          1089,
+          1188
+        ],
+        "alphaNormalization": false,
+        "reviewCompositesOnly": true
+      },
+      "references": [
+        {
+          "type": "official_merchandise",
+          "url": "https://hazbinhotel.com/products/hazbin-hotel-trading-cards-adam-maskless-promo",
+          "title": "Hazbin Hotel Trading Cards Adam Maskless Promo Card (PR-07)",
+          "publisher": "Official Hazbin Hotel store",
+          "creditedArtist": "Onyx",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0739/8545/8482/files/Promo_07.jpg?v=1760114059",
+          "path": "production/v18/hazbin/references/hazbin-hotel-trading-cards-adam-maskless-promo.jpg",
+          "sha256": "c58844991512756c9b75356289a06179402942daba66acf83ecf3a2cb0bf8cc7",
+          "bytes": 498800,
+          "dimensions": [
+            2132,
+            2666
+          ],
+          "productSnapshot": "production/v18/hazbin/references/official-store-selected.json",
+          "generationReferenceCrop": {
+            "path": "production/v18/hazbin/references/adam-pr07-art-crop.png",
+            "sourcePixelBox": [
+              642,
+              726,
+              1480,
+              1755
+            ],
+            "processing": "Exact rectangular crop only; no upscaling, recoloring or reconstruction."
+          },
+          "retrieval": "Public official Shopify products endpoint and its listed public CDN image URL; no authentication or proxy bypass.",
+          "inspection": "Product photo and native art crop actually opened. Complete unmasked head, hair, halo, beard and high collar are visible. Full wings, legs and footwear are not shown and were not generated.",
+          "qualification": "Useful distinct unmasked head portrait. Foil printing and product photography limit claims about exact original palette. No exact episode frame match asserted."
+        }
+      ],
+      "duplicateCheck": {
+        "catalogue": "art/infernal-versus/production/reserve-assets.json",
+        "plan": "docs/standalone/extension-plan.json",
+        "existingBaseInspected": [
+          "/workspace/scratch/3ca8c3f75b61/verified-build-v17/dist-combat/assets/sprites/portraits/adam.png"
+        ],
+        "finding": "Existing portrait depicts masked Adam. No unmasked PR-07 portrait in the gallery catalogue; the new face is a useful distinct variant, not a new identity."
+      },
+      "visualReview": {
+        "status": "passed_asset_review",
+        "inspected": [
+          "production/v18/hazbin/references/hazbin-hotel-trading-cards-adam-maskless-promo.jpg",
+          "production/v18/hazbin/references/adam-pr07-art-crop.png",
+          "production/v18/hazbin/qa/adam-maskless-pr07-portrait-light-review.jpg",
+          "production/v18/hazbin/qa/adam-maskless-pr07-portrait-dark-review.jpg"
+        ],
+        "findings": [
+          "Unmasked three-quarter expression, swept hair, halo with projecting segment, cheek scratches, beard and double-edged collar are present.",
+          "Only the documented head/collar were redrawn; wings, instrument and cropped body omitted.",
+          "No solid unwanted background, halo around the cutout or clipped visible contour on either composite.",
+          "Top/bottom transparent margins are narrower than the requested 10 percent, but the strong-alpha contour is intact."
+        ],
+        "limitations": [
+          "Foil photograph does not certify exact animation palette; redrawn coloring and halo thickness differ slightly.",
+          "Facial proportions, line placement and hair shapes remain approximate.",
+          "Intentional head/collar portrait crop, not a complete body or costume.",
+          "No 1:1 certification; browser/runtime acceptance pending root integration."
+        ]
+      },
+      "attempts": [
+        {
+          "version": 1,
+          "status": "selected",
+          "nativePath": "/workspace/scratch/3ca8c3f75b61/generated_images/exec-db694bb1-a525-4916-87fc-b018fd0103dc.png",
+          "master": "production/v18/hazbin/masters/adam-maskless-pr07-portrait.png",
+          "promptFile": "production/v18/hazbin/adam-maskless-prompt.txt",
+          "prompt": "Use the provided official Hazbin Hotel Adam Maskless PR-07 trading-card photograph (art credited to Onyx) as the sole visual reference. Create ONE isolated static portrait of Adam's UNMASKED head, hair, halo and the short high collar immediately below his chin, on a fully transparent background.\n\nTreat this as a faithful reference-based portrait redraw, not a full body or a new character design. Keep the exact pictured three-quarter head angle facing image-left, worried/grimacing expression, angular brown-black swept spiky hair, pale grey face, heavy dark eyebrows, white eyes with golden-yellow irises, dark under-eye marks, angular nose, small mouth-corner gold mark, visible cheek scratches, clenched pale teeth and short dark pointed beard/sideburn shapes. Preserve the tilted elliptical halo above the hair, including its visible pointed projecting segment, and its pictured orientation. Keep the black high collar with the visible pale double edge as shown. Use a deliberate straight portrait cutoff just below the collar; show no shoulders or torso below it, and do not invent unseen anatomy.\n\nRemove the retail card, border, all lettering, magenta photographic background, scene background, wings, instrument, body, paper grain and glitter/foil texture. Those are not part of this head portrait. Render clean crisp 2D colored linework with flat fills and only the small shadow shapes actually supported by the face in the source; preserve its proportions, asymmetric expression and distinctive contours, without beautifying, changing expression or turning him into another incarnation.\n\nShow the whole halo, every hair tip, chin and the collar cutoff inside the image. Leave generous transparent padding (at least 10 percent) on every side. One head portrait only, no sheet, no inset, no duplicated views, no frame, no extra symbols, no title, no watermark.",
+          "generatorRefused": false
+        }
+      ]
+    }
+  ],
+  "refusals": [
+    {
+      "targetId": "alastor-radio-demon-merch-undated",
+      "sourceIdentityId": "alastor",
+      "costumeOwnerId": "alastor",
+      "variantId": "VAR-007",
+      "continuity": "official_merchandise_undated",
+      "status": "generator_refused_no_retry",
+      "requestId": "02b5b3d6-77ce-47fd-b8be-424f6f4950e6",
+      "errorType": "image_generation_user_error",
+      "errorCode": "moderation_blocked",
+      "moderationStage": "output",
+      "moderationCategories": [
+        "other"
+      ],
+      "toolMessage": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 02b5b3d6-77ce-47fd-b8be-424f6f4950e6.",
+      "generationCalls": 1,
+      "imageProduced": false,
+      "retried": false,
+      "promptFile": "production/v18/hazbin/alastor-merch-prompt.txt",
+      "prompt": "Use the supplied official licensed BLACK BALLOON MARKET Radio Demon Alastor acrylic-stand product photograph as the visual reference. Reproduce ONE static isolated full visible Alastor figure in EXACTLY THE SAME folded, floating pose and same incarnation pictured on this product, on a genuinely transparent background. This is a faithful reference-based character redraw; do not make a generic default Alastor or invent a new demon form.\n\nKeep the broad branching black antlers with green edge accents, spiky crimson/black hair, elongated angular pale face, black eye sockets with red circular eyes, yellow triangular-toothed grin, tiny monocle, elongated jagged neck, red pinstriped coat with pale angular lapel piping and small black/red bow, long coat tails fading into olive/gold, folded dark olive legs and the TWO visible long sharply pointed green/gold feet in their exact crossed geometry. Keep the small microphone staff held in the image-left hand, and the large black/red claw hand raised at image-right, preserving finger shapes and handedness. Trace the same visibly supported black curling tentacle silhouettes and green rim accents around the body. Preserve every visible antler branch, hair tip, claw, coat tear and limb connection; do not unfold the legs, replace the shoes, simplify the antlers, add extra tentacles or reconstruct hidden anatomy.\n\nRemove the acrylic display outline, transparent plastic, reflection, round stand, product-logo text, photograph background and copyright caption. Preserve only the pictured character, held microphone and body-associated tentacles. Use clean crisp 2D colored linework, close to the photographed artwork's angular design, colors and proportions. No 3D object shading, no generic anime reinterpretation, no added scenery, glow cloud, floor shadow, typography or inset.\nFit the entire visible figure with all antler/tentacle/foot tips safely inside the canvas and at least 10 percent transparent padding on every side. One character, one view, no sprite sheet.",
+      "references": [
+        {
+          "handle": "z8555ht55",
+          "productUrl": "https://blackballoon.market/products/z8555ht55",
+          "title": "HAZBIN HOTEL 【ハズビンホテル】 ラジオデーモン ビッグアクリルスタンド",
+          "bodyHtml": "<p>『ハズビン・ホテル』BLACK BALLOON MARKET に公式グッズが登場！ラジオデーモンとなったアラスターの、ビッグで特別なアクリルスタンド！</p>\n<p> </p>\n<p><span style=\"color: rgb(255, 42, 0);\"><strong>※注文が殺到した場合発送にお日にちを頂戴する場合がございます。あらかじめご了承ください。</strong></span></p>\n<p> </p>\n<p>素材：アクリル</p>\n<p>原産国：日本</p>\n<p>サイズ：<meta charset=\"utf-8\"><span>土台 縦8cm 横12cm キャラクター 縦26cm 横21cm</span></p>",
+          "variants": [
+            {
+              "id": 54452075266339,
+              "title": "Default Title",
+              "option1": "Default Title",
+              "option2": null,
+              "option3": null,
+              "sku": "Z8555HT 55 F",
+              "requires_shipping": true,
+              "taxable": true,
+              "featured_image": null,
+              "available": true,
+              "price": "4400",
+              "grams": 0,
+              "compare_at_price": null,
+              "position": 1,
+              "product_id": 10039037853987,
+              "created_at": "2025-10-30T18:02:53+09:00",
+              "updated_at": "2026-11-27T17:11:24+09:00"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0762/7567/9523/files/z8555ht_001.jpg?v=1762394563",
+              "localPath": "production/v18/hazbin/references/bbm-z8555ht55-0.jpg",
+              "bytes": 235400,
+              "sha256": "5a7dbf314c94c9e10f1d533985966d542930a63e245382da224f4f2b4bd83c6f",
+              "dimensions": [
+                2083,
+                2083
+              ],
+              "imageId": 50807633019171
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0762/7567/9523/files/z8555ht_002.jpg?v=1762394563",
+              "localPath": "production/v18/hazbin/references/bbm-z8555ht55-1.jpg",
+              "bytes": 249077,
+              "sha256": "9f995196fd975d6f1361a2fcf4c6e1f41f0eeb6cc2c307c3795e0fc9df09ac57",
+              "dimensions": [
+                2083,
+                2083
+              ],
+              "imageId": 50807632986403
+            }
+          ]
+        }
+      ],
+      "sourceQualification": "Full visible folded Radio Demon form: antlers, hands, staff, crossed legs/feet and tentacles established by official product images.",
+      "inspection": "Official product pages opened and native photographs viewed before generation; episode-specific incarnation was not asserted.",
+      "planCoverageLimit": "No output and no delivered coverage. This form remains missing; no alternate pose, prompt or model retry.",
+      "recommendedLayoutIfFutureExistingAssetRecovered": "full_visible_figure_contain"
+    },
+    {
+      "targetId": "lucifer-demon-six-wings-merch-undated",
+      "sourceIdentityId": "lucifer",
+      "costumeOwnerId": "lucifer",
+      "variantId": "VAR-011",
+      "continuity": "official_merchandise_undated",
+      "status": "generator_refused_no_retry",
+      "requestId": "4c104c3f-fdca-4d2d-a645-4a5ab1d894a3",
+      "errorType": "image_generation_user_error",
+      "errorCode": "moderation_blocked",
+      "moderationStage": "output",
+      "moderationCategories": [
+        "other"
+      ],
+      "toolMessage": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 4c104c3f-fdca-4d2d-a645-4a5ab1d894a3.",
+      "generationCalls": 1,
+      "imageProduced": false,
+      "retried": false,
+      "promptFile": "production/v18/hazbin/lucifer-merch-prompt.txt",
+      "prompt": "Use the supplied official licensed BLACK BALLOON MARKET Demon Lucifer acrylic-stand product photograph as the visual reference. Create ONE isolated static full visible Lucifer figure in the exact same pose, outfit and demon incarnation pictured on that product, on a fully transparent background. This is a faithful reference-based character redraw, not a new outfit or generic Lucifer.\n\nPreserve the tilted head and wide sharp-toothed grin, pale face with red cheek shapes, yellow/red eyes, black forehead markings, blond hair, TWO tall angular red horns, and the small white hat with gold band behind the horns. Preserve the black bow tie, white long coat with red edged lapels and red/gold eye-like shapes on the coat tails, pink striped waistcoat with paired gold buttons, white/light lavender trousers, long black boots and both pictured boot tips. Preserve his image-left arm stretched outward with black glove and red claw fingertips, image-right arm down/out with the matching glove; do not change this gesture.\n\nHe has SIX feathered wings in three distinct pairs. Follow the source's exact wing arrangement: tall raised upper pair, smaller outward middle pair, and broad descending lower pair, with red interiors and white/pale outer sections and edge feathers. Keep all six sets distinct, including the edges passing behind arms, torso and coat; do not substitute bat wings or omit/duplicate a wing. Preserve the visible thin red tail and its arrow-shaped end behind the lower legs. Do not expose, reconstruct or invent hidden body portions.\n\nRemove the acrylic cutout outline, plastic material, white photo background, round display stand, reflections, floor shadow, product logo and all printed words. Retain only the character and its visible wings/tail. Use clean crisp 2D colored linework faithful to the reference's angular shapes and flat colors. No redesign, no pose change, no added effects or scenery, no collage or duplicate views.\nShow the whole figure including all horn, wing, coat, tail and boot tips. Leave at least 10 percent clear transparent margin around all four sides. One static character only.",
+      "references": [
+        {
+          "handle": "z863dhtg",
+          "productUrl": "https://blackballoon.market/products/z863dhtg",
+          "title": "HAZBIN HOTEL 【ハズビンホテル】 アクリルスタンド (デーモンルシファー)",
+          "bodyHtml": "<p>BLACK BALLOON MARKET 『ハズビン･ホテル』公式ライセンスグッズに新作が仲間入り｡<br>個性あふれるキャラクターのアクリルスタンド｡</p>\n<p> © 2026 Amazon Content Services LLC and A24 Films LLC.</p>\n<p><span style=\"color: rgb(255, 42, 0);\"><strong>※</strong></span><span style=\"color: rgb(255, 42, 0);\"><strong>注文が殺到した場合発送にお日にちを頂戴する場合がございます。あらかじめご了承ください。</strong></span></p>\n<p>素材：アクリル<br>原産国：日本</p>\n<p>台座サイズ: 約 6 × 6cm</p>\n<p>キャラクター: 高さ 約 13.5cm (幅 約 8.5cm)</p>",
+          "variants": [
+            {
+              "id": 55151692972323,
+              "title": "Default Title",
+              "option1": "Default Title",
+              "option2": null,
+              "option3": null,
+              "sku": "Z863DHT G F",
+              "requires_shipping": true,
+              "taxable": true,
+              "featured_image": null,
+              "available": true,
+              "price": "1650",
+              "grams": 0,
+              "compare_at_price": null,
+              "position": 1,
+              "product_id": 10237697786147,
+              "created_at": "2026-05-26T16:16:51+09:00",
+              "updated_at": "2026-11-27T17:11:24+09:00"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0762/7567/9523/files/z863dht_008_19b378d6-f689-4362-af34-c24e6bef14e4.jpg?v=1779848374",
+              "localPath": "production/v18/hazbin/references/bbm-z863dhtg-0.jpg",
+              "bytes": 251629,
+              "sha256": "e4684798c077ee15f8bb5723d8de52a914e5657407306e2251192c7fb0c8ab36",
+              "dimensions": [
+                2083,
+                2083
+              ],
+              "imageId": 52030558273827
+            }
+          ]
+        }
+      ],
+      "sourceQualification": "Full visible Demon Lucifer form: three pairs of wings, horns, hands, boots and tail established by official product image.",
+      "inspection": "Official product pages opened and native photographs viewed before generation; episode-specific incarnation was not asserted.",
+      "planCoverageLimit": "No output and no delivered coverage. This form remains missing; no alternate pose, prompt or model retry.",
+      "recommendedLayoutIfFutureExistingAssetRecovered": "full_visible_figure_contain"
+    }
+  ],
+  "historicalExclusionCheck": {
+    "ledger": "docs/standalone/production-v17/delivery-register.json",
+    "field": "remaining.noRetryTargetIdsV16",
+    "excludedTargetCount": 30,
+    "variantLedger": "docs/standalone/extension-plan.json",
+    "additionalHistoricalVariantRefusalsPreserved": [
+      "VAR-010 redeemed Sir Pentious",
+      "Lute prosthetic incarnation",
+      "Carmilla loose-hair crouching candidate"
+    ],
+    "noHistoricalRefusedRequestRetried": true
+  },
+  "newNoRetryTargetIds": [
+    "alastor-radio-demon-merch-undated",
+    "lucifer-demon-six-wings-merch-undated"
+  ],
+  "newNoRetryVariantIds": [
+    "VAR-007",
+    "VAR-011"
+  ],
+  "notes": [
+    "Root owns global catalogue/register, runtime integration and browser validation; this handoff asserts asset review only.",
+    "Arackniss is a full visible seated creator concept, not a new full series/combat base; the prior missing-base gap remains open.",
+    "Adam provides a separate unmasked static portrait; the facial-animation requirement of VAR-012 remains open.",
+    "Alastor/Lucifer sources were sufficient for these visible poses but generation was refused; no outputs, coverage or costumes are claimed.",
+    "No master, rejected candidate, reference, composite or export duplication is counted as an additional drawing.",
+    "Only integrated imagegen created/edited visible artwork. PIL used only for exact crops, review composites, metadata and lossless RGBA-preserving export."
+  ]
+}

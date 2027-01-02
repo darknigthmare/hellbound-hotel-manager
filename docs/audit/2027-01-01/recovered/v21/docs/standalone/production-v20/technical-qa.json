@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "edition": "V20",
+  "date": "2026-11-27",
+  "status": "passed",
+  "scope": "Current source typecheck/lint, complete existing test suite, fresh manager and standalone builds, standalone package hash verification, current active asset references. Browser review is a separate report.",
+  "commands": [
+    {
+      "command": "npm run typecheck",
+      "status": "passed",
+      "log": "typecheck-lint-command.log"
+    },
+    {
+      "command": "npm run lint",
+      "status": "passed",
+      "log": "typecheck-lint-command.log"
+    },
+    {
+      "command": "npm test -- --reporter=verbose",
+      "status": "passed",
+      "log": "test-command.log",
+      "tests": 440,
+      "suites": 51,
+      "durationSeconds": 143.85
+    },
+    {
+      "command": "npm run build",
+      "status": "passed",
+      "log": "build-command.log"
+    },
+    {
+      "command": "npm run build:standalone",
+      "status": "passed",
+      "log": "build-command.log"
+    },
+    {
+      "command": "npm run check:standalone",
+      "status": "passed",
+      "log": "build-command.log",
+      "verifiedHashes": 1383
+    },
+    {
+      "command": "node docs/standalone/production-v20/audit-runtime-coverage.mjs --bundle-dir dist-combat",
+      "status": "passed",
+      "log": "coverage-command.log",
+      "verifiedActiveReferences": 779
+    }
+  ],
+  "qualityGateComponentsCompleted": true,
+  "fullNpmRunQaInvocationCompleted": false,
+  "executionNote": "Initial npm run qa invocations exposed a CommonJS lint configuration gap and the old 52-stage assertion; the test invocation was interrupted. After correcting those issues, all quality gate components were completed in the separate commands recorded here. No full npm run qa completion is claimed.",
+  "initialIssues": [
+    {
+      "issue": "V20 CommonJS browser harness missing from existing Node/browser ESLint scope",
+      "resolution": "Added the V20 evidence-script path to the same existing scope; final lint passed."
+    },
+    {
+      "issue": "Progression test expected 52 stages",
+      "resolution": "Updated expected catalogue size to 57; all 440 tests passed."
+    }
+  ],
+  "assetExportQa": {
+    "report": "export-qa.json",
+    "status": "passed",
+    "pngWebpRgbaExactPairs": 12
+  },
+  "snapshot": {
+    "path": "browser-build-inputs.json",
+    "sha256": "c7555fb013eebd63e1a9bf00214ab385f31084fc28fb39312eb482d04dd2826d",
+    "sourceFiles": 229,
+    "unchangedAtTechnicalReview": true
+  },
+  "package": {
+    "directory": "/hazbin-v20-builds/combat",
+    "manifestSha256": "ac201c6c5f8033987916a94e0863d0b64200341f2e59ec8229657590780d98b3",
+    "manifestFiles": 1383,
+    "entry": "index.html",
+    "integrityScope": "Unique active asset references only; other files in the manifest are outside this audit.",
+    "status": "passed"
+  },
+  "activeAssetSummary": {
+    "fighters": 43,
+    "individualReady": 40,
+    "individualGuard": 17,
+    "individualLightContact": 17,
+    "individualHit": 18,
+    "costumes": 38,
+    "costumeKeyPoses": 67,
+    "finisherKeyPoses": 5,
+    "separatedFinishProps": 1,
+    "storyAssignments": 129,
+    "illustratedStoryAssignments": 127,
+    "uniqueStoryIllustrations": 127,
+    "stages": 57,
+    "stagesAvailableWithoutSeasonThree": 55,
+    "seasonThreeStagesRequiringOptIn": 2,
+    "threePlaneStages": 36,
+    "twoPlaneStages": 3,
+    "onePlaneStages": 18,
+    "attackEffectImages": 14,
+    "attackEffectAssignments": 28,
+    "globalIllustrations": 11,
+    "reserveGalleryEntries": 176,
+    "referencedAssets": 779,
+    "verifiedAssetHashes": 779,
+    "brokenReferences": [],
+    "referencesMissingFromManifest": [],
+    "assetIntegrityMismatches": []
+  },
+  "logs": [
+    {
+      "path": "docs/standalone/production-v20/typecheck-lint-command.log",
+      "sha256": "53f74e17ff01db3c005b22e31b17ad06756f258cafb873196d5e5840c51df098",
+      "bytes": 426
+    },
+    {
+      "path": "docs/standalone/production-v20/test-command.log",
+      "sha256": "ef63344466fec3a842d1885fc2bd0d18874ff59c48ab0c10ad0b443424cf511d",
+      "bytes": 71792
+    },
+    {
+      "path": "docs/standalone/production-v20/build-command.log",
+      "sha256": "d8a750a52011db6002be02b96822c56c8c4768d7636661842bd3c3164819acb7",
+      "bytes": 7478
+    },
+    {
+      "path": "docs/standalone/production-v20/coverage-command.log",
+      "sha256": "8c72fe40ab0f4ff6ffdc55c4fdbc8459bf7bfd675fdc448eb385f75c9dcb4464",
+      "bytes": 954
+    }
+  ],
+  "managerBuildCache": "Generated manager output removed after successful compilation to free memory for Chromium; entry HTML evidence retained. Standalone package remains intact for browser verification.",
+  "fidelityOneToOneCertified": false,
+  "browserHarnessFinalLint": {
+    "status": "passed",
+    "command": "npx eslint docs/standalone/production-v20/check-browser.cjs",
+    "exitCode": 0,
+    "verifiedBy": "sprites_pilote after final harness corrections",
+    "harnessSha256": "aeb2cc38274d5d9969cd89b7f769d76cfaa54330a5ddf5e1c65a34335eba4949",
+    "log": "docs/standalone/production-v20/browser-harness-eslint.log",
+    "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logBytes": 0
+  }
+}

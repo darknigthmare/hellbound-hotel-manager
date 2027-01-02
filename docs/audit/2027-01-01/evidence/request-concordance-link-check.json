@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-01",
+  "master_commit": "a933259a12cb393577edb5b16e6e31540c706848",
+  "git_tree_truncated": false,
+  "file_checks": [
+    {
+      "file": "request-concordance-2027-01-01.md",
+      "unique_git_links": 15,
+      "invalid_git_links": []
+    },
+    {
+      "file": "request-concordance-2027-01-01.json",
+      "unique_git_links": 17,
+      "invalid_git_links": []
+    },
+    {
+      "file": "runtime-audit-2027-01-01.md",
+      "unique_git_links": 34,
+      "invalid_git_links": []
+    },
+    {
+      "file": "runtime-audit-2027-01-01.json",
+      "unique_git_links": 27,
+      "invalid_git_links": []
+    }
+  ],
+  "non_master_references": [
+    {
+      "file": "request-concordance-2027-01-01.md",
+      "commit": "c8619406d9cf1461c92bf1985899b6a1ea3045de",
+      "path": "docs/PROJECT_RECONCILIATION_2026-12-31.md",
+      "validation": "Path present in read-only PR16 reconciliation-branch tree; commit supplied and confirmed by parent audit."
+    },
+    {
+      "file": "request-concordance-2027-01-01.json",
+      "commit": "c8619406d9cf1461c92bf1985899b6a1ea3045de",
+      "path": "docs/PROJECT_RECONCILIATION_2026-12-31.md",
+      "validation": "Path present in read-only PR16 reconciliation-branch tree; commit supplied and confirmed by parent audit."
+    }
+  ],
+  "relative_public_destinations": [
+    {
+      "path": "evidence/accepted-images-83.json",
+      "status": "public destination naming approved by root; filtered evidence staged by root",
+      "currently_staged": false
+    },
+    {
+      "path": "evidence/july-reconciliation-results.json",
+      "status": "public destination naming approved by root; filtered evidence staged by root",
+      "currently_staged": false
+    },
+    {
+      "path": "evidence/library-reconciliation-results.json",
+      "status": "public destination naming approved by root; filtered evidence staged by root",
+      "currently_staged": false
+    },
+    {
+      "path": "evidence/runtime-coverage-results.json",
+      "status": "public destination naming approved by root; filtered evidence staged by root",
+      "currently_staged": false
+    },
+    {
+      "path": "evidence/workbook-content-readonly.json",
+      "status": "public destination naming approved by root; filtered evidence staged by root",
+      "currently_staged": false
+    },
+    {
+      "path": "evidence/workbook-inspection.json",
+      "status": "public destination naming approved by root; filtered evidence staged by root",
+      "currently_staged": false
+    },
+    {
+      "path": "recovered/library/lot-36/repo_files/docs/standalone/production-20261214-c/README.md",
+      "status": "exact destination present in Library publication manifest",
+      "currently_staged": false
+    },
+    {
+      "path": "runtime-audit-2027-01-01.md",
+      "status": "public destination naming approved by root; filtered evidence staged by root",
+      "currently_staged": false
+    }
+  ],
+  "local_audit_path_leaks": [],
+  "invalid_git_links": [],
+  "git_paths_valid": true,
+  "relative_destination_names_valid": true,
+  "limitation": "Relative proof filenames are validated against the parent-approved publication plan. Parent still performs existence checks after staging filtered copies. No raw Library proofs were copied by this agent."
+}

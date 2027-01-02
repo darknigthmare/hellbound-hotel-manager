@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "edition": "V19",
+  "date": "2026-11-27",
+  "reviewer": "pilot_sprite_production",
+  "producer": "v18_recovery_audit",
+  "scope": "Independent visual and technical review of the two selected S1 V19 native outputs; no artwork changes and no runtime verification.",
+  "producerHandoff": "docs/standalone/production-v19/s1-handoff.json",
+  "reviewStatus": "accepted_as_static_artwork_with_documented_fidelity_limits",
+  "fidelityOneToOneCertified": false,
+  "inGameChecked": false,
+  "method": {
+    "visualInspection": "Both selected native-RGBA light/dark diagnostic composites compared with all six supplied native 320x180 official-video storyboard reference cells. No upscaling or reconstruction of source detail used to claim accuracy.",
+    "technicalInspection": "Independently recomputed native and export SHA256, compared native bytes with original imagegen PNGs, compared production/public WebP bytes, and decoded every PNG/WebP RGBA byte including RGB under alpha zero. Recomputed dimensions and alpha coverage; verified each supplied source cell hash.",
+    "sourceProvenanceLimit": "Official publisher/video attribution and storyboard sampling provenance are recorded in the producer handoff and metadata. This review inspected the local source cells and their hashes; it did not view full HD episodes or independently download them."
+  },
+  "assets": [
+    {
+      "id": "lucifer-rubber-duck-s1e5",
+      "master": "production/v19/s1/masters/lucifer-rubber-duck-s1e5.png",
+      "export": "public/assets/production/v19/s1/lucifer-rubber-duck-s1e5.webp",
+      "masterSha256": "2f34249efb4fc09e3b954f3ae9313c730d162d2f4d86f8e029c3a0e0b79a4ed7",
+      "exportSha256": "60beb20a086efc45c47d7f374559e822035e775a2e426d3470baf587f610d615",
+      "width": 1254,
+      "height": 1254,
+      "continuity": "season_1",
+      "episode": 5,
+      "reviewedComposite": "production/v19/s1/qa/lucifer-rubber-duck-s1e5-light-dark.png",
+      "reviewedReferences": [
+        {"path": "production/v19/s1/references/lucifer-duck-32s-native.png", "url": "https://www.youtube.com/watch?v=dYw9LArY690&t=32s", "approximateSeconds": 32},
+        {"path": "production/v19/s1/references/lucifer-duck-36s-native.png", "url": "https://www.youtube.com/watch?v=dYw9LArY690&t=36s", "approximateSeconds": 36}
+      ],
+      "visualFindings": [
+        "Complete isolated yellow duck silhouette, orange beak, tilted purple top hat, red bow and raised tail are readable and consistent with the visible source object.",
+        "Selected correction has no added eyebrow, no long hanging bow ribbons and a smooth continuous wing curve rather than the first candidate's scalloped feather marks.",
+        "Actual alpha compositing on both light and dark backgrounds shows no opaque rectangular field, no significant visible edge glow and no clipped object contour.",
+        "The source object occupies only a small part of 320x180 cells. The enlarged generated beak, hat profile, body proportions and color treatment remain approximations, not a certified tracing."
+      ],
+      "technicalFindings": {
+        "nativeBytesEqualToImagegenOriginal": true,
+        "productionAndPublicWebpBytesEqual": true,
+        "losslessWebpEveryRgbaByteEqual": true,
+        "handoffHashesMatch": true,
+        "sourceCellHashesMatch": true,
+        "alphaExtrema": [0, 255],
+        "alphaZeroPixels": 1162714,
+        "alphaPartialPixels": 408608,
+        "alphaOpaquePixels": 1194,
+        "boundingBoxAlphaGreaterThan16": [276, 178, 953, 1075],
+        "alphaNote": "Most drawn interior pixels use near-opaque alpha; byte-exact preservation is correct. Extremely low-alpha native specks can extend beyond the visible silhouette and are not cleaned."
+      },
+      "verdict": "accepted_for_static_reference_gallery",
+      "blockingIssues": [],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "scopeLimit": "One static S1E5 prop; no animated backflip, fire, mechanism or playable kit."
+    },
+    {
+      "id": "sir-pentious-general-s1e8",
+      "master": "production/v19/s1/masters/sir-pentious-general-s1e8.png",
+      "export": "public/assets/production/v19/s1/sir-pentious-general-s1e8.webp",
+      "masterSha256": "6b9ed6eb6e2eb66df154c7c1d44dad08014201131bc7671eb3b87586d3807414",
+      "exportSha256": "412a37f0f64a512609956b4e2d30410a08ba38d356b37e705d1169ea620e8ee8",
+      "width": 1168,
+      "height": 1346,
+      "continuity": "season_1",
+      "episode": 8,
+      "reviewedComposite": "production/v19/s1/qa/sir-pentious-general-s1e8-light-dark.png",
+      "reviewedReferences": [
+        {"path": "production/v19/s1/references/pentious-general-full-10s-native.png", "url": "https://www.youtube.com/watch?v=9Zm-mLHoHBw&t=10s", "approximateSeconds": 10},
+        {"path": "production/v19/s1/references/pentious-general-full-12s-native.png", "url": "https://www.youtube.com/watch?v=9Zm-mLHoHBw&t=12s", "approximateSeconds": 12},
+        {"path": "production/v19/s1/references/pentious-general-uniform-18s-native.png", "url": "https://www.youtube.com/watch?v=9Zm-mLHoHBw&t=18s", "approximateSeconds": 18},
+        {"path": "production/v19/s1/references/pentious-general-face-2s-native.png", "url": "https://www.youtube.com/watch?v=xESMgoQc1gE&t=2s", "approximateSeconds": 2}
+      ],
+      "visualFindings": [
+        "Complete standing serpent silhouette, hands on hips and tail extending to the right are consistent with the 10-second pose. Hat, plume and tail tip stay inside the canvas.",
+        "Blue/purple military coat, gold trim and epaulettes, shoulder cord, red waist sash, eye emblem on the bicorn and salmon-colored plume establish the S1E8 costume independently of the ordinary base.",
+        "Selected correction visibly replaces the oval chest badge with an angular diamond shape and leaves two small red diamond ornaments below it. The oval eye emblem on the hat remains separate and intact.",
+        "Light and dark composites show no significant visible halo, no background rectangle and no cut silhouette. The top margin is less than the requested ten percent but the hat outline is complete.",
+        "Head angle and expression, hat proportions, feather and tail lengths, ornamental linework and exact colors differ or cannot be resolved precisely from the small reference cells. The asset remains a source-informed redraw."
+      ],
+      "technicalFindings": {
+        "nativeBytesEqualToImagegenOriginal": true,
+        "productionAndPublicWebpBytesEqual": true,
+        "losslessWebpEveryRgbaByteEqual": true,
+        "handoffHashesMatch": true,
+        "sourceCellHashesMatch": true,
+        "alphaExtrema": [0, 255],
+        "alphaZeroPixels": 1194409,
+        "alphaPartialPixels": 376643,
+        "alphaOpaquePixels": 1076,
+        "boundingBoxAlphaGreaterThan16": [139, 69, 1051, 1226],
+        "alphaNote": "Near-opaque interior alpha and low-alpha native edge pixels are retained exactly; no alpha cleanup or redrawing was performed by the reviewer."
+      },
+      "verdict": "accepted_as_static_costume_pending_runtime_integration",
+      "blockingIssues": [],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "scopeLimit": "One static S1E8 costume for existing Sir Pentious identity; no new base, redeemed form, animation cycle or combat kit."
+    }
+  ],
+  "sharedLimitations": [
+    "Source time values come from preview sampling and are approximate rather than frame-accurate timecodes.",
+    "Small official source cells establish continuity and broad visible design but do not justify 1:1 certification or exact unseen anatomy/detail claims.",
+    "Runtime integration, spoiler filtering, costume selection and in-game display remain the integrating parent's responsibility."
+  ]
+}

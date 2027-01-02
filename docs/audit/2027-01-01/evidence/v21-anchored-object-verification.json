@@ -1,0 +1,3753 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "repository": "darknigthmare/hellbound-hotel-manager",
+  "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+  "commit_url": "https://github.com/darknigthmare/hellbound-hotel-manager/commit/7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+  "tree_sha": "dd9281fcf5ce9aef6c9b2c8122397cee620cca74",
+  "tree_url": "https://api.github.com/repos/darknigthmare/hellbound-hotel-manager/git/trees/dd9281fcf5ce9aef6c9b2c8122397cee620cca74",
+  "parents": [
+    "c8619406d9cf1461c92bf1985899b6a1ea3045de"
+  ],
+  "verification_scope": "Immutable archive commit; branch tip movement is not asserted. Tree entries and file bytes only; no functional or visual verification.",
+  "tree_truncated": false,
+  "tree_entry_count": 6553,
+  "summary": {
+    "v21_paths_expected": 233,
+    "v21_paths_verified": 233,
+    "v21_unique_blobs": 222,
+    "binary_paths": 89,
+    "binary_unique_blobs": 80,
+    "binary_unique_bytes": 45741428,
+    "binary_byte_identity_verified": 80,
+    "recovery_source_paths_verified": 16,
+    "recovery_source_bytes": 252167,
+    "mismatches": 0
+  },
+  "binary_read_method": "GitHub fetch_file at immutable archive commit with encoding=base64; strict base64 decoding; recomputed SHA-1 over Git blob header plus raw bytes; exact expected size and returned content SHA; SHA-256 also recorded.",
+  "prior_utf8_limitation_resolved_for_all_80_binary_blobs": true,
+  "scripts_executed": false,
+  "visual_or_gameplay_validation_performed": false,
+  "not_found_objects_retried": false,
+  "v21_tree_checks": [
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/.github/workflows/hazbin-pilot-s1-verify.yml",
+      "sha": "17a41ea12cb4b5c56024a8b97b69dc426e2ac1eb",
+      "expected_bytes": 2429,
+      "expected_mode": "100644",
+      "actual_sha": "17a41ea12cb4b5c56024a8b97b69dc426e2ac1eb",
+      "actual_bytes": 2429,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/COMBAT_GUIDES.md",
+      "sha": "9d40eba8c04cbc578e0982a9596c53f0b4ef640c",
+      "expected_bytes": 7589,
+      "expected_mode": "100644",
+      "actual_sha": "9d40eba8c04cbc578e0982a9596c53f0b4ef640c",
+      "actual_bytes": 7589,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/README.md",
+      "sha": "9d673c1045b06b5ab2947c6eda604e3ca9ff4d3e",
+      "expected_bytes": 4221,
+      "expected_mode": "100644",
+      "actual_sha": "9d673c1045b06b5ab2947c6eda604e3ca9ff4d3e",
+      "actual_bytes": 4221,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/assemble-v18.py",
+      "sha": "b665a594a3b711d5837651552186b3b5d411b506",
+      "expected_bytes": 22470,
+      "expected_mode": "100644",
+      "actual_sha": "b665a594a3b711d5837651552186b3b5d411b506",
+      "actual_bytes": 22470,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/assembly-qa.json",
+      "sha": "ad2fd3a451516951872a0df4566ad7cc2d58ed76",
+      "expected_bytes": 679,
+      "expected_mode": "100644",
+      "actual_sha": "ad2fd3a451516951872a0df4566ad7cc2d58ed76",
+      "actual_bytes": 679,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/audit-runtime-coverage.mjs",
+      "sha": "9104e68397a73585283ef1f2b47aadf8ea540a54",
+      "expected_bytes": 12360,
+      "expected_mode": "100644",
+      "actual_sha": "9104e68397a73585283ef1f2b47aadf8ea540a54",
+      "actual_bytes": 12360,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/build-bible-v18.mjs",
+      "sha": "f5a632c6a9ec636901dd3b6cb0c005a0b52bd515",
+      "expected_bytes": 42499,
+      "expected_mode": "100644",
+      "actual_sha": "f5a632c6a9ec636901dd3b6cb0c005a0b52bd515",
+      "actual_bytes": 42499,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/check-browser.cjs",
+      "sha": "a6cd66340b98558b21315c7b3a6b807ab7c68593",
+      "expected_bytes": 21819,
+      "expected_mode": "100644",
+      "actual_sha": "a6cd66340b98558b21315c7b3a6b807ab7c68593",
+      "actual_bytes": 21819,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/delivery-register.json",
+      "sha": "10905936f8ceedde3cf8fa00201c837c61a31df2",
+      "expected_bytes": 211936,
+      "expected_mode": "100644",
+      "actual_sha": "10905936f8ceedde3cf8fa00201c837c61a31df2",
+      "actual_bytes": 211936,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/environment-correction-prompts.json",
+      "sha": "0c9e53660ef049a2bf92e2f153c637021e103317",
+      "expected_bytes": 4165,
+      "expected_mode": "100644",
+      "actual_sha": "0c9e53660ef049a2bf92e2f153c637021e103317",
+      "actual_bytes": 4165,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/environment-generation-prompts.json",
+      "sha": "3b18645b07ec8d337bdc04bd89c0b487604913fa",
+      "expected_bytes": 4125,
+      "expected_mode": "100644",
+      "actual_sha": "3b18645b07ec8d337bdc04bd89c0b487604913fa",
+      "actual_bytes": 4125,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/environment-handoff.json",
+      "sha": "e53422f22949982a5fcc9a3c892639124391b118",
+      "expected_bytes": 29539,
+      "expected_mode": "100644",
+      "actual_sha": "e53422f22949982a5fcc9a3c892639124391b118",
+      "actual_bytes": 29539,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/environment-independent-review.json",
+      "sha": "2ffc4ec50ada9f589a15e808a21215709827db9b",
+      "expected_bytes": 45507,
+      "expected_mode": "100644",
+      "actual_sha": "2ffc4ec50ada9f589a15e808a21215709827db9b",
+      "actual_bytes": 45507,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/environment-prompt-tooth-ring.json",
+      "sha": "b7be6ece1cac217f31a47b4bc12597c06f2e3a15",
+      "expected_bytes": 1865,
+      "expected_mode": "100644",
+      "actual_sha": "b7be6ece1cac217f31a47b4bc12597c06f2e3a15",
+      "actual_bytes": 1865,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/environment-prompt-winged-tail.json",
+      "sha": "1f7eaac9dc0e1a70f18add13f90cf41bd87c3646",
+      "expected_bytes": 1890,
+      "expected_mode": "100644",
+      "actual_sha": "1f7eaac9dc0e1a70f18add13f90cf41bd87c3646",
+      "actual_bytes": 1890,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/hazbin-handoff.json",
+      "sha": "f59fcfa796f99e614bbae73008778749515515ad",
+      "expected_bytes": 32094,
+      "expected_mode": "100644",
+      "actual_sha": "f59fcfa796f99e614bbae73008778749515515ad",
+      "actual_bytes": 32094,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/hazbin-refused-attempts.json",
+      "sha": "ef3da52ee08f1fb57ae3c612fbf190fd5bf0c307",
+      "expected_bytes": 11882,
+      "expected_mode": "100644",
+      "actual_sha": "ef3da52ee08f1fb57ae3c612fbf190fd5bf0c307",
+      "actual_bytes": 11882,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/hazbin-review-of-helluva.json",
+      "sha": "0cbaeb70a1d7b08091c32645307a107f1a3779e6",
+      "expected_bytes": 6580,
+      "expected_mode": "100644",
+      "actual_sha": "0cbaeb70a1d7b08091c32645307a107f1a3779e6",
+      "actual_bytes": 6580,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/hazbin-source-qualification.json",
+      "sha": "413bf4696a551ad9efa0d6339a8d92e22ab787a3",
+      "expected_bytes": 3991,
+      "expected_mode": "100644",
+      "actual_sha": "413bf4696a551ad9efa0d6339a8d92e22ab787a3",
+      "actual_bytes": 3991,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/helluva-handoff.json",
+      "sha": "e08c583832488745936954bbc4ed676b50ce9604",
+      "expected_bytes": 21632,
+      "expected_mode": "100644",
+      "actual_sha": "e08c583832488745936954bbc4ed676b50ce9604",
+      "actual_bytes": 21632,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/helluva-qualification.json",
+      "sha": "d1e242207a0e5f884c1072715329461c57629220",
+      "expected_bytes": 8744,
+      "expected_mode": "100644",
+      "actual_sha": "d1e242207a0e5f884c1072715329461c57629220",
+      "actual_bytes": 8744,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/helluva-review-of-hazbin.json",
+      "sha": "83f520f03a94afcc21ea52d1d0324a48fd3968d9",
+      "expected_bytes": 5390,
+      "expected_mode": "100644",
+      "actual_sha": "83f520f03a94afcc21ea52d1d0324a48fd3968d9",
+      "actual_bytes": 5390,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/pr-history-through-v17.md",
+      "sha": "14ab7dcc88f9a66539fba7b9da1275b046f1bb41",
+      "expected_bytes": 66435,
+      "expected_mode": "100644",
+      "actual_sha": "14ab7dcc88f9a66539fba7b9da1275b046f1bb41",
+      "actual_bytes": 66435,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/prepare-environment.py",
+      "sha": "c9da6644798a60808ff678a84711a0d3046f8bf2",
+      "expected_bytes": 9283,
+      "expected_mode": "100644",
+      "actual_sha": "c9da6644798a60808ff678a84711a0d3046f8bf2",
+      "actual_bytes": 9283,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/publication-inventory.json",
+      "sha": "d5552569cd3de38ae38da360eed434c6427120ad",
+      "expected_bytes": 56882,
+      "expected_mode": "100644",
+      "actual_sha": "d5552569cd3de38ae38da360eed434c6427120ad",
+      "actual_bytes": 56882,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/workbook-build.md",
+      "sha": "f4f192a305ec576f2a68235a349029490fd2f062",
+      "expected_bytes": 9242,
+      "expected_mode": "100644",
+      "actual_sha": "f4f192a305ec576f2a68235a349029490fd2f062",
+      "actual_bytes": 9242,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/workbook-coverage-inventory.json",
+      "sha": "75eadd5a7d4a9f314b2956f08ed93d78fcff9552",
+      "expected_bytes": 228292,
+      "expected_mode": "100644",
+      "actual_sha": "75eadd5a7d4a9f314b2956f08ed93d78fcff9552",
+      "actual_bytes": 228292,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/workbook-coverage-inventory.md",
+      "sha": "0d6ab0ef4e50eb098853814bbf91a9e45237428d",
+      "expected_bytes": 7069,
+      "expected_mode": "100644",
+      "actual_sha": "0d6ab0ef4e50eb098853814bbf91a9e45237428d",
+      "actual_bytes": 7069,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/workbook-inventory.mjs",
+      "sha": "0a7850be8ec6ad1f88c064bd4af9480f654b48a0",
+      "expected_bytes": 19034,
+      "expected_mode": "100644",
+      "actual_sha": "0a7850be8ec6ad1f88c064bd4af9480f654b48a0",
+      "actual_bytes": 19034,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/workbook-ooxml-check.py",
+      "sha": "15a6499ff95e1e8617ed436ec5438f27fcb0745c",
+      "expected_bytes": 8911,
+      "expected_mode": "100644",
+      "actual_sha": "15a6499ff95e1e8617ed436ec5438f27fcb0745c",
+      "actual_bytes": 8911,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v18/workbook-preparation.json",
+      "sha": "5e50f3ddb28a09e6aac42f3095350d8a967ca23b",
+      "expected_bytes": 2808,
+      "expected_mode": "100644",
+      "actual_sha": "5e50f3ddb28a09e6aac42f3095350d8a967ca23b",
+      "actual_bytes": 2808,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/QA_SCOPE.md",
+      "sha": "40fb46b2244b98980e54520b9d4bd5c87cad8a13",
+      "expected_bytes": 9051,
+      "expected_mode": "100644",
+      "actual_sha": "40fb46b2244b98980e54520b9d4bd5c87cad8a13",
+      "actual_bytes": 9051,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/active-asset-coverage.json",
+      "sha": "f84937d1d595c1b468de6aa768fb38713c11b9ed",
+      "expected_bytes": 28955,
+      "expected_mode": "100644",
+      "actual_sha": "f84937d1d595c1b468de6aa768fb38713c11b9ed",
+      "actual_bytes": 28955,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/audit-runtime-coverage.mjs",
+      "sha": "0b3fcd4254fb4e9a1699c7b34cd5466dcd526280",
+      "expected_bytes": 12371,
+      "expected_mode": "100644",
+      "actual_sha": "0b3fcd4254fb4e9a1699c7b34cd5466dcd526280",
+      "actual_bytes": 12371,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/browser-qa.json",
+      "sha": "baf869302d117b6979934b89bd560a918fd19921",
+      "expected_bytes": 288,
+      "expected_mode": "100644",
+      "actual_sha": "baf869302d117b6979934b89bd560a918fd19921",
+      "actual_bytes": 288,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/check-browser.cjs",
+      "sha": "d82e1e48d2ed3d86f09bf3aa176582ac21477b85",
+      "expected_bytes": 24219,
+      "expected_mode": "100644",
+      "actual_sha": "d82e1e48d2ed3d86f09bf3aa176582ac21477b85",
+      "actual_bytes": 24219,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/environment-handoff.json",
+      "sha": "03a2957dcf37b1e5f3d02071b6fa9583c5b41e69",
+      "expected_bytes": 7470,
+      "expected_mode": "100644",
+      "actual_sha": "03a2957dcf37b1e5f3d02071b6fa9583c5b41e69",
+      "actual_bytes": 7470,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/environment-independent-review.json",
+      "sha": "95be4f8fd4814810ebefd41e99783cb65d05b734",
+      "expected_bytes": 7479,
+      "expected_mode": "100644",
+      "actual_sha": "95be4f8fd4814810ebefd41e99783cb65d05b734",
+      "actual_bytes": 7479,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/pilot-handoff.json",
+      "sha": "83af4748c23256f39c28aee3a6479391093d8fcb",
+      "expected_bytes": 29331,
+      "expected_mode": "100644",
+      "actual_sha": "83af4748c23256f39c28aee3a6479391093d8fcb",
+      "actual_bytes": 29331,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/pilot-independent-review.json",
+      "sha": "c7586fbedeec181b76d3723815ff76f59b2fd6d7",
+      "expected_bytes": 9519,
+      "expected_mode": "100644",
+      "actual_sha": "c7586fbedeec181b76d3723815ff76f59b2fd6d7",
+      "actual_bytes": 9519,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/pilot-s1-audit.json",
+      "sha": "61a6dd013f8767e164a837382c3618c8e9038473",
+      "expected_bytes": 226797,
+      "expected_mode": "100644",
+      "actual_sha": "61a6dd013f8767e164a837382c3618c8e9038473",
+      "actual_bytes": 226797,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/qa-command.txt",
+      "sha": "71946d887a0f12e0b1fb3d049523cc37228c0420",
+      "expected_bytes": 8504,
+      "expected_mode": "100644",
+      "actual_sha": "71946d887a0f12e0b1fb3d049523cc37228c0420",
+      "actual_bytes": 8504,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/qa-initial-checkout.txt",
+      "sha": "8cfa9b7fa3c3d573f9cf05ec8e0514c5410c3e98",
+      "expected_bytes": 6987,
+      "expected_mode": "100644",
+      "actual_sha": "8cfa9b7fa3c3d573f9cf05ec8e0514c5410c3e98",
+      "actual_bytes": 6987,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/recovery-source-verification.json",
+      "sha": "0f16a201f38db1c3bc460ae591a6cf878811bd5f",
+      "expected_bytes": 1771,
+      "expected_mode": "100644",
+      "actual_sha": "0f16a201f38db1c3bc460ae591a6cf878811bd5f",
+      "actual_bytes": 1771,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/runtime-qa.json",
+      "sha": "52ca9882662496e7cab614b9664dd633031fa7cd",
+      "expected_bytes": 2909,
+      "expected_mode": "100644",
+      "actual_sha": "52ca9882662496e7cab614b9664dd633031fa7cd",
+      "actual_bytes": 2909,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/s1-handoff.json",
+      "sha": "e6ab34dee87d420bf32d1bcbf51668eb10714efb",
+      "expected_bytes": 25904,
+      "expected_mode": "100644",
+      "actual_sha": "e6ab34dee87d420bf32d1bcbf51668eb10714efb",
+      "actual_bytes": 25904,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/s1-independent-review.json",
+      "sha": "2c8fd154b99bfc41f77ef84f07fdb830a5b7c3ab",
+      "expected_bytes": 7787,
+      "expected_mode": "100644",
+      "actual_sha": "2c8fd154b99bfc41f77ef84f07fdb830a5b7c3ab",
+      "actual_bytes": 7787,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v19/workbook-final-render-check.json",
+      "sha": "a49754ceabac3215e7d1307e6a4e76a217d9ef1b",
+      "expected_bytes": 965,
+      "expected_mode": "100644",
+      "actual_sha": "a49754ceabac3215e7d1307e6a4e76a217d9ef1b",
+      "actual_bytes": 965,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/PR_UPDATE_V20.md",
+      "sha": "c8f0cf7a78a41552ade20a6111aea1a763c95ea0",
+      "expected_bytes": 4770,
+      "expected_mode": "100644",
+      "actual_sha": "c8f0cf7a78a41552ade20a6111aea1a763c95ea0",
+      "actual_bytes": 4770,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/browser-attempt-01-crash.log",
+      "sha": "c2d3015bd9d1095b38f38d44e45774cd3bdb43c1",
+      "expected_bytes": 274,
+      "expected_mode": "100644",
+      "actual_sha": "c2d3015bd9d1095b38f38d44e45774cd3bdb43c1",
+      "actual_bytes": 274,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/browser-attempt-02-selector.log",
+      "sha": "f3b4a54e91e2b2fc41851f508548364f89a831be",
+      "expected_bytes": 2868,
+      "expected_mode": "100644",
+      "actual_sha": "f3b4a54e91e2b2fc41851f508548364f89a831be",
+      "actual_bytes": 2868,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/browser-attempt-03-kicker.log",
+      "sha": "65819e7d9654e18a894aaa39860492e206a2f06d",
+      "expected_bytes": 2925,
+      "expected_mode": "100644",
+      "actual_sha": "65819e7d9654e18a894aaa39860492e206a2f06d",
+      "actual_bytes": 2925,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/browser-attempt-history.json",
+      "sha": "4b2b8bd4ab4be934c1ced84daed75bc7602ded96",
+      "expected_bytes": 6716,
+      "expected_mode": "100644",
+      "actual_sha": "4b2b8bd4ab4be934c1ced84daed75bc7602ded96",
+      "actual_bytes": 6716,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/browser-command.log",
+      "sha": "c1c37cae335191748293048979a74d7c8f52de0e",
+      "expected_bytes": 3145,
+      "expected_mode": "100644",
+      "actual_sha": "c1c37cae335191748293048979a74d7c8f52de0e",
+      "actual_bytes": 3145,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/browser-training-attempt-01-scroll.log",
+      "sha": "c387623d53e2e05e874c5d3e08b0adf36af07abe",
+      "expected_bytes": 2958,
+      "expected_mode": "100644",
+      "actual_sha": "c387623d53e2e05e874c5d3e08b0adf36af07abe",
+      "actual_bytes": 2958,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/browser-training-attempt-02-bounds.log",
+      "sha": "0f5e3071e472a7154775a385fd47d1e9dce30619",
+      "expected_bytes": 2818,
+      "expected_mode": "100644",
+      "actual_sha": "0f5e3071e472a7154775a385fd47d1e9dce30619",
+      "actual_bytes": 2818,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/browser-training-diagnostic.log",
+      "sha": "de031a03d23119e95e9616be9861fc29272cabb1",
+      "expected_bytes": 2978,
+      "expected_mode": "100644",
+      "actual_sha": "de031a03d23119e95e9616be9861fc29272cabb1",
+      "actual_bytes": 2978,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/build-command.log",
+      "sha": "447c0eafed54398ee5d643d6e24e03eb50b8c677",
+      "expected_bytes": 7478,
+      "expected_mode": "100644",
+      "actual_sha": "447c0eafed54398ee5d643d6e24e03eb50b8c677",
+      "actual_bytes": 7478,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/correction-handoff.json",
+      "sha": "fdcaccf88d2e1255f0d3b2c41c6293fc770fe0cf",
+      "expected_bytes": 4697,
+      "expected_mode": "100644",
+      "actual_sha": "fdcaccf88d2e1255f0d3b2c41c6293fc770fe0cf",
+      "actual_bytes": 4697,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/coverage-command.log",
+      "sha": "632e79da04a4831f75402d193e11e52e69c1d2ef",
+      "expected_bytes": 954,
+      "expected_mode": "100644",
+      "actual_sha": "632e79da04a4831f75402d193e11e52e69c1d2ef",
+      "actual_bytes": 954,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/export-qa.json",
+      "sha": "8cf56c8f997c70a8bad67ed22dd83c0078a30c45",
+      "expected_bytes": 7120,
+      "expected_mode": "100644",
+      "actual_sha": "8cf56c8f997c70a8bad67ed22dd83c0078a30c45",
+      "actual_bytes": 7120,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/manager-build-entries/combat.html",
+      "sha": "a41fb3f52d0448e820f18035938d30ba11880f56",
+      "expected_bytes": 1448,
+      "expected_mode": "100644",
+      "actual_sha": "a41fb3f52d0448e820f18035938d30ba11880f56",
+      "actual_bytes": 1448,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/manager-build-entries/index.html",
+      "sha": "51713f3d0952ea14695fae389412aad69655ace9",
+      "expected_bytes": 927,
+      "expected_mode": "100644",
+      "actual_sha": "51713f3d0952ea14695fae389412aad69655ace9",
+      "actual_bytes": 927,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/package-qa.json",
+      "sha": "bbb55dbbcd3614e12a983369dbc303481c51a397",
+      "expected_bytes": 414,
+      "expected_mode": "100644",
+      "actual_sha": "bbb55dbbcd3614e12a983369dbc303481c51a397",
+      "actual_bytes": 414,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/package-v20.py",
+      "sha": "dd10ba30cedcd79fea7f71924e0e0df753856598",
+      "expected_bytes": 5473,
+      "expected_mode": "100644",
+      "actual_sha": "dd10ba30cedcd79fea7f71924e0e0df753856598",
+      "actual_bytes": 5473,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/qa-command.log",
+      "sha": "c46f88d71d0af041482e413d423d85fde0f03b84",
+      "expected_bytes": 1195,
+      "expected_mode": "100644",
+      "actual_sha": "c46f88d71d0af041482e413d423d85fde0f03b84",
+      "actual_bytes": 1195,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/qa-initial-lint.log",
+      "sha": "4c47424b50e92243d5acf13311ba9c76fabc43b5",
+      "expected_bytes": 5130,
+      "expected_mode": "100644",
+      "actual_sha": "4c47424b50e92243d5acf13311ba9c76fabc43b5",
+      "actual_bytes": 5130,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/qa-initial-tests.log",
+      "sha": "c46f88d71d0af041482e413d423d85fde0f03b84",
+      "expected_bytes": 1195,
+      "expected_mode": "100644",
+      "actual_sha": "c46f88d71d0af041482e413d423d85fde0f03b84",
+      "actual_bytes": 1195,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/remote-head-readonly.json",
+      "sha": "7ee727d0890e08b4f1b10a0068577a952832725d",
+      "expected_bytes": 503,
+      "expected_mode": "100644",
+      "actual_sha": "7ee727d0890e08b4f1b10a0068577a952832725d",
+      "actual_bytes": 503,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/report-finalization.json",
+      "sha": "4d8245771eaeae9938f90cc2a2ddf825f82bc3e1",
+      "expected_bytes": 1249,
+      "expected_mode": "100644",
+      "actual_sha": "4d8245771eaeae9938f90cc2a2ddf825f82bc3e1",
+      "actual_bytes": 1249,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/technical-qa.json",
+      "sha": "87b97caa66983eafb26bacaa51288eb0f08b13c0",
+      "expected_bytes": 5158,
+      "expected_mode": "100644",
+      "actual_sha": "87b97caa66983eafb26bacaa51288eb0f08b13c0",
+      "actual_bytes": 5158,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/typecheck-lint-command.log",
+      "sha": "9f18b7e839b1c1c319a861ed58068e8ebad434c0",
+      "expected_bytes": 426,
+      "expected_mode": "100644",
+      "actual_sha": "9f18b7e839b1c1c319a861ed58068e8ebad434c0",
+      "actual_bytes": 426,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/workbook-evidence-reconciliation.json",
+      "sha": "bfd679f0eeb20b72b231167859feb2de45b8e3ba",
+      "expected_bytes": 869,
+      "expected_mode": "100644",
+      "actual_sha": "bfd679f0eeb20b72b231167859feb2de45b8e3ba",
+      "actual_bytes": 869,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/docs/standalone/production-v20/workbook-final-render-check.json",
+      "sha": "6a78ea20a4aa8bb2c5bcbf04b42837dd408834fe",
+      "expected_bytes": 937,
+      "expected_mode": "100644",
+      "actual_sha": "6a78ea20a4aa8bb2c5bcbf04b42837dd408834fe",
+      "actual_bytes": 937,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/eslint.config.js",
+      "sha": "6eefc87d868762c5110eb394ea4fc412e985d449",
+      "expected_bytes": 1747,
+      "expected_mode": "100644",
+      "actual_sha": "6eefc87d868762c5110eb394ea4fc412e985d449",
+      "actual_bytes": 1747,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-three-lobed-dining-chair-s2.webp",
+      "sha": "f6bd0a29fa16d7e30c4922eb6f0fe68ab961f1d6",
+      "expected_bytes": 649918,
+      "expected_mode": "100644",
+      "actual_sha": "f6bd0a29fa16d7e30c4922eb6f0fe68ab961f1d6",
+      "actual_bytes": 649918,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-tooth-ring-wall-trophy-s2-v2.webp",
+      "sha": "eccff30d5f16e43519988d7178816bddf0ef71be",
+      "expected_bytes": 436796,
+      "expected_mode": "100644",
+      "actual_sha": "eccff30d5f16e43519988d7178816bddf0ef71be",
+      "actual_bytes": 436796,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-winged-tail-wall-trophy-s2-v2.webp",
+      "sha": "a29e4676bcdfcd43d89c8fda179b1fb7c4a206d7",
+      "expected_bytes": 271866,
+      "expected_mode": "100644",
+      "actual_sha": "a29e4676bcdfcd43d89c8fda179b1fb7c4a206d7",
+      "actual_bytes": 271866,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/sloth-paw-glove-dispenser-s2.webp",
+      "sha": "0c60d2b16eaeb4380efe2a76be3b963e9c3de95b",
+      "expected_bytes": 470478,
+      "expected_mode": "100644",
+      "actual_sha": "0c60d2b16eaeb4380efe2a76be3b963e9c3de95b",
+      "actual_bytes": 470478,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-three-lobed-dining-chair-s2.png",
+      "sha": "56fbaeac40bc8e85b2a22b750a36dad90bf3f7ac",
+      "expected_bytes": 1081430,
+      "expected_mode": "100644",
+      "actual_sha": "56fbaeac40bc8e85b2a22b750a36dad90bf3f7ac",
+      "actual_bytes": 1081430,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-tooth-ring-wall-trophy-s2-v2.png",
+      "sha": "96e41bae74b10ad4507afd177bc576a052e18e42",
+      "expected_bytes": 797094,
+      "expected_mode": "100644",
+      "actual_sha": "96e41bae74b10ad4507afd177bc576a052e18e42",
+      "actual_bytes": 797094,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2-v2.png",
+      "sha": "e48a853a5e4ee64f2074bef4873f7367acce6f85",
+      "expected_bytes": 553615,
+      "expected_mode": "100644",
+      "actual_sha": "e48a853a5e4ee64f2074bef4873f7367acce6f85",
+      "actual_bytes": 553615,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2.png",
+      "sha": "b9bccbde3d7f0e0083dedfee67212e7ab4f40ecd",
+      "expected_bytes": 453667,
+      "expected_mode": "100644",
+      "actual_sha": "b9bccbde3d7f0e0083dedfee67212e7ab4f40ecd",
+      "actual_bytes": 453667,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/sloth-paw-glove-dispenser-s2.png",
+      "sha": "efe063367cb27a8c25021d199fd442b2b4c1bf99",
+      "expected_bytes": 822041,
+      "expected_mode": "100644",
+      "actual_sha": "efe063367cb27a8c25021d199fd442b2b4c1bf99",
+      "actual_bytes": 822041,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/additional-crimson-sources-download.json",
+      "sha": "65a36a36962726c1398a21cf846fb2892375bb53",
+      "expected_bytes": 1143,
+      "expected_mode": "100644",
+      "actual_sha": "65a36a36962726c1398a21cf846fb2892375bb53",
+      "actual_bytes": 1143,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/additional-sources-download.json",
+      "sha": "c3e75f1f4a2cfa6d7af2a84831fbbd7d33a6a83a",
+      "expected_bytes": 1107,
+      "expected_mode": "100644",
+      "actual_sha": "c3e75f1f4a2cfa6d7af2a84831fbbd7d33a6a83a",
+      "actual_bytes": 1107,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/crimson-tooth-ring-source-native.png",
+      "sha": "5df4bfc12b65b91b92d6960ff0e3eab6073be428",
+      "expected_bytes": 87791,
+      "expected_mode": "100644",
+      "actual_sha": "5df4bfc12b65b91b92d6960ff0e3eab6073be428",
+      "actual_bytes": 87791,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/crimson-winged-tail-source-native.png",
+      "sha": "317e3857ff99e6b28f05d5a718729e4f1fc40fe1",
+      "expected_bytes": 63564,
+      "expected_mode": "100644",
+      "actual_sha": "317e3857ff99e6b28f05d5a718729e4f1fc40fe1",
+      "actual_bytes": 63564,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-200.jpg",
+      "sha": "fbf5305dc3f0018f6a441c86d5615c79da086663",
+      "expected_bytes": 270201,
+      "expected_mode": "100644",
+      "actual_sha": "fbf5305dc3f0018f6a441c86d5615c79da086663",
+      "actual_bytes": 270201,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-201.jpg",
+      "sha": "ca303e698f4508fecdd2c470d955922514c354ef",
+      "expected_bytes": 329258,
+      "expected_mode": "100644",
+      "actual_sha": "ca303e698f4508fecdd2c470d955922514c354ef",
+      "actual_bytes": 329258,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-205.jpg",
+      "sha": "6496f05f994a2971edf55059b89eb405c8caa1d9",
+      "expected_bytes": 441051,
+      "expected_mode": "100644",
+      "actual_sha": "6496f05f994a2971edf55059b89eb405c8caa1d9",
+      "actual_bytes": 441051,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-207.jpg",
+      "sha": "b43c0140ba00217f22f36035e34f3744afa1fc46",
+      "expected_bytes": 165980,
+      "expected_mode": "100644",
+      "actual_sha": "b43c0140ba00217f22f36035e34f3744afa1fc46",
+      "actual_bytes": 165980,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-208-269.jpg",
+      "sha": "e1d76ebbfdf20d60b3b26743d3e74e9959b4d045",
+      "expected_bytes": 194417,
+      "expected_mode": "100644",
+      "actual_sha": "e1d76ebbfdf20d60b3b26743d3e74e9959b4d045",
+      "actual_bytes": 194417,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-210-214-216.jpg",
+      "sha": "348e2d03f36309f8ecb75492e6d1c49d51f33872",
+      "expected_bytes": 353000,
+      "expected_mode": "100644",
+      "actual_sha": "348e2d03f36309f8ecb75492e6d1c49d51f33872",
+      "actual_bytes": 353000,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-sloth-2.jpeg",
+      "sha": "f6668b334425dd05aa3546de74e9366076d58f52",
+      "expected_bytes": 374755,
+      "expected_mode": "100644",
+      "actual_sha": "f6668b334425dd05aa3546de74e9366076d58f52",
+      "actual_bytes": 374755,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-sloth-5.jpeg",
+      "sha": "0521d441c0e8555226350aef45f56d1557520397",
+      "expected_bytes": 248409,
+      "expected_mode": "100644",
+      "actual_sha": "0521d441c0e8555226350aef45f56d1557520397",
+      "actual_bytes": 248409,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/rejected/crimson-three-lobed-dining-chair-s2-v2-brighter.png",
+      "sha": "d00637ca8d00e1d93075ed9af06ed87a76d2289c",
+      "expected_bytes": 1071958,
+      "expected_mode": "100644",
+      "actual_sha": "d00637ca8d00e1d93075ed9af06ed87a76d2289c",
+      "actual_bytes": 1071958,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/rejected/crimson-tooth-ring-wall-trophy-s2-v1-geometry.png",
+      "sha": "635e13261ba1631614c4ed10f1c737b626c02476",
+      "expected_bytes": 803065,
+      "expected_mode": "100644",
+      "actual_sha": "635e13261ba1631614c4ed10f1c737b626c02476",
+      "actual_bytes": 803065,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/rejected/crimson-winged-tail-wall-trophy-s2-v1-geometry.png",
+      "sha": "b9bccbde3d7f0e0083dedfee67212e7ab4f40ecd",
+      "expected_bytes": 453667,
+      "expected_mode": "100644",
+      "actual_sha": "b9bccbde3d7f0e0083dedfee67212e7ab4f40ecd",
+      "actual_bytes": 453667,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/adam-maskless-prompt.txt",
+      "sha": "f63b3e1c9c9f6b9efb2e9ab6bc3bb7e0282d90a9",
+      "expected_bytes": 1872,
+      "expected_mode": "100644",
+      "actual_sha": "f63b3e1c9c9f6b9efb2e9ab6bc3bb7e0282d90a9",
+      "actual_bytes": 1872,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/alastor-merch-prompt.txt",
+      "sha": "3e9615540b87ba5f702b0a21aa044954b0cf6978",
+      "expected_bytes": 2024,
+      "expected_mode": "100644",
+      "actual_sha": "3e9615540b87ba5f702b0a21aa044954b0cf6978",
+      "actual_bytes": 2024,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/arackniss-margin-prompt.txt",
+      "sha": "3171bb9f213378b9a268911379e626bf4727532c",
+      "expected_bytes": 1251,
+      "expected_mode": "100644",
+      "actual_sha": "3171bb9f213378b9a268911379e626bf4727532c",
+      "actual_bytes": 1251,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/arackniss-prompt.txt",
+      "sha": "67dcdbd3aa5646341f6f10b29bb2cf6f44f9c696",
+      "expected_bytes": 1833,
+      "expected_mode": "100644",
+      "actual_sha": "67dcdbd3aa5646341f6f10b29bb2cf6f44f9c696",
+      "actual_bytes": 1833,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/build-handoff.py",
+      "sha": "d0286006a4f3adba166c906b786e56a34a6a5183",
+      "expected_bytes": 18694,
+      "expected_mode": "100644",
+      "actual_sha": "d0286006a4f3adba166c906b786e56a34a6a5183",
+      "actual_bytes": 18694,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/exports/adam-maskless-pr07-portrait.webp",
+      "sha": "f6ac503f33dcc960033013e5c0767a4f886f5fac",
+      "expected_bytes": 510202,
+      "expected_mode": "100644",
+      "actual_sha": "f6ac503f33dcc960033013e5c0767a4f886f5fac",
+      "actual_bytes": 510202,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/exports/hz_arackniss-creator-2025-seated-v2.webp",
+      "sha": "3a00850dcb5ddc36e122527131c2df12dd32b2d7",
+      "expected_bytes": 347250,
+      "expected_mode": "100644",
+      "actual_sha": "3a00850dcb5ddc36e122527131c2df12dd32b2d7",
+      "actual_bytes": 347250,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/lucifer-merch-prompt.txt",
+      "sha": "f4a751193bb90cfa5c63a01f911dda4f779d1ee8",
+      "expected_bytes": 2128,
+      "expected_mode": "100644",
+      "actual_sha": "f4a751193bb90cfa5c63a01f911dda4f779d1ee8",
+      "actual_bytes": 2128,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/adam-maskless-pr07-portrait.png",
+      "sha": "ada4e2bd4405b6fc15d82251a37cb46931863ee3",
+      "expected_bytes": 860493,
+      "expected_mode": "100644",
+      "actual_sha": "ada4e2bd4405b6fc15d82251a37cb46931863ee3",
+      "actual_bytes": 860493,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/hz_arackniss-creator-2025-seated-v2.png",
+      "sha": "79c99e3a7d4dd60bc76867af5aa2f22348eb142f",
+      "expected_bytes": 579530,
+      "expected_mode": "100644",
+      "actual_sha": "79c99e3a7d4dd60bc76867af5aa2f22348eb142f",
+      "actual_bytes": 579530,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/hz_arackniss-creator-2025-seated.png",
+      "sha": "c2d1aca2ad2f7fbd64e92832e94ee46b2200dfe9",
+      "expected_bytes": 789888,
+      "expected_mode": "100644",
+      "actual_sha": "c2d1aca2ad2f7fbd64e92832e94ee46b2200dfe9",
+      "actual_bytes": 789888,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/adam-maskless-pr07-portrait-dark-review.jpg",
+      "sha": "16dbefe05fd6d3f856e65592d86eab8fd57ba63e",
+      "expected_bytes": 85076,
+      "expected_mode": "100644",
+      "actual_sha": "16dbefe05fd6d3f856e65592d86eab8fd57ba63e",
+      "actual_bytes": 85076,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/adam-maskless-pr07-portrait-light-review.jpg",
+      "sha": "7f3bcf3dc73e6d03a45591ad4bd3aa7e8961befc",
+      "expected_bytes": 94525,
+      "expected_mode": "100644",
+      "actual_sha": "7f3bcf3dc73e6d03a45591ad4bd3aa7e8961befc",
+      "actual_bytes": 94525,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-dark-review.jpg",
+      "sha": "3fae035e2d253a71b59e6e966fef0211eec1fee6",
+      "expected_bytes": 79532,
+      "expected_mode": "100644",
+      "actual_sha": "3fae035e2d253a71b59e6e966fef0211eec1fee6",
+      "actual_bytes": 79532,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-light-review.jpg",
+      "sha": "92b35842bcf37c547e3c2a853a8c887fa4f658de",
+      "expected_bytes": 96738,
+      "expected_mode": "100644",
+      "actual_sha": "92b35842bcf37c547e3c2a853a8c887fa4f658de",
+      "actual_bytes": 96738,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/3lpqsod6yi224.jpg",
+      "sha": "55ffdc8b648603da74107494bb3825e3726602b2",
+      "expected_bytes": 57874,
+      "expected_mode": "100644",
+      "actual_sha": "55ffdc8b648603da74107494bb3825e3726602b2",
+      "actual_bytes": 57874,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/3lpqsod6yi224.json",
+      "sha": "7c791ec5484c2f4cb90f3dd8eb1e261a20c0666f",
+      "expected_bytes": 3002,
+      "expected_mode": "100644",
+      "actual_sha": "7c791ec5484c2f4cb90f3dd8eb1e261a20c0666f",
+      "actual_bytes": 3002,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/adam-pr07-art-crop.png",
+      "sha": "598a333c505328bced74f65bb6282e695bc31ca0",
+      "expected_bytes": 2236142,
+      "expected_mode": "100644",
+      "actual_sha": "598a333c505328bced74f65bb6282e695bc31ca0",
+      "actual_bytes": 2236142,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-0.jpg",
+      "sha": "3fd6aec92c9ff83a96213c1a051be515d76bb332",
+      "expected_bytes": 235400,
+      "expected_mode": "100644",
+      "actual_sha": "3fd6aec92c9ff83a96213c1a051be515d76bb332",
+      "actual_bytes": 235400,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-1.jpg",
+      "sha": "fb14009fa1fdcc0ee71678e9cd3e11efd07fba92",
+      "expected_bytes": 249077,
+      "expected_mode": "100644",
+      "actual_sha": "fb14009fa1fdcc0ee71678e9cd3e11efd07fba92",
+      "actual_bytes": 249077,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-character-crop.png",
+      "sha": "53ad505b10d34e60971b661d3c42fe55070d6a44",
+      "expected_bytes": 1137394,
+      "expected_mode": "100644",
+      "actual_sha": "53ad505b10d34e60971b661d3c42fe55070d6a44",
+      "actual_bytes": 1137394,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-0.jpg",
+      "sha": "e378b779ad2fab7a33322e4fa452d541b81e1262",
+      "expected_bytes": 307607,
+      "expected_mode": "100644",
+      "actual_sha": "e378b779ad2fab7a33322e4fa452d541b81e1262",
+      "actual_bytes": 307607,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-1.jpg",
+      "sha": "1e16ba28fbe80027804e7b241910a0e80e5f26ce",
+      "expected_bytes": 292008,
+      "expected_mode": "100644",
+      "actual_sha": "1e16ba28fbe80027804e7b241910a0e80e5f26ce",
+      "actual_bytes": 292008,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-2.jpg",
+      "sha": "d9ba432b18f6239ff7bc36b132075205274c1dce",
+      "expected_bytes": 237351,
+      "expected_mode": "100644",
+      "actual_sha": "d9ba432b18f6239ff7bc36b132075205274c1dce",
+      "actual_bytes": 237351,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-3.jpg",
+      "sha": "c284850e74dd9427623dbccb72878beaaefb7913",
+      "expected_bytes": 285720,
+      "expected_mode": "100644",
+      "actual_sha": "c284850e74dd9427623dbccb72878beaaefb7913",
+      "actual_bytes": 285720,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-4.jpg",
+      "sha": "569db3bb16859e844c4847efb33bba725591cae8",
+      "expected_bytes": 168313,
+      "expected_mode": "100644",
+      "actual_sha": "569db3bb16859e844c4847efb33bba725591cae8",
+      "actual_bytes": 168313,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-0.jpg",
+      "sha": "5976ebba10e4c7179f2949148e2582b4f6ee216b",
+      "expected_bytes": 491930,
+      "expected_mode": "100644",
+      "actual_sha": "5976ebba10e4c7179f2949148e2582b4f6ee216b",
+      "actual_bytes": 491930,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-1.jpg",
+      "sha": "e014b30d1b6fde10b9b4be60fa502bd7926e6a1f",
+      "expected_bytes": 94034,
+      "expected_mode": "100644",
+      "actual_sha": "e014b30d1b6fde10b9b4be60fa502bd7926e6a1f",
+      "actual_bytes": 94034,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-2.jpg",
+      "sha": "7daabbf441f0e678147755a326e7495580a6eec0",
+      "expected_bytes": 121778,
+      "expected_mode": "100644",
+      "actual_sha": "7daabbf441f0e678147755a326e7495580a6eec0",
+      "actual_bytes": 121778,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-3.jpg",
+      "sha": "12475599fa6b5376fcbec778269989bf915ac9f7",
+      "expected_bytes": 140887,
+      "expected_mode": "100644",
+      "actual_sha": "12475599fa6b5376fcbec778269989bf915ac9f7",
+      "actual_bytes": 140887,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-4.jpg",
+      "sha": "251639fc93913c2cbd1a99aad6e008d87e42bee5",
+      "expected_bytes": 116738,
+      "expected_mode": "100644",
+      "actual_sha": "251639fc93913c2cbd1a99aad6e008d87e42bee5",
+      "actual_bytes": 116738,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-5.jpg",
+      "sha": "a0e390b82d78d2181b71d3eb18e90ec1275c1bb2",
+      "expected_bytes": 138214,
+      "expected_mode": "100644",
+      "actual_sha": "a0e390b82d78d2181b71d3eb18e90ec1275c1bb2",
+      "actual_bytes": 138214,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z863dhtg-0.jpg",
+      "sha": "bf5afa80324a5348e882edbb4ad00e4b294bd813",
+      "expected_bytes": 251629,
+      "expected_mode": "100644",
+      "actual_sha": "bf5afa80324a5348e882edbb4ad00e4b294bd813",
+      "actual_bytes": 251629,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z863dhtg-character-crop.png",
+      "sha": "d1aa3b81070f2d13bdbe08c018dbb5b291347f47",
+      "expected_bytes": 980937,
+      "expected_mode": "100644",
+      "actual_sha": "d1aa3b81070f2d13bdbe08c018dbb5b291347f47",
+      "actual_bytes": 980937,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/blackballoon-selected.json",
+      "sha": "1a1fdc9c1376da0968d1757b0fbb30e6364563ef",
+      "expected_bytes": 4195,
+      "expected_mode": "100644",
+      "actual_sha": "1a1fdc9c1376da0968d1757b0fbb30e6364563ef",
+      "actual_bytes": 4195,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/hazbin-hotel-trading-cards-adam-maskless-promo.jpg",
+      "sha": "c3177e409ca442842c9770c317d156ec64f2552d",
+      "expected_bytes": 498800,
+      "expected_mode": "100644",
+      "actual_sha": "c3177e409ca442842c9770c317d156ec64f2552d",
+      "actual_bytes": 498800,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/hazbin-hotel-trading-cards-demon-alastor-promo.jpg",
+      "sha": "63f19a80826422f6bad77cb7e2f25d5404327922",
+      "expected_bytes": 355454,
+      "expected_mode": "100644",
+      "actual_sha": "63f19a80826422f6bad77cb7e2f25d5404327922",
+      "actual_bytes": 355454,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/official-store-selected.json",
+      "sha": "17c811bbb4563919daf900c9e54a387f43a7c466",
+      "expected_bytes": 2315,
+      "expected_mode": "100644",
+      "actual_sha": "17c811bbb4563919daf900c9e54a387f43a7c466",
+      "actual_bytes": 2315,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/vaggie-pin.jpg",
+      "sha": "a198d6b29aa055bfe9129c9988a04518944339b5",
+      "expected_bytes": 487236,
+      "expected_mode": "100644",
+      "actual_sha": "a198d6b29aa055bfe9129c9988a04518944339b5",
+      "actual_bytes": 487236,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/exports/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp",
+      "sha": "1c4da6266d5bd72a41235f447fd4d6f156f316f5",
+      "expected_bytes": 918114,
+      "expected_mode": "100644",
+      "actual_sha": "1c4da6266d5bd72a41235f447fd4d6f156f316f5",
+      "actual_bytes": 918114,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/exports/hb_striker-poncho-western-energy-s2.webp",
+      "sha": "11b1673891309bc490f11fd440671061c6e78613",
+      "expected_bytes": 608438,
+      "expected_mode": "100644",
+      "actual_sha": "11b1673891309bc490f11fd440671061c6e78613",
+      "actual_bytes": 608438,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v1.png",
+      "sha": "dc968255fe77a7b202f6ac3159f9a9d250cbfe47",
+      "expected_bytes": 1460573,
+      "expected_mode": "100644",
+      "actual_sha": "dc968255fe77a7b202f6ac3159f9a9d250cbfe47",
+      "actual_bytes": 1460573,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png",
+      "sha": "84084731ee43375a98830b0163664faf3f3278da",
+      "expected_bytes": 1451133,
+      "expected_mode": "100644",
+      "actual_sha": "84084731ee43375a98830b0163664faf3f3278da",
+      "actual_bytes": 1451133,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v1.png",
+      "sha": "18159d71c0073a9ec85691569d58fc6b6f4109d6",
+      "expected_bytes": 930617,
+      "expected_mode": "100644",
+      "actual_sha": "18159d71c0073a9ec85691569d58fc6b6f4109d6",
+      "actual_bytes": 930617,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v2.png",
+      "sha": "540e253c2f7467214c24cecc1816df4d33be4766",
+      "expected_bytes": 937119,
+      "expected_mode": "100644",
+      "actual_sha": "540e253c2f7467214c24cecc1816df4d33be4766",
+      "actual_bytes": 937119,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m11.jpg",
+      "sha": "7706d67f85de8ab2c3cc7a3278cbbd74b0497be2",
+      "expected_bytes": 68129,
+      "expected_mode": "100644",
+      "actual_sha": "7706d67f85de8ab2c3cc7a3278cbbd74b0497be2",
+      "actual_bytes": 68129,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m12.jpg",
+      "sha": "b202c14defaa186e1bf98a72de4cd58c12f93067",
+      "expected_bytes": 62287,
+      "expected_mode": "100644",
+      "actual_sha": "b202c14defaa186e1bf98a72de4cd58c12f93067",
+      "actual_bytes": 62287,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m13.jpg",
+      "sha": "c2a483c7a32f6c13753e27b9cc5bffd733cad687",
+      "expected_bytes": 84963,
+      "expected_mode": "100644",
+      "actual_sha": "c2a483c7a32f6c13753e27b9cc5bffd733cad687",
+      "actual_bytes": 84963,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m14.jpg",
+      "sha": "f51736ac264ff143b967708ba0e686be1bb5a635",
+      "expected_bytes": 78109,
+      "expected_mode": "100644",
+      "actual_sha": "f51736ac264ff143b967708ba0e686be1bb5a635",
+      "actual_bytes": 78109,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m15.jpg",
+      "sha": "d29b0d889a7daa8dfa3bf2fe3c370b2250d85ac2",
+      "expected_bytes": 88525,
+      "expected_mode": "100644",
+      "actual_sha": "d29b0d889a7daa8dfa3bf2fe3c370b2250d85ac2",
+      "actual_bytes": 88525,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-demon-stolas-drop.png",
+      "sha": "f527a424f4dea9faad1b0abfe756a78b7094affd",
+      "expected_bytes": 1401399,
+      "expected_mode": "100644",
+      "actual_sha": "f527a424f4dea9faad1b0abfe756a78b7094affd",
+      "actual_bytes": 1401399,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-oops-look-at-this-standee.png",
+      "sha": "25ab0f535e9ae29a18224724384c8be5aa63e05e",
+      "expected_bytes": 2558919,
+      "expected_mode": "100644",
+      "actual_sha": "25ab0f535e9ae29a18224724384c8be5aa63e05e",
+      "actual_bytes": 2558919,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png",
+      "sha": "f2be3de6d2c928b2efa9560b1820ba6b42a70e75",
+      "expected_bytes": 1663134,
+      "expected_mode": "100644",
+      "actual_sha": "f2be3de6d2c928b2efa9560b1820ba6b42a70e75",
+      "actual_bytes": 1663134,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-western-energy-striker-keychain.png",
+      "sha": "100643b302ced80b8942f5de8c87698006be6ff1",
+      "expected_bytes": 213856,
+      "expected_mode": "100644",
+      "actual_sha": "100643b302ced80b8942f5de8c87698006be6ff1",
+      "actual_bytes": 213856,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v1-dark.png",
+      "sha": "26d642985856ec6b5b1d91df283aec2911172d65",
+      "expected_bytes": 769601,
+      "expected_mode": "100644",
+      "actual_sha": "26d642985856ec6b5b1d91df283aec2911172d65",
+      "actual_bytes": 769601,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v1-light.png",
+      "sha": "02d94bc358f68f8d3e062f4702a6b5a2330d2c8f",
+      "expected_bytes": 791864,
+      "expected_mode": "100644",
+      "actual_sha": "02d94bc358f68f8d3e062f4702a6b5a2330d2c8f",
+      "actual_bytes": 791864,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v2-dark.png",
+      "sha": "3f65ad50779b4c1098f2d4841c6e01e0075a62b8",
+      "expected_bytes": 773640,
+      "expected_mode": "100644",
+      "actual_sha": "3f65ad50779b4c1098f2d4841c6e01e0075a62b8",
+      "actual_bytes": 773640,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v2-light.png",
+      "sha": "24c0d41bbb91fd6f559447423b0e3ffb4a628b43",
+      "expected_bytes": 793236,
+      "expected_mode": "100644",
+      "actual_sha": "24c0d41bbb91fd6f559447423b0e3ffb4a628b43",
+      "actual_bytes": 793236,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/striker-v2-dark.png",
+      "sha": "7fcd88f345e1114a278db33d5a57c92dfc299a64",
+      "expected_bytes": 682929,
+      "expected_mode": "100644",
+      "actual_sha": "7fcd88f345e1114a278db33d5a57c92dfc299a64",
+      "actual_bytes": 682929,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/striker-v2-light.png",
+      "sha": "67745cfd31d0e6fb2b7e58bdfa77b7af2f3025dd",
+      "expected_bytes": 750636,
+      "expected_mode": "100644",
+      "actual_sha": "67745cfd31d0e6fb2b7e58bdfa77b7af2f3025dd",
+      "actual_bytes": 750636,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/exports-qa.json",
+      "sha": "efc1ae304f579adf731d1813c71501074c90242a",
+      "expected_bytes": 1871,
+      "expected_mode": "100644",
+      "actual_sha": "efc1ae304f579adf731d1813c71501074c90242a",
+      "actual_bytes": 1871,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/masters/husk-bar-pilot-room.png",
+      "sha": "b6f50079fe2b9be02165c3cfcad049d74aaf6061",
+      "expected_bytes": 2227744,
+      "expected_mode": "100644",
+      "actual_sha": "b6f50079fe2b9be02165c3cfcad049d74aaf6061",
+      "actual_bytes": 2227744,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/masters/husk-blackjack-sign-pilot.png",
+      "sha": "7fea0cce5ec880b2a86c3c5137d8511cef7aaa0e",
+      "expected_bytes": 1291398,
+      "expected_mode": "100644",
+      "actual_sha": "7fea0cce5ec880b2a86c3c5137d8511cef7aaa0e",
+      "actual_bytes": 1291398,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/prompts.json",
+      "sha": "dd756ac16623692232ef8302a97b8151c1d4d81a",
+      "expected_bytes": 3464,
+      "expected_mode": "100644",
+      "actual_sha": "dd756ac16623692232ef8302a97b8151c1d4d81a",
+      "actual_bytes": 3464,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/husk-bar-page.html",
+      "sha": "106cb315b38d55147dbc14c24c477161ca952c9e",
+      "expected_bytes": 26584,
+      "expected_mode": "100644",
+      "actual_sha": "106cb315b38d55147dbc14c24c477161ca952c9e",
+      "actual_bytes": 26584,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-10-wm.jpg",
+      "sha": "7af4b3556d54d80db6c04f1ae040e815f9a538ba",
+      "expected_bytes": 312305,
+      "expected_mode": "100644",
+      "actual_sha": "7af4b3556d54d80db6c04f1ae040e815f9a538ba",
+      "actual_bytes": 312305,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-14-wm.jpg",
+      "sha": "be31cee6764a57e4ef7538dc1d1d4080562fd01e",
+      "expected_bytes": 642317,
+      "expected_mode": "100644",
+      "actual_sha": "be31cee6764a57e4ef7538dc1d1d4080562fd01e",
+      "actual_bytes": 642317,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-19-wm.jpg",
+      "sha": "e48c0d777c1ef19992a99ae639b39a2a4e9a513c",
+      "expected_bytes": 455638,
+      "expected_mode": "100644",
+      "actual_sha": "e48c0d777c1ef19992a99ae639b39a2a4e9a513c",
+      "actual_bytes": 455638,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-26-wm.jpg",
+      "sha": "f1b7c7be71d7c80bd9c22c5fb257a19b484d4006",
+      "expected_bytes": 337828,
+      "expected_mode": "100644",
+      "actual_sha": "f1b7c7be71d7c80bd9c22c5fb257a19b484d4006",
+      "actual_bytes": 337828,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/source-urls.json",
+      "sha": "bcea955719b8adedafcdc3b225ccbc69a02b9588",
+      "expected_bytes": 571,
+      "expected_mode": "100644",
+      "actual_sha": "bcea955719b8adedafcdc3b225ccbc69a02b9588",
+      "actual_bytes": 571,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/export-qa.json",
+      "sha": "683e1cced2189aa00b5b48151d7f25d3dd654435",
+      "expected_bytes": 2717,
+      "expected_mode": "100644",
+      "actual_sha": "683e1cced2189aa00b5b48151d7f25d3dd654435",
+      "actual_bytes": 2717,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/handoff.json",
+      "sha": "83af4748c23256f39c28aee3a6479391093d8fcb",
+      "expected_bytes": 29331,
+      "expected_mode": "100644",
+      "actual_sha": "83af4748c23256f39c28aee3a6479391093d8fcb",
+      "actual_bytes": 29331,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/initial-generation-qa.json",
+      "sha": "51770c94f3699da298fa1cdfb87f2e7dc48ace52",
+      "expected_bytes": 2012,
+      "expected_mode": "100644",
+      "actual_sha": "51770c94f3699da298fa1cdfb87f2e7dc48ace52",
+      "actual_bytes": 2012,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/masters/angeldust-pilot-2019-v1.png",
+      "sha": "7c51c7e4fdd8deeec6b7b9b09b52de53cc088dce",
+      "expected_bytes": 556438,
+      "expected_mode": "100644",
+      "actual_sha": "7c51c7e4fdd8deeec6b7b9b09b52de53cc088dce",
+      "actual_bytes": 556438,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/masters/angeldust-pilot-2019-v2.png",
+      "sha": "331ba3a14b783a2a952f1c247e450e5875a5c719",
+      "expected_bytes": 562428,
+      "expected_mode": "100644",
+      "actual_sha": "331ba3a14b783a2a952f1c247e450e5875a5c719",
+      "actual_bytes": 562428,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/prompts/angeldust-pilot-2019-v2.txt",
+      "sha": "74d7f8a940b70f864e2ea6bff5b90be3046a8348",
+      "expected_bytes": 1707,
+      "expected_mode": "100644",
+      "actual_sha": "74d7f8a940b70f864e2ea6bff5b90be3046a8348",
+      "actual_bytes": 1707,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/prompts/angeldust-pilot-2019.txt",
+      "sha": "c9bf84a9a67f3f84a05e644a726ae2f7a612abfc",
+      "expected_bytes": 2033,
+      "expected_mode": "100644",
+      "actual_sha": "c9bf84a9a67f3f84a05e644a726ae2f7a612abfc",
+      "actual_bytes": 2033,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/prompts/charlie-pilot-shirt-2019-v2.txt",
+      "sha": "1b5d29666449793b5cac137f91d141d9475d4137",
+      "expected_bytes": 1079,
+      "expected_mode": "100644",
+      "actual_sha": "1b5d29666449793b5cac137f91d141d9475d4137",
+      "actual_bytes": 1079,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/prompts/charlie-pilot-shirt-2019.txt",
+      "sha": "4bca2cbc34b713437fe7bf02756992ab9dab9660",
+      "expected_bytes": 2085,
+      "expected_mode": "100644",
+      "actual_sha": "4bca2cbc34b713437fe7bf02756992ab9dab9660",
+      "actual_bytes": 2085,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/prompts/vaggie-pilot-2019.txt",
+      "sha": "368107abca3fddac92e694e786df4f70690bd160",
+      "expected_bytes": 1898,
+      "expected_mode": "100644",
+      "actual_sha": "368107abca3fddac92e694e786df4f70690bd160",
+      "actual_bytes": 1898,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/references/pilot-player-metadata.json",
+      "sha": "e4e172d6483871e94ae71ba5d5a5bae61d5db3d6",
+      "expected_bytes": 2860,
+      "expected_mode": "100644",
+      "actual_sha": "e4e172d6483871e94ae71ba5d5a5bae61d5db3d6",
+      "actual_bytes": 2860,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/references/selected-cells.json",
+      "sha": "81fdaf393568f4205857cf69cb9f07d787a6c18f",
+      "expected_bytes": 3226,
+      "expected_mode": "100644",
+      "actual_sha": "81fdaf393568f4205857cf69cb9f07d787a6c18f",
+      "actual_bytes": 3226,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/references/storyboard-downloads.json",
+      "sha": "42b9b9a980f926d313ce0425d7e0d9758fcbae28",
+      "expected_bytes": 8025,
+      "expected_mode": "100644",
+      "actual_sha": "42b9b9a980f926d313ce0425d7e0d9758fcbae28",
+      "actual_bytes": 8025,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/s1/export-qa.json",
+      "sha": "4d46c94c6ea4b022e2361231305c1a7f1cf13fad",
+      "expected_bytes": 1775,
+      "expected_mode": "100644",
+      "actual_sha": "4d46c94c6ea4b022e2361231305c1a7f1cf13fad",
+      "actual_bytes": 1775,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/s1/lucifer-duck-correction-01-prompt.txt",
+      "sha": "a3b0425d7beeebc2e033c26ee519dd72b4ad51ed",
+      "expected_bytes": 1175,
+      "expected_mode": "100644",
+      "actual_sha": "a3b0425d7beeebc2e033c26ee519dd72b4ad51ed",
+      "actual_bytes": 1175,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/s1/lucifer-duck-prompt.txt",
+      "sha": "dbcc8c3b41a08c5048176f29227fb1b4e5044fab",
+      "expected_bytes": 1716,
+      "expected_mode": "100644",
+      "actual_sha": "dbcc8c3b41a08c5048176f29227fb1b4e5044fab",
+      "actual_bytes": 1716,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/s1/references/9Zm-mLHoHBw-player-metadata.json",
+      "sha": "dce5627ddf57b931c5f88e98b56112e87a8e8bea",
+      "expected_bytes": 2963,
+      "expected_mode": "100644",
+      "actual_sha": "dce5627ddf57b931c5f88e98b56112e87a8e8bea",
+      "actual_bytes": 2963,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/s1/references/selected-cells.json",
+      "sha": "dcd30002b524ba3e70f8153823ad73dc3c79fd71",
+      "expected_bytes": 5152,
+      "expected_mode": "100644",
+      "actual_sha": "dcd30002b524ba3e70f8153823ad73dc3c79fd71",
+      "actual_bytes": 5152,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/s1/references/xESMgoQc1gE-player-metadata.json",
+      "sha": "a735b702b5159ed321dff7d0d1b29fe48eaf55bd",
+      "expected_bytes": 3185,
+      "expected_mode": "100644",
+      "actual_sha": "a735b702b5159ed321dff7d0d1b29fe48eaf55bd",
+      "actual_bytes": 3185,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/s1/sir-pentious-general-correction-01-prompt.txt",
+      "sha": "c6e279ea4bd39458e649f0f30d40182cf9321ccf",
+      "expected_bytes": 1180,
+      "expected_mode": "100644",
+      "actual_sha": "c6e279ea4bd39458e649f0f30d40182cf9321ccf",
+      "actual_bytes": 1180,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v19/s1/sir-pentious-general-prompt.txt",
+      "sha": "1f2f33279b0daa725d07c5362c4300c6617c9da4",
+      "expected_bytes": 2674,
+      "expected_mode": "100644",
+      "actual_sha": "1f2f33279b0daa725d07c5362c4300c6617c9da4",
+      "actual_bytes": 2674,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/corrections/news666-pilot-room-v2.txt",
+      "sha": "2f3807c8e2b3566791d7b7ae1fe7e7f147002d37",
+      "expected_bytes": 2307,
+      "expected_mode": "100644",
+      "actual_sha": "2f3807c8e2b3566791d7b7ae1fe7e7f147002d37",
+      "actual_bytes": 2307,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/prompts/carmilla-training-hall-s1e7.txt",
+      "sha": "b72e9714432d8a54943370eb64db50445a31e95a",
+      "expected_bytes": 1835,
+      "expected_mode": "100644",
+      "actual_sha": "b72e9714432d8a54943370eb64db50445a31e95a",
+      "actual_bytes": 1835,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/prompts/happy-hotel-pilot-reception.txt",
+      "sha": "666e298165d80bd081a2411b1d29f402d80989f4",
+      "expected_bytes": 1971,
+      "expected_mode": "100644",
+      "actual_sha": "666e298165d80bd081a2411b1d29f402d80989f4",
+      "actual_bytes": 1971,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/prompts/news666-pilot-room.txt",
+      "sha": "cd47f93035a1921235d27a6460552f3fdf27c8fc",
+      "expected_bytes": 2083,
+      "expected_mode": "100644",
+      "actual_sha": "cd47f93035a1921235d27a6460552f3fdf27c8fc",
+      "actual_bytes": 2083,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/prompts/niffty-angelic-dagger-s1e8-alpha-correction.txt",
+      "sha": "a2551694ad04375f7cee1b6ccee48310e10b2e1c",
+      "expected_bytes": 776,
+      "expected_mode": "100644",
+      "actual_sha": "a2551694ad04375f7cee1b6ccee48310e10b2e1c",
+      "actual_bytes": 776,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/prompts/niffty-angelic-dagger-s1e8.txt",
+      "sha": "b1e829edf946bf37fc251425e261b728e32536bf",
+      "expected_bytes": 1381,
+      "expected_mode": "100644",
+      "actual_sha": "b1e829edf946bf37fc251425e261b728e32536bf",
+      "actual_bytes": 1381,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/prompts/vaggie-harpoon-pilot.txt",
+      "sha": "c154e7e7ce187f8aa25f55bf63e49bf37ccbc5c3",
+      "expected_bytes": 1242,
+      "expected_mode": "100644",
+      "actual_sha": "c154e7e7ce187f8aa25f55bf63e49bf37ccbc5c3",
+      "actual_bytes": 1242,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/references/adam-hell-is-forever-player.json",
+      "sha": "17bc02a3b6eb189abb56c93a6d4aba34f2765686",
+      "expected_bytes": 4488,
+      "expected_mode": "100644",
+      "actual_sha": "17bc02a3b6eb189abb56c93a6d4aba34f2765686",
+      "actual_bytes": 4488,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/references/carmilla-official-player.json",
+      "sha": "05105fc22d3c5dfd6aa6d339ab9a92460a3681c3",
+      "expected_bytes": 4082,
+      "expected_mode": "100644",
+      "actual_sha": "05105fc22d3c5dfd6aa6d339ab9a92460a3681c3",
+      "actual_bytes": 4082,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/references/carmilla-reference-downloads.json",
+      "sha": "2961c1802e946bb1d82277f167ac83d5399d448a",
+      "expected_bytes": 2859,
+      "expected_mode": "100644",
+      "actual_sha": "2961c1802e946bb1d82277f167ac83d5399d448a",
+      "actual_bytes": 2859,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/references/carmilla-selected-cells.json",
+      "sha": "291ff99f540e972a687becde5784112f1096b370",
+      "expected_bytes": 1048,
+      "expected_mode": "100644",
+      "actual_sha": "291ff99f540e972a687becde5784112f1096b370",
+      "actual_bytes": 1048,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/references/charlie-official-player.json",
+      "sha": "568011427c089324c237e4f69c54ae694ed91f76",
+      "expected_bytes": 4314,
+      "expected_mode": "100644",
+      "actual_sha": "568011427c089324c237e4f69c54ae694ed91f76",
+      "actual_bytes": 4314,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/references/hotel-pilot-cells.json",
+      "sha": "1a3751337a3a7479372970e3cbe12945232bfeed",
+      "expected_bytes": 709,
+      "expected_mode": "100644",
+      "actual_sha": "1a3751337a3a7479372970e3cbe12945232bfeed",
+      "actual_bytes": 709,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/references/pilot-environment-reference-cells.json",
+      "sha": "578af3a5a31b3d20a85f32818524b4833e887154",
+      "expected_bytes": 1646,
+      "expected_mode": "100644",
+      "actual_sha": "578af3a5a31b3d20a85f32818524b4833e887154",
+      "actual_bytes": 1646,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/environment/references/vaggie-harpoon-source.json",
+      "sha": "ed74b69b0d400e7af16f6650e9caa1030a19b303",
+      "expected_bytes": 329,
+      "expected_mode": "100644",
+      "actual_sha": "ed74b69b0d400e7af16f6650e9caa1030a19b303",
+      "actual_bytes": 329,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/pilot/export-qa.json",
+      "sha": "d3577877dbd03e4b7dced243b56ba1ab4b3de595",
+      "expected_bytes": 4772,
+      "expected_mode": "100644",
+      "actual_sha": "d3577877dbd03e4b7dced243b56ba1ab4b3de595",
+      "actual_bytes": 4772,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/pilot/prompts/husk-pilot-2019.txt",
+      "sha": "4f3771f175da8bfc2e23ed6a1fb72600c610f055",
+      "expected_bytes": 1896,
+      "expected_mode": "100644",
+      "actual_sha": "4f3771f175da8bfc2e23ed6a1fb72600c610f055",
+      "actual_bytes": 1896,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/pilot/prompts/katie-killjoy-pilot-2019.txt",
+      "sha": "4e27dd5f199dd3c320aff31fbd439742d9c19a6d",
+      "expected_bytes": 1776,
+      "expected_mode": "100644",
+      "actual_sha": "4e27dd5f199dd3c320aff31fbd439742d9c19a6d",
+      "actual_bytes": 1776,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/pilot/prompts/niffty-pilot-2019-alpha-correction.txt",
+      "sha": "5b092e962f2b29e789caca9c98c5296238a7b0da",
+      "expected_bytes": 781,
+      "expected_mode": "100644",
+      "actual_sha": "5b092e962f2b29e789caca9c98c5296238a7b0da",
+      "actual_bytes": 781,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/pilot/prompts/niffty-pilot-2019.txt",
+      "sha": "6631f217bcd4199f6f21b686ee4349338ff89186",
+      "expected_bytes": 1919,
+      "expected_mode": "100644",
+      "actual_sha": "6631f217bcd4199f6f21b686ee4349338ff89186",
+      "actual_bytes": 1919,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/pilot/prompts/sir-pentious-pilot-2019.txt",
+      "sha": "4a195062dc088b50aad5bc251b090b12d3283ff4",
+      "expected_bytes": 1930,
+      "expected_mode": "100644",
+      "actual_sha": "4a195062dc088b50aad5bc251b090b12d3283ff4",
+      "actual_bytes": 1930,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/pilot/prompts/tom-trench-pilot-2019.txt",
+      "sha": "23b001287541eb74ead3da620db1276824178f1e",
+      "expected_bytes": 1799,
+      "expected_mode": "100644",
+      "actual_sha": "23b001287541eb74ead3da620db1276824178f1e",
+      "actual_bytes": 1799,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/pilot/references/selected-cells.json",
+      "sha": "13a772b96b23cf9f01a4fb99dcac399ef0a898b0",
+      "expected_bytes": 5517,
+      "expected_mode": "100644",
+      "actual_sha": "13a772b96b23cf9f01a4fb99dcac399ef0a898b0",
+      "actual_bytes": 5517,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/prompts/arackniss-s1e8-fullbody.txt",
+      "sha": "8e378669c6aa47d29556a793ed1bed9b62bd05c5",
+      "expected_bytes": 2069,
+      "expected_mode": "100644",
+      "actual_sha": "8e378669c6aa47d29556a793ed1bed9b62bd05c5",
+      "actual_bytes": 2069,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/prompts/baxter-s1e8-fullbody.txt",
+      "sha": "5bccd406ae7f38131922ffe3054917936a543ee8",
+      "expected_bytes": 2041,
+      "expected_mode": "100644",
+      "actual_sha": "5bccd406ae7f38131922ffe3054917936a543ee8",
+      "actual_bytes": 2041,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/prompts/heaven-eyewing-s1e6-fullbody.txt",
+      "sha": "ea1fec8302f32210eab016332db31646ddff9a7b",
+      "expected_bytes": 2007,
+      "expected_mode": "100644",
+      "actual_sha": "ea1fec8302f32210eab016332db31646ddff9a7b",
+      "actual_bytes": 2007,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/prompts/lucifer-workshop-s1e5-stage.txt",
+      "sha": "8213ad67dd5a7d4283b3b0f242e9c1ffe03a4107",
+      "expected_bytes": 2681,
+      "expected_mode": "100644",
+      "actual_sha": "8213ad67dd5a7d4283b3b0f242e9c1ffe03a4107",
+      "actual_bytes": 2681,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/prompts/molly-s1e6-fullbody.txt",
+      "sha": "560a31b26f26d5584fd45376c7a71f7070f49866",
+      "expected_bytes": 2262,
+      "expected_mode": "100644",
+      "actual_sha": "560a31b26f26d5584fd45376c7a71f7070f49866",
+      "actual_bytes": 2262,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/prompts/rosie-emporium-s1e7-stage.txt",
+      "sha": "66bef696375b1af7e34e768ecf9cb3930fe58796",
+      "expected_bytes": 3125,
+      "expected_mode": "100644",
+      "actual_sha": "66bef696375b1af7e34e768ecf9cb3930fe58796",
+      "actual_bytes": 3125,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/references/5xvNxzBOiL4-player-metadata.json",
+      "sha": "62cf7e3b8d2285b3be8d9793ca98563f2e3f458b",
+      "expected_bytes": 4548,
+      "expected_mode": "100644",
+      "actual_sha": "62cf7e3b8d2285b3be8d9793ca98563f2e3f458b",
+      "actual_bytes": 4548,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/references/75IMChOtf9s-player-metadata.json",
+      "sha": "8784c003d27e72b2e6e759d58f8638f6cc33a631",
+      "expected_bytes": 4375,
+      "expected_mode": "100644",
+      "actual_sha": "8784c003d27e72b2e6e759d58f8638f6cc33a631",
+      "actual_bytes": 4375,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/references/D4VOQAHN6oM-player-metadata.json",
+      "sha": "ae2a58b7cbdbc8874672305afb128bffc753683f",
+      "expected_bytes": 4507,
+      "expected_mode": "100644",
+      "actual_sha": "ae2a58b7cbdbc8874672305afb128bffc753683f",
+      "actual_bytes": 4507,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/references/G82cBJMDQag-player-metadata.json",
+      "sha": "4f22d50f1a67c8aa94704c811e9b8452f1ce15b3",
+      "expected_bytes": 4594,
+      "expected_mode": "100644",
+      "actual_sha": "4f22d50f1a67c8aa94704c811e9b8452f1ce15b3",
+      "actual_bytes": 4594,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/references/INpQ2zI_aYY-secondary-player-metadata.json",
+      "sha": "6933ba61e58a49ebeb92a1cfd721186f02ea6241",
+      "expected_bytes": 4124,
+      "expected_mode": "100644",
+      "actual_sha": "6933ba61e58a49ebeb92a1cfd721186f02ea6241",
+      "actual_bytes": 4124,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/production/v20/s1/references/a9s6FRLNJAo-player-metadata.json",
+      "sha": "bcf382ffce5172c70f84fbe5f51566bb51d97a1d",
+      "expected_bytes": 4405,
+      "expected_mode": "100644",
+      "actual_sha": "bcf382ffce5172c70f84fbe5f51566bb51d97a1d",
+      "actual_bytes": 4405,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/environment/crimson-three-lobed-dining-chair-s2.webp",
+      "sha": "f6bd0a29fa16d7e30c4922eb6f0fe68ab961f1d6",
+      "expected_bytes": 649918,
+      "expected_mode": "100644",
+      "actual_sha": "f6bd0a29fa16d7e30c4922eb6f0fe68ab961f1d6",
+      "actual_bytes": 649918,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/environment/crimson-tooth-ring-wall-trophy-s2-v2.webp",
+      "sha": "eccff30d5f16e43519988d7178816bddf0ef71be",
+      "expected_bytes": 436796,
+      "expected_mode": "100644",
+      "actual_sha": "eccff30d5f16e43519988d7178816bddf0ef71be",
+      "actual_bytes": 436796,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/environment/crimson-winged-tail-wall-trophy-s2-v2.webp",
+      "sha": "a29e4676bcdfcd43d89c8fda179b1fb7c4a206d7",
+      "expected_bytes": 271866,
+      "expected_mode": "100644",
+      "actual_sha": "a29e4676bcdfcd43d89c8fda179b1fb7c4a206d7",
+      "actual_bytes": 271866,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/environment/sloth-paw-glove-dispenser-s2.webp",
+      "sha": "0c60d2b16eaeb4380efe2a76be3b963e9c3de95b",
+      "expected_bytes": 470478,
+      "expected_mode": "100644",
+      "actual_sha": "0c60d2b16eaeb4380efe2a76be3b963e9c3de95b",
+      "actual_bytes": 470478,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/hazbin/adam-maskless-pr07-portrait.webp",
+      "sha": "f6ac503f33dcc960033013e5c0767a4f886f5fac",
+      "expected_bytes": 510202,
+      "expected_mode": "100644",
+      "actual_sha": "f6ac503f33dcc960033013e5c0767a4f886f5fac",
+      "actual_bytes": 510202,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/hazbin/hz_arackniss-creator-2025-seated-v2.webp",
+      "sha": "3a00850dcb5ddc36e122527131c2df12dd32b2d7",
+      "expected_bytes": 347250,
+      "expected_mode": "100644",
+      "actual_sha": "3a00850dcb5ddc36e122527131c2df12dd32b2d7",
+      "actual_bytes": 347250,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/helluva/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp",
+      "sha": "1c4da6266d5bd72a41235f447fd4d6f156f316f5",
+      "expected_bytes": 918114,
+      "expected_mode": "100644",
+      "actual_sha": "1c4da6266d5bd72a41235f447fd4d6f156f316f5",
+      "actual_bytes": 918114,
+      "actual_mode": "100644",
+      "verified": true
+    },
+    {
+      "target_path": "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/helluva/hb_striker-poncho-western-energy-s2.webp",
+      "sha": "11b1673891309bc490f11fd440671061c6e78613",
+      "expected_bytes": 608438,
+      "expected_mode": "100644",
+      "actual_sha": "11b1673891309bc490f11fd440671061c6e78613",
+      "actual_bytes": 608438,
+      "actual_mode": "100644",
+      "verified": true
+    }
+  ],
+  "binary_byte_checks": [
+    {
+      "sha": "f6bd0a29fa16d7e30c4922eb6f0fe68ab961f1d6",
+      "expected_bytes": 649918,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-three-lobed-dining-chair-s2.webp",
+        "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/environment/crimson-three-lobed-dining-chair-s2.webp"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-three-lobed-dining-chair-s2.webp",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 649918,
+      "content_api_sha": "f6bd0a29fa16d7e30c4922eb6f0fe68ab961f1d6",
+      "recomputed_git_blob_sha": "f6bd0a29fa16d7e30c4922eb6f0fe68ab961f1d6",
+      "sha256": "45e1c108c0181c4d2897c8454fe98e46e8713c439068d895eae380d3d3c39240",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "eccff30d5f16e43519988d7178816bddf0ef71be",
+      "expected_bytes": 436796,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-tooth-ring-wall-trophy-s2-v2.webp",
+        "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/environment/crimson-tooth-ring-wall-trophy-s2-v2.webp"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-tooth-ring-wall-trophy-s2-v2.webp",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 436796,
+      "content_api_sha": "eccff30d5f16e43519988d7178816bddf0ef71be",
+      "recomputed_git_blob_sha": "eccff30d5f16e43519988d7178816bddf0ef71be",
+      "sha256": "72fab7a7b0196d8a55b3ea44b9256b45d40d340cbaebf04fe7f0303870574f06",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "a29e4676bcdfcd43d89c8fda179b1fb7c4a206d7",
+      "expected_bytes": 271866,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-winged-tail-wall-trophy-s2-v2.webp",
+        "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/environment/crimson-winged-tail-wall-trophy-s2-v2.webp"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/crimson-winged-tail-wall-trophy-s2-v2.webp",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 271866,
+      "content_api_sha": "a29e4676bcdfcd43d89c8fda179b1fb7c4a206d7",
+      "recomputed_git_blob_sha": "a29e4676bcdfcd43d89c8fda179b1fb7c4a206d7",
+      "sha256": "3efbd9c8918fc4d15f68a5b8f5063611829fad90d01527c07d42e504ab01c71d",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "0c60d2b16eaeb4380efe2a76be3b963e9c3de95b",
+      "expected_bytes": 470478,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/sloth-paw-glove-dispenser-s2.webp",
+        "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/environment/sloth-paw-glove-dispenser-s2.webp"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/exports/sloth-paw-glove-dispenser-s2.webp",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 470478,
+      "content_api_sha": "0c60d2b16eaeb4380efe2a76be3b963e9c3de95b",
+      "recomputed_git_blob_sha": "0c60d2b16eaeb4380efe2a76be3b963e9c3de95b",
+      "sha256": "ac3af7b03232a19799e0c40f958707dd96bb2576c4b41029a0cf97504b9d8001",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "56fbaeac40bc8e85b2a22b750a36dad90bf3f7ac",
+      "expected_bytes": 1081430,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-three-lobed-dining-chair-s2.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-three-lobed-dining-chair-s2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 1081430,
+      "content_api_sha": "56fbaeac40bc8e85b2a22b750a36dad90bf3f7ac",
+      "recomputed_git_blob_sha": "56fbaeac40bc8e85b2a22b750a36dad90bf3f7ac",
+      "sha256": "48d661b69769a82df4bc5d02c28129032241a5f81a371e17eda21eed3da48727",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "96e41bae74b10ad4507afd177bc576a052e18e42",
+      "expected_bytes": 797094,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-tooth-ring-wall-trophy-s2-v2.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-tooth-ring-wall-trophy-s2-v2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 797094,
+      "content_api_sha": "96e41bae74b10ad4507afd177bc576a052e18e42",
+      "recomputed_git_blob_sha": "96e41bae74b10ad4507afd177bc576a052e18e42",
+      "sha256": "fc0ac30599644ecc4bc936d1a47f9ddde4421af03cc9e15863cc297b32833fbf",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "e48a853a5e4ee64f2074bef4873f7367acce6f85",
+      "expected_bytes": 553615,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2-v2.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2-v2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 553615,
+      "content_api_sha": "e48a853a5e4ee64f2074bef4873f7367acce6f85",
+      "recomputed_git_blob_sha": "e48a853a5e4ee64f2074bef4873f7367acce6f85",
+      "sha256": "dbe6fc045f3872dcd74afc18cd654d9800185db84d279dd45f70bb18306fdbd1",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "b9bccbde3d7f0e0083dedfee67212e7ab4f40ecd",
+      "expected_bytes": 453667,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2.png",
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/rejected/crimson-winged-tail-wall-trophy-s2-v1-geometry.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/crimson-winged-tail-wall-trophy-s2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 453667,
+      "content_api_sha": "b9bccbde3d7f0e0083dedfee67212e7ab4f40ecd",
+      "recomputed_git_blob_sha": "b9bccbde3d7f0e0083dedfee67212e7ab4f40ecd",
+      "sha256": "0e67056ea2c0f349b67766d9f7d503fc9857bab3943ee936260c98767f27977f",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "efe063367cb27a8c25021d199fd442b2b4c1bf99",
+      "expected_bytes": 822041,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/sloth-paw-glove-dispenser-s2.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/masters/sloth-paw-glove-dispenser-s2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 822041,
+      "content_api_sha": "efe063367cb27a8c25021d199fd442b2b4c1bf99",
+      "recomputed_git_blob_sha": "efe063367cb27a8c25021d199fd442b2b4c1bf99",
+      "sha256": "1126ec68ebf4258c101270789d0ae1267db5c9fb71a73a1e2a1606f4b0646f1c",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "5df4bfc12b65b91b92d6960ff0e3eab6073be428",
+      "expected_bytes": 87791,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/crimson-tooth-ring-source-native.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/crimson-tooth-ring-source-native.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 87791,
+      "content_api_sha": "5df4bfc12b65b91b92d6960ff0e3eab6073be428",
+      "recomputed_git_blob_sha": "5df4bfc12b65b91b92d6960ff0e3eab6073be428",
+      "sha256": "2819fc2edbd4cde2397fdaf522a47c13ab483140835b3bfeb45d9cdf7f210f91",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "317e3857ff99e6b28f05d5a718729e4f1fc40fe1",
+      "expected_bytes": 63564,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/crimson-winged-tail-source-native.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/crimson-winged-tail-source-native.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 63564,
+      "content_api_sha": "317e3857ff99e6b28f05d5a718729e4f1fc40fe1",
+      "recomputed_git_blob_sha": "317e3857ff99e6b28f05d5a718729e4f1fc40fe1",
+      "sha256": "ce1f1419bdecb701c31808bb125d8f9bc397fca42c8b5defc6a80614908a8dd1",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "fbf5305dc3f0018f6a441c86d5615c79da086663",
+      "expected_bytes": 270201,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-200.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-200.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 270201,
+      "content_api_sha": "fbf5305dc3f0018f6a441c86d5615c79da086663",
+      "recomputed_git_blob_sha": "fbf5305dc3f0018f6a441c86d5615c79da086663",
+      "sha256": "90bcb1b4c17b9a3da12133c054b49dccfabe91ab2eb2ab90b11410a81b4935f1",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "ca303e698f4508fecdd2c470d955922514c354ef",
+      "expected_bytes": 329258,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-201.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-201.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 329258,
+      "content_api_sha": "ca303e698f4508fecdd2c470d955922514c354ef",
+      "recomputed_git_blob_sha": "ca303e698f4508fecdd2c470d955922514c354ef",
+      "sha256": "14735b5b3f5e045a7a297bca875bd3f554b806fcc27096e2162af182e1099f37",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "6496f05f994a2971edf55059b89eb405c8caa1d9",
+      "expected_bytes": 441051,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-205.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-205.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 441051,
+      "content_api_sha": "6496f05f994a2971edf55059b89eb405c8caa1d9",
+      "recomputed_git_blob_sha": "6496f05f994a2971edf55059b89eb405c8caa1d9",
+      "sha256": "3de40749d83fe1155d052f6cde922af2773da5074c714048b34b29454b8c9fbc",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "b43c0140ba00217f22f36035e34f3744afa1fc46",
+      "expected_bytes": 165980,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-207.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-207.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 165980,
+      "content_api_sha": "b43c0140ba00217f22f36035e34f3744afa1fc46",
+      "recomputed_git_blob_sha": "b43c0140ba00217f22f36035e34f3744afa1fc46",
+      "sha256": "5ba655a9e9531fd0db07685bb942c4b1e76d91dff8b0801bd02f725416dbddf9",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "e1d76ebbfdf20d60b3b26743d3e74e9959b4d045",
+      "expected_bytes": 194417,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-208-269.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-208-269.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 194417,
+      "content_api_sha": "e1d76ebbfdf20d60b3b26743d3e74e9959b4d045",
+      "recomputed_git_blob_sha": "e1d76ebbfdf20d60b3b26743d3e74e9959b4d045",
+      "sha256": "73ad1c48da1fc7c774a1858c7c5ba93316d40cf79c6a992343c66b5296f839bd",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "348e2d03f36309f8ecb75492e6d1c49d51f33872",
+      "expected_bytes": 353000,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-210-214-216.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-crimson-210-214-216.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 353000,
+      "content_api_sha": "348e2d03f36309f8ecb75492e6d1c49d51f33872",
+      "recomputed_git_blob_sha": "348e2d03f36309f8ecb75492e6d1c49d51f33872",
+      "sha256": "9ef158230af418f2acfb5435ece4bfe4ae30b8d72d192f9cda6924146da684d4",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "f6668b334425dd05aa3546de74e9366076d58f52",
+      "expected_bytes": 374755,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-sloth-2.jpeg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-sloth-2.jpeg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 374755,
+      "content_api_sha": "f6668b334425dd05aa3546de74e9366076d58f52",
+      "recomputed_git_blob_sha": "f6668b334425dd05aa3546de74e9366076d58f52",
+      "sha256": "df693cd0b3e24f4f2067d4c55dd06b121caf07bad90ceabe0bf0a23c2d3e7eac",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "0521d441c0e8555226350aef45f56d1557520397",
+      "expected_bytes": 248409,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-sloth-5.jpeg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/references/jasper-sloth-5.jpeg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 248409,
+      "content_api_sha": "0521d441c0e8555226350aef45f56d1557520397",
+      "recomputed_git_blob_sha": "0521d441c0e8555226350aef45f56d1557520397",
+      "sha256": "1b2c71fc1af0d0af66d674d1352037f4567f99a1950a2879cf547ae7a91a9575",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "d00637ca8d00e1d93075ed9af06ed87a76d2289c",
+      "expected_bytes": 1071958,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/rejected/crimson-three-lobed-dining-chair-s2-v2-brighter.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/rejected/crimson-three-lobed-dining-chair-s2-v2-brighter.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 1071958,
+      "content_api_sha": "d00637ca8d00e1d93075ed9af06ed87a76d2289c",
+      "recomputed_git_blob_sha": "d00637ca8d00e1d93075ed9af06ed87a76d2289c",
+      "sha256": "0d2c854733bd1335281f29420d6d7f4987f1504edd044fb3e78e8fc0bd12e8c9",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "635e13261ba1631614c4ed10f1c737b626c02476",
+      "expected_bytes": 803065,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/environment/rejected/crimson-tooth-ring-wall-trophy-s2-v1-geometry.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/environment/rejected/crimson-tooth-ring-wall-trophy-s2-v1-geometry.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 803065,
+      "content_api_sha": "635e13261ba1631614c4ed10f1c737b626c02476",
+      "recomputed_git_blob_sha": "635e13261ba1631614c4ed10f1c737b626c02476",
+      "sha256": "638baac583719224fde2dceb983a75e101972da5b8ab53c70d7492dce7238ad1",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "f6ac503f33dcc960033013e5c0767a4f886f5fac",
+      "expected_bytes": 510202,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/exports/adam-maskless-pr07-portrait.webp",
+        "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/hazbin/adam-maskless-pr07-portrait.webp"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/exports/adam-maskless-pr07-portrait.webp",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 510202,
+      "content_api_sha": "f6ac503f33dcc960033013e5c0767a4f886f5fac",
+      "recomputed_git_blob_sha": "f6ac503f33dcc960033013e5c0767a4f886f5fac",
+      "sha256": "068e83cfcec91c4907949b3b4f03a9f66ae8d982a46a888b22e8eed641a39535",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "3a00850dcb5ddc36e122527131c2df12dd32b2d7",
+      "expected_bytes": 347250,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/exports/hz_arackniss-creator-2025-seated-v2.webp",
+        "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/hazbin/hz_arackniss-creator-2025-seated-v2.webp"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/exports/hz_arackniss-creator-2025-seated-v2.webp",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 347250,
+      "content_api_sha": "3a00850dcb5ddc36e122527131c2df12dd32b2d7",
+      "recomputed_git_blob_sha": "3a00850dcb5ddc36e122527131c2df12dd32b2d7",
+      "sha256": "a6115e77c3797f0ae84857f25fdb128f0f784efbf8697948cb0f7b99c0f9ad64",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "ada4e2bd4405b6fc15d82251a37cb46931863ee3",
+      "expected_bytes": 860493,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/adam-maskless-pr07-portrait.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/adam-maskless-pr07-portrait.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 860493,
+      "content_api_sha": "ada4e2bd4405b6fc15d82251a37cb46931863ee3",
+      "recomputed_git_blob_sha": "ada4e2bd4405b6fc15d82251a37cb46931863ee3",
+      "sha256": "fafa59dff6835768e01ceaafa056188c60803069684a9f2a6e349442fee217a7",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "79c99e3a7d4dd60bc76867af5aa2f22348eb142f",
+      "expected_bytes": 579530,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/hz_arackniss-creator-2025-seated-v2.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/hz_arackniss-creator-2025-seated-v2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 579530,
+      "content_api_sha": "79c99e3a7d4dd60bc76867af5aa2f22348eb142f",
+      "recomputed_git_blob_sha": "79c99e3a7d4dd60bc76867af5aa2f22348eb142f",
+      "sha256": "428e939b6969c4d024459ea07ca429311ecb672a81f58e7d91be1d25995def8a",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "c2d1aca2ad2f7fbd64e92832e94ee46b2200dfe9",
+      "expected_bytes": 789888,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/hz_arackniss-creator-2025-seated.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/masters/hz_arackniss-creator-2025-seated.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 789888,
+      "content_api_sha": "c2d1aca2ad2f7fbd64e92832e94ee46b2200dfe9",
+      "recomputed_git_blob_sha": "c2d1aca2ad2f7fbd64e92832e94ee46b2200dfe9",
+      "sha256": "09b8c3e9c74d9f375c8df1646f86f6e688e90628a8d4c218fd654b1472cf5a5a",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "16dbefe05fd6d3f856e65592d86eab8fd57ba63e",
+      "expected_bytes": 85076,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/adam-maskless-pr07-portrait-dark-review.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/adam-maskless-pr07-portrait-dark-review.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 85076,
+      "content_api_sha": "16dbefe05fd6d3f856e65592d86eab8fd57ba63e",
+      "recomputed_git_blob_sha": "16dbefe05fd6d3f856e65592d86eab8fd57ba63e",
+      "sha256": "e9ac3de7866b2402a6a3dcf7949eb62ad292bc4cbbc66c536a64372a8895d7eb",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "7f3bcf3dc73e6d03a45591ad4bd3aa7e8961befc",
+      "expected_bytes": 94525,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/adam-maskless-pr07-portrait-light-review.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/adam-maskless-pr07-portrait-light-review.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 94525,
+      "content_api_sha": "7f3bcf3dc73e6d03a45591ad4bd3aa7e8961befc",
+      "recomputed_git_blob_sha": "7f3bcf3dc73e6d03a45591ad4bd3aa7e8961befc",
+      "sha256": "a46c46b5fd6225f2a7f913db490656a5265acfa3b717b426fca0da1bf3660dca",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "3fae035e2d253a71b59e6e966fef0211eec1fee6",
+      "expected_bytes": 79532,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-dark-review.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-dark-review.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 79532,
+      "content_api_sha": "3fae035e2d253a71b59e6e966fef0211eec1fee6",
+      "recomputed_git_blob_sha": "3fae035e2d253a71b59e6e966fef0211eec1fee6",
+      "sha256": "2b71810e1fea43595b18b80f173c8c170e7d2dce183ad0945262df32eee975f4",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "92b35842bcf37c547e3c2a853a8c887fa4f658de",
+      "expected_bytes": 96738,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-light-review.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/qa/hz_arackniss-creator-2025-seated-v2-light-review.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 96738,
+      "content_api_sha": "92b35842bcf37c547e3c2a853a8c887fa4f658de",
+      "recomputed_git_blob_sha": "92b35842bcf37c547e3c2a853a8c887fa4f658de",
+      "sha256": "44b07b5820eacc6fc1f1a9a88b402211d5499b2ed2564a5775aaf936d4c98117",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "55ffdc8b648603da74107494bb3825e3726602b2",
+      "expected_bytes": 57874,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/3lpqsod6yi224.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/3lpqsod6yi224.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 57874,
+      "content_api_sha": "55ffdc8b648603da74107494bb3825e3726602b2",
+      "recomputed_git_blob_sha": "55ffdc8b648603da74107494bb3825e3726602b2",
+      "sha256": "4eaa6c42781f5560485323bb5284fed96f1b7c3e69481d8a771bb0342a362445",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "598a333c505328bced74f65bb6282e695bc31ca0",
+      "expected_bytes": 2236142,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/adam-pr07-art-crop.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/adam-pr07-art-crop.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 2236142,
+      "content_api_sha": "598a333c505328bced74f65bb6282e695bc31ca0",
+      "recomputed_git_blob_sha": "598a333c505328bced74f65bb6282e695bc31ca0",
+      "sha256": "424646e30a054210ab654639834c30d4b095b92d0d46269b4366396f985351f0",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "3fd6aec92c9ff83a96213c1a051be515d76bb332",
+      "expected_bytes": 235400,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-0.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-0.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 235400,
+      "content_api_sha": "3fd6aec92c9ff83a96213c1a051be515d76bb332",
+      "recomputed_git_blob_sha": "3fd6aec92c9ff83a96213c1a051be515d76bb332",
+      "sha256": "5a7dbf314c94c9e10f1d533985966d542930a63e245382da224f4f2b4bd83c6f",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "fb14009fa1fdcc0ee71678e9cd3e11efd07fba92",
+      "expected_bytes": 249077,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-1.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-1.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 249077,
+      "content_api_sha": "fb14009fa1fdcc0ee71678e9cd3e11efd07fba92",
+      "recomputed_git_blob_sha": "fb14009fa1fdcc0ee71678e9cd3e11efd07fba92",
+      "sha256": "9f995196fd975d6f1361a2fcf4c6e1f41f0eeb6cc2c307c3795e0fc9df09ac57",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "53ad505b10d34e60971b661d3c42fe55070d6a44",
+      "expected_bytes": 1137394,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-character-crop.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8555ht55-character-crop.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 1137394,
+      "content_api_sha": "53ad505b10d34e60971b661d3c42fe55070d6a44",
+      "recomputed_git_blob_sha": "53ad505b10d34e60971b661d3c42fe55070d6a44",
+      "sha256": "612dc37881f2f6619927fa488bf2ae8b496a2408383bbec571e48b2fa4dafe33",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "e378b779ad2fab7a33322e4fa452d541b81e1262",
+      "expected_bytes": 307607,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-0.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-0.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 307607,
+      "content_api_sha": "e378b779ad2fab7a33322e4fa452d541b81e1262",
+      "recomputed_git_blob_sha": "e378b779ad2fab7a33322e4fa452d541b81e1262",
+      "sha256": "8423a030e92c6ac0d414416df777a327e481479e89957896018e36df6c7eefa6",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "1e16ba28fbe80027804e7b241910a0e80e5f26ce",
+      "expected_bytes": 292008,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-1.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-1.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 292008,
+      "content_api_sha": "1e16ba28fbe80027804e7b241910a0e80e5f26ce",
+      "recomputed_git_blob_sha": "1e16ba28fbe80027804e7b241910a0e80e5f26ce",
+      "sha256": "42e37688b654851bd8d253c547af9804c0f11ce30b4db466b3d8bbbb3dc8ea1e",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "d9ba432b18f6239ff7bc36b132075205274c1dce",
+      "expected_bytes": 237351,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-2.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-2.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 237351,
+      "content_api_sha": "d9ba432b18f6239ff7bc36b132075205274c1dce",
+      "recomputed_git_blob_sha": "d9ba432b18f6239ff7bc36b132075205274c1dce",
+      "sha256": "6d26257be66bff89258a2305202ddcfc0c5bfe29fe2696deb3dbd5910f41c7a8",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "c284850e74dd9427623dbccb72878beaaefb7913",
+      "expected_bytes": 285720,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-3.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-3.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 285720,
+      "content_api_sha": "c284850e74dd9427623dbccb72878beaaefb7913",
+      "recomputed_git_blob_sha": "c284850e74dd9427623dbccb72878beaaefb7913",
+      "sha256": "cc3e2f8cd1b27108024c938c19c81d491102b2092fca1af2512cad757bb17260",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "569db3bb16859e844c4847efb33bba725591cae8",
+      "expected_bytes": 168313,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-4.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8558ht-4.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 168313,
+      "content_api_sha": "569db3bb16859e844c4847efb33bba725591cae8",
+      "recomputed_git_blob_sha": "569db3bb16859e844c4847efb33bba725591cae8",
+      "sha256": "e69375268024760dee1235a36e6117ac87420957f8bb9987bd2dd7d93a2989ed",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "5976ebba10e4c7179f2949148e2582b4f6ee216b",
+      "expected_bytes": 491930,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-0.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-0.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 491930,
+      "content_api_sha": "5976ebba10e4c7179f2949148e2582b4f6ee216b",
+      "recomputed_git_blob_sha": "5976ebba10e4c7179f2949148e2582b4f6ee216b",
+      "sha256": "a671248295741cf06a409e7a179efb83e3d5945d9c145ed3e7e02ff606f026b0",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "e014b30d1b6fde10b9b4be60fa502bd7926e6a1f",
+      "expected_bytes": 94034,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-1.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-1.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 94034,
+      "content_api_sha": "e014b30d1b6fde10b9b4be60fa502bd7926e6a1f",
+      "recomputed_git_blob_sha": "e014b30d1b6fde10b9b4be60fa502bd7926e6a1f",
+      "sha256": "40bffda8972e4b859a867e0fdbb4a900b1987a6d8a81edee101e73376bbfc22d",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "7daabbf441f0e678147755a326e7495580a6eec0",
+      "expected_bytes": 121778,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-2.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-2.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 121778,
+      "content_api_sha": "7daabbf441f0e678147755a326e7495580a6eec0",
+      "recomputed_git_blob_sha": "7daabbf441f0e678147755a326e7495580a6eec0",
+      "sha256": "7829599fdc9a55a0484ec7f003d71a7bc20630649c80517314200dccf80de380",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "12475599fa6b5376fcbec778269989bf915ac9f7",
+      "expected_bytes": 140887,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-3.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-3.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 140887,
+      "content_api_sha": "12475599fa6b5376fcbec778269989bf915ac9f7",
+      "recomputed_git_blob_sha": "12475599fa6b5376fcbec778269989bf915ac9f7",
+      "sha256": "a8b4c912b0f5bdef495c646471b60351d1b53c0b7d9b7748d7ff46ce0f3e4466",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "251639fc93913c2cbd1a99aad6e008d87e42bee5",
+      "expected_bytes": 116738,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-4.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-4.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 116738,
+      "content_api_sha": "251639fc93913c2cbd1a99aad6e008d87e42bee5",
+      "recomputed_git_blob_sha": "251639fc93913c2cbd1a99aad6e008d87e42bee5",
+      "sha256": "34dfda981eccd203b6a21b7754f02da3bef016e48c1d11c87a95f5398c051cb1",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "a0e390b82d78d2181b71d3eb18e90ec1275c1bb2",
+      "expected_bytes": 138214,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-5.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z8560ht-5.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 138214,
+      "content_api_sha": "a0e390b82d78d2181b71d3eb18e90ec1275c1bb2",
+      "recomputed_git_blob_sha": "a0e390b82d78d2181b71d3eb18e90ec1275c1bb2",
+      "sha256": "2a227665f037c1917ddb8e45bd92534445145096f7cbe1be6801f19d82fc7a6b",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "bf5afa80324a5348e882edbb4ad00e4b294bd813",
+      "expected_bytes": 251629,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z863dhtg-0.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z863dhtg-0.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 251629,
+      "content_api_sha": "bf5afa80324a5348e882edbb4ad00e4b294bd813",
+      "recomputed_git_blob_sha": "bf5afa80324a5348e882edbb4ad00e4b294bd813",
+      "sha256": "e4684798c077ee15f8bb5723d8de52a914e5657407306e2251192c7fb0c8ab36",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "d1aa3b81070f2d13bdbe08c018dbb5b291347f47",
+      "expected_bytes": 980937,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z863dhtg-character-crop.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/bbm-z863dhtg-character-crop.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 980937,
+      "content_api_sha": "d1aa3b81070f2d13bdbe08c018dbb5b291347f47",
+      "recomputed_git_blob_sha": "d1aa3b81070f2d13bdbe08c018dbb5b291347f47",
+      "sha256": "d9085cf01b789ed87115cbfb0706ee4c89b7be441526b23f84310735a0aa1999",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "c3177e409ca442842c9770c317d156ec64f2552d",
+      "expected_bytes": 498800,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/hazbin-hotel-trading-cards-adam-maskless-promo.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/hazbin-hotel-trading-cards-adam-maskless-promo.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 498800,
+      "content_api_sha": "c3177e409ca442842c9770c317d156ec64f2552d",
+      "recomputed_git_blob_sha": "c3177e409ca442842c9770c317d156ec64f2552d",
+      "sha256": "c58844991512756c9b75356289a06179402942daba66acf83ecf3a2cb0bf8cc7",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "63f19a80826422f6bad77cb7e2f25d5404327922",
+      "expected_bytes": 355454,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/hazbin-hotel-trading-cards-demon-alastor-promo.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/hazbin-hotel-trading-cards-demon-alastor-promo.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 355454,
+      "content_api_sha": "63f19a80826422f6bad77cb7e2f25d5404327922",
+      "recomputed_git_blob_sha": "63f19a80826422f6bad77cb7e2f25d5404327922",
+      "sha256": "daf8a978daaddc9783b3ffd770b2f4f5d43a83b6e3ff3c43a019725bde1b7e98",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "a198d6b29aa055bfe9129c9988a04518944339b5",
+      "expected_bytes": 487236,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/vaggie-pin.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/hazbin/references/vaggie-pin.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 487236,
+      "content_api_sha": "a198d6b29aa055bfe9129c9988a04518944339b5",
+      "recomputed_git_blob_sha": "a198d6b29aa055bfe9129c9988a04518944339b5",
+      "sha256": "3d6ae766d8449e57f0e2895bbf59574d62603ca14efed6d363b80321693598d6",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "1c4da6266d5bd72a41235f447fd4d6f156f316f5",
+      "expected_bytes": 918114,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/exports/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp",
+        "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/helluva/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/exports/hb_moxxie-arranged-marriage-exes-and-oohs-s2.webp",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 918114,
+      "content_api_sha": "1c4da6266d5bd72a41235f447fd4d6f156f316f5",
+      "recomputed_git_blob_sha": "1c4da6266d5bd72a41235f447fd4d6f156f316f5",
+      "sha256": "e08f6be35e3d78fbeaa505c7f4216c60275be3dd660294653c9f4dee658c0a64",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "11b1673891309bc490f11fd440671061c6e78613",
+      "expected_bytes": 608438,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/exports/hb_striker-poncho-western-energy-s2.webp",
+        "docs/audit/2027-01-01/recovered/v21/public/assets/production/v18/helluva/hb_striker-poncho-western-energy-s2.webp"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/exports/hb_striker-poncho-western-energy-s2.webp",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 608438,
+      "content_api_sha": "11b1673891309bc490f11fd440671061c6e78613",
+      "recomputed_git_blob_sha": "11b1673891309bc490f11fd440671061c6e78613",
+      "sha256": "805c23f944eb4017af5ebcb3be9d55e760c8ff4bb01b6b92622b930c407854d4",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "dc968255fe77a7b202f6ac3159f9a9d250cbfe47",
+      "expected_bytes": 1460573,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v1.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v1.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 1460573,
+      "content_api_sha": "dc968255fe77a7b202f6ac3159f9a9d250cbfe47",
+      "recomputed_git_blob_sha": "dc968255fe77a7b202f6ac3159f9a9d250cbfe47",
+      "sha256": "f2428e5d20bec9e3787dd57acd1a6ceb1ee65bf6b452e1681a061e2a18d1153f",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "84084731ee43375a98830b0163664faf3f3278da",
+      "expected_bytes": 1451133,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_moxxie-arranged-marriage-exes-and-oohs-s2-v2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 1451133,
+      "content_api_sha": "84084731ee43375a98830b0163664faf3f3278da",
+      "recomputed_git_blob_sha": "84084731ee43375a98830b0163664faf3f3278da",
+      "sha256": "53699291182d9b5b5a8c96c8a39848600ad63eb1520a1a0b1f8b4ce84bb9a3c7",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "18159d71c0073a9ec85691569d58fc6b6f4109d6",
+      "expected_bytes": 930617,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v1.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v1.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 930617,
+      "content_api_sha": "18159d71c0073a9ec85691569d58fc6b6f4109d6",
+      "recomputed_git_blob_sha": "18159d71c0073a9ec85691569d58fc6b6f4109d6",
+      "sha256": "8d1c29c7c896ce64c80b452282778a13dd00c1a37fdd020117019e2fe9658027",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "540e253c2f7467214c24cecc1816df4d33be4766",
+      "expected_bytes": 937119,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v2.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/masters/hb_striker-poncho-western-energy-s2-v2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 937119,
+      "content_api_sha": "540e253c2f7467214c24cecc1816df4d33be4766",
+      "recomputed_git_blob_sha": "540e253c2f7467214c24cecc1816df4d33be4766",
+      "sha256": "5a0ac80d8073353662d385c70da28aaf61411d69fa4e57bb56d44ce7101e2140",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "7706d67f85de8ab2c3cc7a3278cbbd74b0497be2",
+      "expected_bytes": 68129,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m11.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m11.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 68129,
+      "content_api_sha": "7706d67f85de8ab2c3cc7a3278cbbd74b0497be2",
+      "recomputed_git_blob_sha": "7706d67f85de8ab2c3cc7a3278cbbd74b0497be2",
+      "sha256": "2cddda19295c6b314ea8ea803c53b73e909b350fa27b08f31e796544ed4de5c3",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "b202c14defaa186e1bf98a72de4cd58c12f93067",
+      "expected_bytes": 62287,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m12.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m12.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 62287,
+      "content_api_sha": "b202c14defaa186e1bf98a72de4cd58c12f93067",
+      "recomputed_git_blob_sha": "b202c14defaa186e1bf98a72de4cd58c12f93067",
+      "sha256": "c6b0aef447f359a6d9640e4bd59a32d206181a51ae05ef2d4e94c620ecbcbb14",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "c2a483c7a32f6c13753e27b9cc5bffd733cad687",
+      "expected_bytes": 84963,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m13.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m13.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 84963,
+      "content_api_sha": "c2a483c7a32f6c13753e27b9cc5bffd733cad687",
+      "recomputed_git_blob_sha": "c2a483c7a32f6c13753e27b9cc5bffd733cad687",
+      "sha256": "278a1cd9bbf5b7243ff882f74c2da81156315e982782304d51b44eaace07fc6e",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "f51736ac264ff143b967708ba0e686be1bb5a635",
+      "expected_bytes": 78109,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m14.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m14.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 78109,
+      "content_api_sha": "f51736ac264ff143b967708ba0e686be1bb5a635",
+      "recomputed_git_blob_sha": "f51736ac264ff143b967708ba0e686be1bb5a635",
+      "sha256": "712313b71f39899425da20dd59b611d2459035908d84fc7a1c1e5ecbd925b283",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "d29b0d889a7daa8dfa3bf2fe3c370b2250d85ac2",
+      "expected_bytes": 88525,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m15.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/exes-and-oohs-storyboard-m15.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 88525,
+      "content_api_sha": "d29b0d889a7daa8dfa3bf2fe3c370b2250d85ac2",
+      "recomputed_git_blob_sha": "d29b0d889a7daa8dfa3bf2fe3c370b2250d85ac2",
+      "sha256": "0d67bb7f1780e095eba00fef1f3971aa35d1e150b9c3e90c7bab518e07200254",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "f527a424f4dea9faad1b0abfe756a78b7094affd",
+      "expected_bytes": 1401399,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-demon-stolas-drop.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-demon-stolas-drop.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 1401399,
+      "content_api_sha": "f527a424f4dea9faad1b0abfe756a78b7094affd",
+      "recomputed_git_blob_sha": "f527a424f4dea9faad1b0abfe756a78b7094affd",
+      "sha256": "b157560acb403bae3e2bc31abd274cadeb287f34ac8a52736a443d464fe36b32",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "25ab0f535e9ae29a18224724384c8be5aa63e05e",
+      "expected_bytes": 2558919,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-oops-look-at-this-standee.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-oops-look-at-this-standee.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 2558919,
+      "content_api_sha": "25ab0f535e9ae29a18224724384c8be5aa63e05e",
+      "recomputed_git_blob_sha": "25ab0f535e9ae29a18224724384c8be5aa63e05e",
+      "sha256": "899e60e17b725eba91641a7a084f75ccb3c18062ba672068d1282f0079b53fac",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "f2be3de6d2c928b2efa9560b1820ba6b42a70e75",
+      "expected_bytes": 1663134,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 1663134,
+      "content_api_sha": "f2be3de6d2c928b2efa9560b1820ba6b42a70e75",
+      "recomputed_git_blob_sha": "f2be3de6d2c928b2efa9560b1820ba6b42a70e75",
+      "sha256": "c76de62e0c2f15516abe43672fdf72fc07ea8c15bbafbc2d0eab47774a0e9b63",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "100643b302ced80b8942f5de8c87698006be6ff1",
+      "expected_bytes": 213856,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-western-energy-striker-keychain.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/references/sharkrobot-western-energy-striker-keychain.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 213856,
+      "content_api_sha": "100643b302ced80b8942f5de8c87698006be6ff1",
+      "recomputed_git_blob_sha": "100643b302ced80b8942f5de8c87698006be6ff1",
+      "sha256": "7bfa5b03e5c812be921175c3536b7eab636cbe21b7ff38f4f377c15cb7b0365d",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "26d642985856ec6b5b1d91df283aec2911172d65",
+      "expected_bytes": 769601,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v1-dark.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v1-dark.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 769601,
+      "content_api_sha": "26d642985856ec6b5b1d91df283aec2911172d65",
+      "recomputed_git_blob_sha": "26d642985856ec6b5b1d91df283aec2911172d65",
+      "sha256": "d702782f4690b37f2ef5162a152700cb992970fc513b0088c73dba45534e97b6",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "02d94bc358f68f8d3e062f4702a6b5a2330d2c8f",
+      "expected_bytes": 791864,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v1-light.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v1-light.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 791864,
+      "content_api_sha": "02d94bc358f68f8d3e062f4702a6b5a2330d2c8f",
+      "recomputed_git_blob_sha": "02d94bc358f68f8d3e062f4702a6b5a2330d2c8f",
+      "sha256": "c3bc121ca0b7e82064f1e4d26febfd14f19eefcf2bf32c16490910bd03e2597e",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "3f65ad50779b4c1098f2d4841c6e01e0075a62b8",
+      "expected_bytes": 773640,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v2-dark.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v2-dark.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 773640,
+      "content_api_sha": "3f65ad50779b4c1098f2d4841c6e01e0075a62b8",
+      "recomputed_git_blob_sha": "3f65ad50779b4c1098f2d4841c6e01e0075a62b8",
+      "sha256": "bb6465a92840bc85af097ebdc3d01b5d96713adcf4ba6b4efa68c2f92b13d403",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "24c0d41bbb91fd6f559447423b0e3ffb4a628b43",
+      "expected_bytes": 793236,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v2-light.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/moxxie-v2-light.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 793236,
+      "content_api_sha": "24c0d41bbb91fd6f559447423b0e3ffb4a628b43",
+      "recomputed_git_blob_sha": "24c0d41bbb91fd6f559447423b0e3ffb4a628b43",
+      "sha256": "6aae8d2f2f15ee03bb574a5027e5252cf2b33d6a47a3abcce3e0f25a474bbb19",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "7fcd88f345e1114a278db33d5a57c92dfc299a64",
+      "expected_bytes": 682929,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/striker-v2-dark.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/striker-v2-dark.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 682929,
+      "content_api_sha": "7fcd88f345e1114a278db33d5a57c92dfc299a64",
+      "recomputed_git_blob_sha": "7fcd88f345e1114a278db33d5a57c92dfc299a64",
+      "sha256": "6d1ae0f4bad340a7af8671a49d92690c20af3dbdf39d8288d4c1af0469172fc8",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "67745cfd31d0e6fb2b7e58bdfa77b7af2f3025dd",
+      "expected_bytes": 750636,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/striker-v2-light.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v18/helluva/review/striker-v2-light.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 750636,
+      "content_api_sha": "67745cfd31d0e6fb2b7e58bdfa77b7af2f3025dd",
+      "recomputed_git_blob_sha": "67745cfd31d0e6fb2b7e58bdfa77b7af2f3025dd",
+      "sha256": "5ef65d6424eccacc901b16e2b4290e6db2a83dea39c5ca0d36800d3b502f7d84",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "b6f50079fe2b9be02165c3cfcad049d74aaf6061",
+      "expected_bytes": 2227744,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v19/environment/masters/husk-bar-pilot-room.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/masters/husk-bar-pilot-room.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 2227744,
+      "content_api_sha": "b6f50079fe2b9be02165c3cfcad049d74aaf6061",
+      "recomputed_git_blob_sha": "b6f50079fe2b9be02165c3cfcad049d74aaf6061",
+      "sha256": "0e3fb81e6439e243daa8d4d2dc0f977051b67c0f95d29073478d77df4a01f897",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "7fea0cce5ec880b2a86c3c5137d8511cef7aaa0e",
+      "expected_bytes": 1291398,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v19/environment/masters/husk-blackjack-sign-pilot.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/masters/husk-blackjack-sign-pilot.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 1291398,
+      "content_api_sha": "7fea0cce5ec880b2a86c3c5137d8511cef7aaa0e",
+      "recomputed_git_blob_sha": "7fea0cce5ec880b2a86c3c5137d8511cef7aaa0e",
+      "sha256": "55f8f24cc1a814e74dbde2b324b4ef300fb40c3591b3971952f9c91c09202269",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "7af4b3556d54d80db6c04f1ae040e815f9a538ba",
+      "expected_bytes": 312305,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-10-wm.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-10-wm.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 312305,
+      "content_api_sha": "7af4b3556d54d80db6c04f1ae040e815f9a538ba",
+      "recomputed_git_blob_sha": "7af4b3556d54d80db6c04f1ae040e815f9a538ba",
+      "sha256": "7831eb15e754963bcfa3b9abd10b79b6f721fc22e09d365f577e615aab93df3c",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "be31cee6764a57e4ef7538dc1d1d4080562fd01e",
+      "expected_bytes": 642317,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-14-wm.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-14-wm.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 642317,
+      "content_api_sha": "be31cee6764a57e4ef7538dc1d1d4080562fd01e",
+      "recomputed_git_blob_sha": "be31cee6764a57e4ef7538dc1d1d4080562fd01e",
+      "sha256": "be609a0a1ea7de2446ed5bae67e81cb3eeaa6f2c8b83bf7fb87394b10269a702",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "e48c0d777c1ef19992a99ae639b39a2a4e9a513c",
+      "expected_bytes": 455638,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-19-wm.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-19-wm.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 455638,
+      "content_api_sha": "e48c0d777c1ef19992a99ae639b39a2a4e9a513c",
+      "recomputed_git_blob_sha": "e48c0d777c1ef19992a99ae639b39a2a4e9a513c",
+      "sha256": "7a9adf2bb2326b29b4bf02ae85c77df8c86883597325037a36c96a1f4946db77",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "f1b7c7be71d7c80bd9c22c5fb257a19b484d4006",
+      "expected_bytes": 337828,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-26-wm.jpg"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v19/environment/references/nicholas-cole-jordan-hi-26-wm.jpg",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 337828,
+      "content_api_sha": "f1b7c7be71d7c80bd9c22c5fb257a19b484d4006",
+      "recomputed_git_blob_sha": "f1b7c7be71d7c80bd9c22c5fb257a19b484d4006",
+      "sha256": "a1f3625170a3d4cfd374c3a9c5dfe7ed180e224161687952d5546d9d2d2fb1cf",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "7c51c7e4fdd8deeec6b7b9b09b52de53cc088dce",
+      "expected_bytes": 556438,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/masters/angeldust-pilot-2019-v1.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/masters/angeldust-pilot-2019-v1.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 556438,
+      "content_api_sha": "7c51c7e4fdd8deeec6b7b9b09b52de53cc088dce",
+      "recomputed_git_blob_sha": "7c51c7e4fdd8deeec6b7b9b09b52de53cc088dce",
+      "sha256": "3d819fbab9d233c343bcf837d429a611343e5b52fafdb417c82f39a03b8b6a94",
+      "byte_identity_verified": true
+    },
+    {
+      "sha": "331ba3a14b783a2a952f1c247e450e5875a5c719",
+      "expected_bytes": 562428,
+      "archive_paths": [
+        "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/masters/angeldust-pilot-2019-v2.png"
+      ],
+      "fetch_path": "docs/audit/2027-01-01/recovered/v21/production/v19/pilot/masters/angeldust-pilot-2019-v2.png",
+      "commit": "7cdc2af276e9a8b81c8e18cbf04bb9c84dfe31ac",
+      "read_succeeded": true,
+      "received_bytes": 562428,
+      "content_api_sha": "331ba3a14b783a2a952f1c247e450e5875a5c719",
+      "recomputed_git_blob_sha": "331ba3a14b783a2a952f1c247e450e5875a5c719",
+      "sha256": "1737155617694bba335156c355c439973502bcd1de985e37b8f8441302690f3f",
+      "byte_identity_verified": true
+    }
+  ],
+  "recovery_source_tree_checks": [
+    {
+      "source_branch": "recovery/infernal-v10-static-20261126",
+      "source_ref": "9aa49d946dd68533078461a00d7e36d9057e8ac3",
+      "source_path": "docs/standalone/production-v10/github-immutable-blobs.json",
+      "sha": "56c71a3f4dd78f5eb51089b4489f3176f5e9d2ee",
+      "bytes": 27101,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v10-static-20261126/docs/standalone/production-v10/github-immutable-blobs.json"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v10-static-20261126",
+      "source_ref": "9aa49d946dd68533078461a00d7e36d9057e8ac3",
+      "source_path": "docs/standalone/production-v10/recovery-catalogue-plan-bible.json",
+      "sha": "910597ad78a785ea5bfa3857710236cb6e98525e",
+      "bytes": 7104,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v10-static-20261126/docs/standalone/production-v10/recovery-catalogue-plan-bible.json"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v10-static-20261126",
+      "source_ref": "9aa49d946dd68533078461a00d7e36d9057e8ac3",
+      "source_path": "docs/standalone/production-v10/recovery-state.json",
+      "sha": "b95bfc8970dbaa65ec6474b3cbd22f4f4b217a66",
+      "bytes": 25727,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v10-static-20261126/docs/standalone/production-v10/recovery-state.json"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v10-static-20261126",
+      "source_ref": "9aa49d946dd68533078461a00d7e36d9057e8ac3",
+      "source_path": "docs/standalone/production-v10/recovery/characters-prompts-recovered.json",
+      "sha": "992147618251d5fb9312b13bf4c5355474c8580c",
+      "bytes": 10965,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v10-static-20261126/docs/standalone/production-v10/recovery/characters-prompts-recovered.json"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/README.md",
+      "sha": "60d2742bc3d4932077f47ec96baa30f13fed12e0",
+      "bytes": 7372,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/README.md"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/asset-recovery.json",
+      "sha": "b2c0cc38c9e971a86b10e630e3a7afbcc353e428",
+      "bytes": 15789,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/asset-recovery.json"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/recovery-checkpoint.json",
+      "sha": "4b9de447f853a70bd028ae061cb684ba215e6bd2",
+      "bytes": 24361,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/recovery-checkpoint.json"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/recovery-crypto.js.txt",
+      "sha": "64d2266b9416f95385b9705b332e676ffdd2aba0",
+      "bytes": 4346,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/recovery-crypto.js.txt"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/register-bible-handoff.md",
+      "sha": "363102026c1d106ef6450d2cb887f51453b5280a",
+      "bytes": 19345,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/register-bible-handoff.md"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/source-index.json",
+      "sha": "1c31d854c9e6b57114286fb9dc433082f558c2f8",
+      "bytes": 5668,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/source-index.json"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/source/eslint.config.js.txt",
+      "sha": "a48e10b0387bc312b9381521067386b5b0bf96ea",
+      "bytes": 1453,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/source/eslint.config.js.txt"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/source/src/components/PentagramLiveFight.tsx.txt",
+      "sha": "6f611d87d2e0e1ecbd599663205f422b39936f87",
+      "bytes": 63244,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/source/src/components/PentagramLiveFight.tsx.txt"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/source/src/lib/infernal-appearances.ts.txt",
+      "sha": "eafa1774da59fcdf49dfe50b8d6f1e50b2c3e9b5",
+      "bytes": 14748,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/source/src/lib/infernal-appearances.ts.txt"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/source/src/standalone/ReserveGallery.tsx.txt",
+      "sha": "9db8488b7cd246f41796e6ddd4a2fa11f2b9bba4",
+      "bytes": 10172,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/source/src/standalone/ReserveGallery.tsx.txt"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v14-20261126",
+      "source_ref": "dcbcf8025d4bb549ad818f95f309d33b3cbc3387",
+      "source_path": "docs/standalone/production-v14-recovery/validation-and-resume.md",
+      "sha": "9c8f876fb593dcd9c62296603ff59c3b89ce797d",
+      "bytes": 8284,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v14-20261126/docs/standalone/production-v14-recovery/validation-and-resume.md"
+      ],
+      "verified": true
+    },
+    {
+      "source_branch": "recovery/infernal-v10-static-20261126",
+      "source_ref": "9aa49d946dd68533078461a00d7e36d9057e8ac3",
+      "source_path": "docs/standalone/production-v10/README.md",
+      "sha": "e374b8c5d1138f4866ac3db9687c20c18e6e25f7",
+      "bytes": 6488,
+      "target_paths": [
+        "docs/audit/2027-01-01/recovered/branches/recovery__infernal-v10-static-20261126/docs/standalone/production-v10/README.md"
+      ],
+      "verified": true
+    }
+  ]
+}

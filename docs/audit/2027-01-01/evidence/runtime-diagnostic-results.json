@@ -1,0 +1,51 @@
+{
+  "commit": "a933259a12cb393577edb5b16e6e31540c706848",
+  "method": "Native Node TypeScript execution through extension/type-only import compatibility hook; no runtime expressions edited",
+  "combatAttacks": [
+    {
+      "posture": "idle",
+      "initialPosture": "idle",
+      "hpAfter": 89,
+      "damage": 11,
+      "finalPosture": "hit"
+    },
+    {
+      "posture": "jump",
+      "initialPosture": "jump",
+      "hpAfter": 89,
+      "damage": 11,
+      "finalPosture": "hit"
+    },
+    {
+      "posture": "crouch",
+      "initialPosture": "crouch",
+      "hpAfter": 89,
+      "damage": 11,
+      "finalPosture": "hit"
+    },
+    {
+      "posture": "guard",
+      "initialPosture": "guard",
+      "hpAfter": 97,
+      "damage": 3,
+      "finalPosture": "guard"
+    }
+  ],
+  "roomRepeat": {
+    "firstMission": "room:101:messy",
+    "firstResult": {
+      "ok": true,
+      "message": "Room 101 inspected and cleaned; one cleaning supply consumed."
+    },
+    "secondMission": "room:101:messy",
+    "secondResult": {
+      "ok": false,
+      "message": "This active hotel objective was already rewarded."
+    },
+    "roomStatus": "messy",
+    "remainingCleaningSupplies": 4,
+    "markers": [
+      "hotel-shift:complete:room:101:messy"
+    ]
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "batchId": "continuation-20261214",
+  "baseCommit": "77fc3a5925511e3bfafe19cf61b7157ad94bce7c",
+  "scope": "Personnages entiers statiques manquants de Hazbin Hotel et Helluva Boss ; une sortie retenue par identité.",
+  "generationCalls": 9,
+  "acceptedDrawings": 6,
+  "rejectedCandidates": 3,
+  "masters": 6,
+  "losslessWebpExports": 6,
+  "pipeline": "Génération et corrections par image_gen builtin uniquement ; aucune retouche hors générateur ; export WebP lossless exact RGBA.",
+  "referenceReview": "Les 6 cutouts historiques et 10 planches d’aperçu publiques de 4 vidéos officielles ont été ouverts et inspectés. Métadonnées officielles : Prime Video pour GIp3E_O_1DA ; Vivziepop pour les 3 épisodes Helluva.",
+  "fidelityOneToOneCertified": false,
+  "inGameChecked": false,
+  "assets": [
+    {
+      "id": "hz_kitty-s1-fullbody",
+      "sourceIdentityId": "hz_kitty",
+      "productionIdentityId": "hz_kitty",
+      "name": "Kitty — Robo Fizz des Vees, S1",
+      "kind": "character_base",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Hazbin Hotel S1E2 · extrait officiel Prime Video",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=GIp3E_O_1DA",
+          "kind": "official_episode_public_storyboard",
+          "title": "Hazbin Hotel S1E2 · extrait officiel Prime Video",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/hazbin/portraits/hz_kitty.png",
+          "kind": "historical_project_portrait",
+          "title": "hz_kitty — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hz_kitty-s1-fullbody.png",
+      "export": "public/assets/production/continuation-20261214/characters/hz_kitty-s1-fullbody.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-6e026aea-26e4-4556-b055-d6ff8c0305d9.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        205,
+        31,
+        832,
+        1507
+      ],
+      "marginsPixels": [
+        205,
+        31,
+        192,
+        29
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "1d3499d239b4bc5e1176fa6ed64e0c7d47c78007ee6703f50f672cf3c60e314e",
+      "exportSha256": "b3a391a61bb3abcacf09dc0b864173baec3f5b8afb5ad45de879a65481eba913",
+      "masterBytes": 1321468,
+      "exportBytes": 872134,
+      "fidelityNotes": [
+        "Le cutout historique entier fournit la silhouette, les motifs asymétriques et les pieds ; sa provenance de production officielle n’est pas certifiée.",
+        "L’extrait officiel S1E2 a été vérifié et ses planches publiques consultées ; les cellules utilisées corroborent le contexte de Valentino, mais ne résolvent pas le corps entier de Kitty. Ne pas traiter cette référence comme une preuve du modèle complet.",
+        "Une réinterprétation statique haute définition du cutout, pas un modèle de production tracé ; petits détails des dents, doigts, revers et motifs du bonnet adaptés.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-initial.json"
+      ]
+    },
+    {
+      "id": "hz_ethan-s1-fullbody",
+      "sourceIdentityId": "hz_ethan",
+      "productionIdentityId": "hz_ethan",
+      "name": "Ethan — assistant de Vox, S1",
+      "kind": "character_base",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Hazbin Hotel S1E2 · assistant auprès de Vox, 235–240 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=GIp3E_O_1DA&t=235s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Hazbin Hotel S1E2 · assistant auprès de Vox, 235–240 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/hazbin/portraits/hz_ethan.png",
+          "kind": "historical_project_portrait",
+          "title": "hz_ethan — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hz_ethan-s1-fullbody-right-v2.png",
+      "export": "public/assets/production/continuation-20261214/characters/hz_ethan-s1-fullbody-right-v2.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-c17731d1-b6f1-49eb-9e17-cc232970e5be.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        198,
+        27,
+        730,
+        1498
+      ],
+      "marginsPixels": [
+        198,
+        27,
+        294,
+        38
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "23631e6121ea81f4f956b63ae4ed0588d49bb1ffc2684f655285913f553c82aa",
+      "exportSha256": "6f2076c0cbcd7a8ebe77aec3fb8eba7277cf87c80d4dcae8278df1535e735f91",
+      "masterBytes": 1162883,
+      "exportBytes": 748312,
+      "fidelityNotes": [
+        "Les cellules officielles à 235 et 240 s corroborent la tête, le torse, le presse-papiers et le rôle visuel ; les jambes et chaussures entières ne sont pas prouvées par ces cadrages.",
+        "Pantalon prolongé et chaussures simples reconstruits dans le prolongement du cutout historique ; accessoire de cheveux et détail du bord de la queue repris de cette référence secondaire.",
+        "La première sortie regardait à gauche ; une seconde génération a corrigé l’orientation vers la droite en conservant l’identité et le costume.",
+        "La tenue provient ici de S1E2. La fiche de roster historique porte saison 2 ; ce dessin ne requalifie pas automatiquement tout le contenu de cette fiche.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-initial.json",
+        "production/continuation-20261214/characters/prompts-corrections.json"
+      ]
+    },
+    {
+      "id": "hz_velvette_assistant-s1-fullbody",
+      "sourceIdentityId": "hz_velvette_assistant",
+      "productionIdentityId": "hz_velvette_assistant",
+      "name": "Assistant de Velvette — atelier, S1",
+      "kind": "character_base",
+      "franchise": "Hazbin Hotel",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Hazbin Hotel S1E2 · silhouette à la porte de l’atelier, 285 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=GIp3E_O_1DA&t=285s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Hazbin Hotel S1E2 · silhouette à la porte de l’atelier, 285 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/hazbin/portraits/hz_velvette_assistant.png",
+          "kind": "historical_project_portrait",
+          "title": "hz_velvette_assistant — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hz_velvette_assistant-s1-fullbody-right-v2.png",
+      "export": "public/assets/production/continuation-20261214/characters/hz_velvette_assistant-s1-fullbody-right-v2.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-f3493cc3-c413-4c09-a86c-29d79d0ddaea.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds16": [
+        146,
+        83,
+        1012,
+        1287
+      ],
+      "marginsPixels": [
+        146,
+        83,
+        187,
+        25
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "d9ed793a27f1b63720648371f948552daf60122aea752ab805e477660aa5fbfb",
+      "exportSha256": "73ed42d6605454636a87cb06cc12bf3386cfb6c3efc6288ec62d5d60ce870a9f",
+      "masterBytes": 632779,
+      "exportBytes": 362854,
+      "fidelityNotes": [
+        "La silhouette grise au haut rose est visible dans le plan officiel à 285 s ; le visage, les doigts, le téléphone, les pieds et la queue sont principalement repris du cutout historique non certifié.",
+        "Coiffure asymétrique, haut rose, pantalon violet, bottines et queue ont été redessinés en conservant les formes de la référence. Aucun nouveau nom personnel ou pouvoir n’est attribué.",
+        "La première sortie regardait à gauche ; correction au générateur pour orienter le museau et le téléphone à droite, avec la queue à gauche.",
+        "Incarnation datée S1E2 ; la fiche de roster historique porte saison 2 et reste une donnée distincte.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-second.json",
+        "production/continuation-20261214/characters/prompts-corrections.json"
+      ]
+    },
+    {
+      "id": "hb_vikki-queen-bee-s1-fullbody",
+      "sourceIdentityId": "hb_vikki",
+      "productionIdentityId": "hb_vikki",
+      "name": "Vikki — soirée Queen Bee, S1",
+      "kind": "character_base",
+      "franchise": "Helluva Boss",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Helluva Boss S1E8 Queen Bee · 60–120 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=D-2799Y07Zc&t=90s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Helluva Boss S1E8 Queen Bee · 60–120 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/helluva/portraits/hb_vikki.png",
+          "kind": "historical_project_portrait",
+          "title": "hb_vikki — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hb_vikki-queen-bee-s1-fullbody.png",
+      "export": "public/assets/production/continuation-20261214/characters/hb_vikki-queen-bee-s1-fullbody.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-f0892f86-0a2b-470e-a11d-5bb2465eb839.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        210,
+        30,
+        813,
+        1497
+      ],
+      "marginsPixels": [
+        210,
+        30,
+        211,
+        39
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "ef3a4f95fa5bc1a2fbe6ed6b690310b87cb7c889cff53573ad4eeb9c9cb93af9",
+      "exportSha256": "2d8bb06faa72ce97746a0c0cf0a1f58fe0deb4f23eb25bf8b159aefccdf4cd4f",
+      "masterBytes": 1312729,
+      "exportBytes": 850904,
+      "fidelityNotes": [
+        "Visage, coiffure, blouse à manches bouffantes et jupe corroborés par les aperçus officiels de Queen Bee ; pieds et chaussures reconstruits depuis le cutout historique.",
+        "Le contour de la coiffure et les détails du collier, des doigts, du bas de jupe et des chaussures sont adaptés ; le modèle officiel complet n’a pas été retrouvé.",
+        "Le portrait narratif V13 existant reste conservé. Cette livraison ajoute un dessin entier distinct ; aucune animation de danse ni nouvelle identité.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-second.json"
+      ]
+    },
+    {
+      "id": "hb_better_than_blitzo_guy-apology-s2-fullbody",
+      "sourceIdentityId": "hb_better_than_blitzo_guy",
+      "productionIdentityId": "hb_better_than_blitzo_guy",
+      "name": "Better Than Blitzo Guy — Apology Tour, S2",
+      "kind": "character_base",
+      "franchise": "Helluva Boss",
+      "continuity": "season_2",
+      "spoilerScope": "season_2",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "front",
+      "batchId": "continuation-20261214",
+      "reference": "Helluva Boss S2E9 Apology Tour · 970–980 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=tLD-OUkYtk4&t=970s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Helluva Boss S2E9 Apology Tour · 970–980 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/helluva/portraits/hb_better_than_blitzo_guy.png",
+          "kind": "historical_project_portrait",
+          "title": "hb_better_than_blitzo_guy — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hb_better_than_blitzo_guy-apology-s2-fullbody.png",
+      "export": "public/assets/production/continuation-20261214/characters/hb_better_than_blitzo_guy-apology-s2-fullbody.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-1dd0d68c-9d1d-4f7b-98e6-0c5ef2e06588.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds16": [
+        219,
+        30,
+        993,
+        1279
+      ],
+      "marginsPixels": [
+        219,
+        30,
+        206,
+        33
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "7ba5a20fe72d15fa8a73c4c255637951c07624f12593450ccda7c71c0592888f",
+      "exportSha256": "16ce1b347c5211ee3998e7fe7bc5c34c42e84d683ba6d521cd833b364af398a3",
+      "masterBytes": 918507,
+      "exportBytes": 583722,
+      "fidelityNotes": [
+        "Tête, cheveux, cornes, carrure, ailes et débardeur corroborés par les cellules officielles à 970 et 980 s. Jambes, sandales et extrémité de queue complétées d’après le cutout historique.",
+        "Le texte BETTER / THAN / BLITZØ remplace les trois griffures rouges du cutout historique pour suivre le débardeur montré dans l’épisode ; disposition exacte et typographie sont adaptées depuis des images 320×180.",
+        "Le portrait V11 reste conservé. Une seule pose frontale statique, sans nouveau kit, danse ou cycle animé ; les proportions et détails fins ne sont pas certifiés 1:1.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-second.json"
+      ]
+    },
+    {
+      "id": "hb_tour_guide_guy-cherub-s1-fullbody",
+      "sourceIdentityId": "hb_tour_guide_guy",
+      "productionIdentityId": "hb_tour_guide_guy",
+      "name": "Guide touristique — C.H.E.R.U.B., S1",
+      "kind": "character_base",
+      "franchise": "Helluva Boss",
+      "continuity": "season_1",
+      "spoilerScope": "season_1",
+      "frameCoverage": "full_body",
+      "runtimeStatus": "reserve",
+      "pose": "ready",
+      "facing": "right",
+      "batchId": "continuation-20261214",
+      "reference": "Helluva Boss S1E4 C.H.E.R.U.B. · 250–270 s",
+      "references": [
+        {
+          "url": "https://www.youtube.com/watch?v=1ZFseYPmkAk&t=250s",
+          "kind": "official_episode_public_storyboard",
+          "title": "Helluva Boss S1E4 C.H.E.R.U.B. · 250–270 s",
+          "method": "Page publique officielle et planches d’aperçu consultées ; pas de lecture vidéo intégrale."
+        },
+        {
+          "url": "https://github.com/darknigthmare/hellbound-hotel-manager/blob/77fc3a5925511e3bfafe19cf61b7157ad94bce7c/public/assets/sprites/helluva/portraits/hb_tour_guide_guy.png",
+          "kind": "historical_project_portrait",
+          "title": "hb_tour_guide_guy — cutout historique de petite taille",
+          "officialProvenanceCertified": false
+        }
+      ],
+      "master": "production/continuation-20261214/characters/masters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.png",
+      "export": "public/assets/production/continuation-20261214/characters/hb_tour_guide_guy-cherub-s1-fullbody-cap-v2.webp",
+      "nativeGeneratedPath": "/workspace/scratch/9f9df52fc08f/generated_images/exec-32cd09a7-8423-4975-b5b4-226577d3ae5e.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alphaBounds16": [
+        244,
+        65,
+        843,
+        1448
+      ],
+      "marginsPixels": [
+        244,
+        65,
+        181,
+        88
+      ],
+      "visibleBorderClipped": false,
+      "pixelExactExport": true,
+      "masterSha256": "2a8a87d30e97a973d4d5a101a6d17f0e46d7f4b0fdb25c860611bbab5b2ae6a3",
+      "exportSha256": "696c3b112e20c12baa81ccdedfc3c7a0e40da54e352e6f713e34adb550c8d2cb",
+      "masterBytes": 1257716,
+      "exportBytes": 804608,
+      "fidelityNotes": [
+        "Visage, cheveux orange, casquette verte, chemise et geste de guide corroborés par les plans officiels à 250 et 270 s. Le bus masque le bas : jambes, short et chaussures se fondent sur le cutout historique.",
+        "La première sortie omettait la visière saillante de la casquette ; une correction ciblée au générateur l’a rétablie. Aucun autre accessoire ni pouvoir ajouté.",
+        "Le geste de la main est adapté à une pose isolée de jeu ; la position exacte des doigts, de la visière et les détails des chaussures ne sont pas certifiés 1:1.",
+        "Un seul dessin statique individuel ; aucune animation, aucun nouveau kit ou pouvoir.",
+        "Les marges sont entières et le seuil alpha 16 ne touche aucun bord ; certaines marges restent plus serrées que les 7–8% demandés.",
+        "Le PNG natif est conservé sans retouche ; export WebP sans perte vérifié identique en RGBA.",
+        "Fidélité artistique 1:1 non certifiée ; contrôle d’affichage dans le jeu à réaliser par le coordinateur."
+      ],
+      "fidelityOneToOneCertified": false,
+      "inGameChecked": false,
+      "animationCycles": 0,
+      "addsStandaloneBase": true,
+      "newIdentity": false,
+      "fullBodyBaseStillMissing": false,
+      "generationMethod": "image_gen_builtin",
+      "reviewStatus": "reference_redraw_accepted_with_documented_reconstruction",
+      "prompts": [
+        "production/continuation-20261214/characters/prompts-second.json",
+        "production/continuation-20261214/characters/prompt-tour-guide-correction.json"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "file": "production/continuation-20261214/characters/candidates/hz_ethan-s1-fullbody-left-v1.png",
+      "reason": "Orientation gauche, remplacée par version droite."
+    },
+    {
+      "file": "production/continuation-20261214/characters/candidates/hz_velvette_assistant-s1-fullbody-left-v1.png",
+      "reason": "Orientation gauche, remplacée par version droite."
+    },
+    {
+      "file": "production/continuation-20261214/characters/candidates/hb_tour_guide_guy-cherub-s1-fullbody-cap-v1.png",
+      "reason": "Visière de casquette manquante, remplacée par correction."
+    }
+  ],
+  "technicalQA": "production/continuation-20261214/characters/image-qa.json",
+  "integrationNote": "Le catalogue, l’extension-plan, la bible et le code n’ont pas été modifiés par cet agent. Les exports publics existent aux chemins retournés."
+}

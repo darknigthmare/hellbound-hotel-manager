@@ -1,0 +1,79 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 qa
+> npm run typecheck && npm run lint && npm run test && npm run build && npm run build:standalone && npm run check:standalone
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> hellbound-hotel-manager@0.1.0 lint
+> eslint . --max-warnings=0
+
+
+/workspace/scratch/e97059896283/hellbound-hotel-manager/docs/standalone/production-v20/check-browser.cjs
+    6:12   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+    6:12   error  'require' is not defined                 no-undef
+    7:14   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+    7:14   error  'require' is not defined                 no-undef
+    8:14   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+    8:14   error  'require' is not defined                 no-undef
+    9:16   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+    9:16   error  'require' is not defined                 no-undef
+   10:24   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+   10:24   error  'require' is not defined                 no-undef
+   11:26   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+   11:26   error  'require' is not defined                 no-undef
+   12:27   error  '__dirname' is not defined               no-undef
+   14:26   error  '__dirname' is not defined               no-undef
+   21:5    error  'process' is not defined                 no-undef
+   35:33   error  '__dirname' is not defined               no-undef
+   37:3    error  'console' is not defined                 no-undef
+   38:3    error  'process' is not defined                 no-undef
+   40:30   error  '__dirname' is not defined               no-undef
+   45:22   error  'process' is not defined                 no-undef
+   46:39   error  'process' is not defined                 no-undef
+   65:45   error  'process' is not defined                 no-undef
+   66:7    error  'process' is not defined                 no-undef
+   67:43   error  'process' is not defined                 no-undef
+   68:33   error  'process' is not defined                 no-undef
+   69:28   error  'process' is not defined                 no-undef
+   70:51   error  'process' is not defined                 no-undef
+   70:97   error  'process' is not defined                 no-undef
+   72:57   error  '__dirname' is not defined               no-undef
+  132:34   error  '__dirname' is not defined               no-undef
+  151:18   error  'document' is not defined                no-undef
+  152:24   error  'innerWidth' is not defined              no-undef
+  152:46   error  'document' is not defined                no-undef
+  160:58   error  'getComputedStyle' is not defined        no-undef
+  163:50   error  'innerWidth' is not defined              no-undef
+  163:70   error  'innerHeight' is not defined             no-undef
+  181:45   error  'URL' is not defined                     no-undef
+  190:21   error  'process' is not defined                 no-undef
+  190:62   error  'process' is not defined                 no-undef
+  192:28   error  'require' is not defined                 no-undef
+  193:26   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  193:26   error  'require' is not defined                 no-undef
+  194:42   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  194:42   error  'require' is not defined                 no-undef
+  196:11   error  'process' is not defined                 no-undef
+  196:60   error  'process' is not defined                 no-undef
+  223:56   error  'document' is not defined                no-undef
+  224:54   error  'document' is not defined                no-undef
+  225:74   error  'innerHeight' is not defined             no-undef
+  225:131  error  'innerWidth' is not defined              no-undef
+  248:41   error  'document' is not defined                no-undef
+  303:43   error  'document' is not defined                no-undef
+  323:54   error  'document' is not defined                no-undef
+  324:21   error  'document' is not defined                no-undef
+  325:74   error  'innerHeight' is not defined             no-undef
+  332:25   error  'getComputedStyle' is not defined        no-undef
+  371:13   error  'console' is not defined                 no-undef
+  375:13   error  'console' is not defined                 no-undef
+  375:42   error  'process' is not defined                 no-undef
+
+✖ 59 problems (59 errors, 0 warnings)
+

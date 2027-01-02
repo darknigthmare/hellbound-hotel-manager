@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "batchId": "static-v18-helluva-2026-11-27",
+  "reviewedAtUtc": "2026-11-27T08:25:14Z",
+  "baselineCommit": "2e85507976a3448e0e881f6eaa7678f7015705f7",
+  "status": "initial_and_targeted_expansion_complete",
+  "scope": "Missing Helluva identities first, then distinct static costumes with newly inspected primary references. No global catalogue/register/runtime modifications by this worker.",
+  "historicalExclusionCheck": {
+    "register": "docs/standalone/production-v17/delivery-register.json",
+    "field": "remaining.noRetryTargetIdsV16",
+    "excludedTargetCount": 30,
+    "alsoRead": [
+      "docs/standalone/extension-plan.json",
+      "docs/standalone/production-v16/delivery-register.json"
+    ],
+    "additionalHistoricalRefusalsPreserved": [
+      "VAR-010 redeemed Sir Pentious",
+      "VAR-013 Lute prosthetic incarnation",
+      "VAR-014 Carmilla crouching loose-hair candidate",
+      "Rosie workshop guard",
+      "Glamstrike attack",
+      "Alastor attack",
+      "Niffty/Sir Pentious workshop guard requests",
+      "Stella ready"
+    ],
+    "noHistoricalGeneratorRefusalRetried": true,
+    "noRenamedSubstituteForRefusedTarget": true,
+    "helluvaNewGeneratorRefusals": 0
+  },
+  "initialMissingIdentityCandidates": [
+    {
+      "id": "hb_skips",
+      "decision": "deferred_no_qualified_new_primary_body",
+      "generated": false,
+      "missingWholeBaseStillOpen": true,
+      "reason": "Historical portrait/incarnation mismatch remains unresolved. Unhappy Campers dealer previews show an upper body with different hair/outfit from the old project cutout; a newly inspectable primary complete model was not found.",
+      "newPrimaryImageInspected": false,
+      "sourceAccessLimit": "Secondary Fandom index access returned 402; old blocked source was not retried or proxied."
+    },
+    {
+      "id": "hb_better_than_blitzo_guy",
+      "decision": "deferred_no_qualified_new_primary_body",
+      "generated": false,
+      "missingWholeBaseStillOpen": true,
+      "existingPartial": "hb_better_than_blitzo_guy-portrait-s2",
+      "reason": "Existing Apology Tour views establish face, hair, horns, broad torso and wings but not a clear complete lower outfit and footwear. No new complete primary model found.",
+      "priorPrimary": "https://www.youtube.com/watch?v=tLD-OUkYtk4&t=970s",
+      "newPrimaryImageInspected": false
+    },
+    {
+      "id": "hb_moxxies_mother",
+      "decision": "deferred_no_qualified_new_primary_body",
+      "generated": false,
+      "missingWholeBaseStillOpen": true,
+      "existingPartial": "hb_moxxies_mother-portrait-s2",
+      "reason": "Existing official pin is waist-up. A secondary lead for a Moxxie-and-mother sticker did not produce a qualified primary complete body; hips, legs and feet remain unsupported.",
+      "newPrimaryImageInspected": false,
+      "sourceAccessLimit": "Restricted secondary gallery was not bypassed."
+    },
+    {
+      "id": "hb_vikki",
+      "decision": "deferred_no_qualified_new_primary_body",
+      "generated": false,
+      "missingWholeBaseStillOpen": true,
+      "existingPartial": "hb_vikki-queen-bee-s1-portrait",
+      "reason": "Known Queen Bee/Chaz funeral previews are cropped, occluded or too small at the feet. The funeral incarnation is not silently combined with the season-one outfit.",
+      "newPrimaryImageInspected": false
+    }
+  ],
+  "selectedCostumes": [
+    {
+      "id": "hb_striker-poncho-western-energy-s2",
+      "variantId": "VAR-V18-hb_striker-poncho-western-energy-s2",
+      "relatedPlanVariantId": "VAR-028",
+      "decision": "selected_static_costume",
+      "newIdentity": false,
+      "newStandaloneBase": false,
+      "reference": "https://sharkrobot.com/products/western-energy-striker-acrylic-keychain",
+      "sourceImage": "production/v18/helluva/references/sharkrobot-western-energy-striker-keychain-native.png",
+      "sourceActuallyInspected": true,
+      "reason": "Whole poncho, hat/horns, lasso, boots and single tail visible. Existing base is beige jacket/black vest. Does not close VAR-028 weapon/action requirements."
+    },
+    {
+      "id": "hb_moxxie-arranged-marriage-exes-and-oohs-s2",
+      "variantId": "VAR-V18-hb_moxxie-arranged-marriage-exes-and-oohs-s2",
+      "decision": "selected_static_costume",
+      "newIdentity": false,
+      "newStandaloneBase": false,
+      "reference": "https://sharkrobot.com/products/exes-and-oohs-tied-up-moxxie-enamel-pin",
+      "sourceImage": "production/v18/helluva/references/sharkrobot-tied-up-moxxie-pin-native.png",
+      "sourceActuallyInspected": true,
+      "reason": "Whole visible white gown, horns and tail established by official pin; hands behind the body and feet under the gown stay hidden. Official episode storyboards corroborate the costume, not invented hidden anatomy."
+    }
+  ],
+  "targetedExpansionNotSelected": [
+    {
+      "id": "VAR-027",
+      "sourceIdentityId": "hb_stolas",
+      "decision": "deferred_incomplete_anatomical_reference",
+      "generated": false,
+      "reference": "https://sharkrobot.com/products/truth-seekers-demon-form-stolas-acrylic-keychain",
+      "sourceImage": "production/v18/helluva/references/sharkrobot-demon-stolas-drop.png",
+      "sourceSha256": "b157560acb403bae3e2bc31abd274cadeb287f34ac8a52736a443d464fe36b32",
+      "sourceActuallyInspected": true,
+      "reason": "Decorative curled bird silhouette, floating feathers and sigils do not resolve the complete lower anatomy/feet. This merchandise composition does not qualify completion of the demon-form base."
+    },
+    {
+      "id": "fizzarolli-look-at-this-standee-review",
+      "sourceIdentityId": "hb_fizzarolli",
+      "decision": "not_a_qualified_new_complete_costume",
+      "generated": false,
+      "reference": "https://sharkrobot.com/products/oops-fizzarolli-look-at-this-standee",
+      "imageUrl": "https://sharkrobot.com/cdn/shop/files/OopsLookAtThisStandee.png?height=1400&v=1757624670",
+      "sourceImage": "production/v18/helluva/references/sharkrobot-oops-look-at-this-standee.png",
+      "sourceSha256": "899e60e17b725eba91641a7a084f75ccb3c18062ba672068d1282f0079b53fac",
+      "sourceDimensions": [
+        1400,
+        1400
+      ],
+      "sourceActuallyInspected": true,
+      "retrieval": "Ordinary public urllib.request.urlopen; HTTP 200, no special headers, credentials or proxy.",
+      "existingAssetsActuallyInspected": [
+        "/workspace/scratch/3ca8c3f75b61/verified-build-v17/dist-combat/assets/sprites/individual/hb_fizzarolli-ready.webp",
+        "/workspace/scratch/3ca8c3f75b61/verified-build-v17/dist-combat/assets/sprites/costumes/hb_fizzarolli-casual-oops.webp"
+      ],
+      "reason": "The OOPS logo/foreground occludes Fizzarolli's lower body. Existing stage and casual outfit families are already present, so this illustration alone does not qualify another distinct whole costume. The upper welding figure is also occluded by the rail."
+    },
+    {
+      "id": "hb_miles",
+      "decision": "deferred_no_new_primary_model",
+      "generated": false,
+      "reason": "Targeted creator/model searches did not find a newly inspectable primary complete model."
+    },
+    {
+      "id": "hb_mister_butler",
+      "decision": "deferred_no_new_primary_model",
+      "generated": false,
+      "reason": "Targeted creator/model searches did not find a newly inspectable primary complete model. Not conflated with refused hb_stolas_family_butler."
+    }
+  ],
+  "additionalEpisodeImagesActuallyInspected": [
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m11.jpg",
+      "sha256": "2cddda19295c6b314ea8ea803c53b73e909b350fa27b08f31e796544ed4de5c3"
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m12.jpg",
+      "sha256": "c6b0aef447f359a6d9640e4bd59a32d206181a51ae05ef2d4e94c620ecbcbb14"
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m13.jpg",
+      "sha256": "278a1cd9bbf5b7243ff882f74c2da81156315e982782304d51b44eaace07fc6e"
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m14.jpg",
+      "sha256": "712313b71f39899425da20dd59b611d2459035908d84fc7a1c1e5ecbd925b283"
+    },
+    {
+      "path": "production/v18/helluva/references/exes-and-oohs-storyboard-m15.jpg",
+      "sha256": "0d67bb7f1780e095eba00fef1f3971aa35d1e150b9c3e90c7bab518e07200254"
+    }
+  ],
+  "generationHandoff": "docs/standalone/production-v18/helluva-handoff.json",
+  "limits": [
+    "No certified 1:1 fidelity claim.",
+    "Two corrected V1 candidates are retained and not counted as new drawings.",
+    "No complete missing identity/base was closed by these two costumes.",
+    "No animation, new combat kit or runtime acceptance asserted."
+  ]
+}

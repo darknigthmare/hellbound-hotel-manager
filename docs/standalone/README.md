@@ -1,5 +1,11 @@
 # Hellbound — Infernal Versus
 
+## Audit de conservation — 1er janvier 2027
+
+Le [bilan actuel](../audit/2027-01-01/README.md) compare les dix branches, les PR, le checkpoint V21 et les livraisons retrouvées. Il conserve les anciennes productions dans une archive séparée et distingue cette conservation de leur intégration jouable.
+
+Le classeur COVERAGE a déjà été généré avec **129 onglets**, dont **55 annexes d’audit**. L’ancien chiffre de 83 onglets était périmé. Attention : les **103 lacunes narratives** calculées depuis `ASSET_COVERAGE.json` sont historiques ; le registre runtime contient **127 images personnelles sur 129**. Seuls `husk:rival` et `sirpentious:intro` restent sur fallback, avec leur statut historique de refus de génération. Voir l’[erratum narratif](../audit/2027-01-01/evidence/document-drift-results.json) avant toute nouvelle production.
+
 ## Jouer depuis l’hôtel ou lancer le jeu de combat seul
 
 Dans le jeu de base, **Infernal Versus** est accessible dès l’écran titre, depuis la navigation de l’hôtel et dans Pentagram Arena. Sur un hébergement commun, l’adresse directe est `/combat.html`. Le paquet autonome ouvre son propre `index.html` à la racine du site. Il utilise la sauvegarde locale `hellbound_infernal_versus_v1`. Les navigateurs isolent cette sauvegarde par origine. L’export et l’import des Options permettent de transférer la progression entre deux hébergements.
@@ -292,4 +298,5 @@ La livraison prolonge la [PR nº 8](https://github.com/darknigthmare/hellbound-h
 - [Épisodes, continuité et sources](FRANCHISE_COVERAGE_EPISODES_2026-12-15.md)
 - [Générateur Excel de couverture](build-franchise-coverage-workbook.py) : `python3 docs/standalone/build-franchise-coverage-workbook.py /chemin/de/sortie`.
 
-Le générateur vise 83 feuilles, dont 74 préservées, et neuf onglets d’audit (811 lignes hors en-têtes). Son exécution complète et sa validation Excel restent à effectuer. Les registres historiques ne certifient ni exhaustivité canonique ni fidélité 1:1.
+Le générateur a produit 129 feuilles le 16 décembre 2026, dont 74 préservées et 55 onglets d’audit (6 247 lignes de données, avec recoupements). Le [run 49808513530](https://github.com/darknigthmare/hellbound-hotel-manager/actions/runs/49808513530) réussit ; le [contrôle du 1er janvier](../audit/2027-01-01/evidence/workbook-inspection.json) vérifie les artifacts et la conservation des parties historiques. Aucun recalcul Excel natif n’est revendiqué. Plusieurs lignes reposent sur des registres historiques : consulter les errata du [bilan actuel](../audit/2027-01-01/README.md), notamment les 103 anciennes lacunes narratives reclassées en 101 images raccordées et deux fallbacks. Ces registres ne certifient ni exhaustivité canonique ni fidélité 1:1.
+

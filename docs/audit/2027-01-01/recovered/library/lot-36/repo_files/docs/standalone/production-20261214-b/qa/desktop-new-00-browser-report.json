@@ -1,0 +1,330 @@
+{
+  "runName": "desktop-new-00",
+  "startedAt": "2026-12-14T10:48:16.643Z",
+  "target": "http://127.0.0.1:5193/combat.html",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "method": "Local Chromium, Vite development server, real Dojo UI, no injected game state. J1 and mannequin equip the same new static illustration. Light/dark refer to the actual Lilith beach and Alastor room stages. Reduced motion and static scenery selected through Options.",
+  "sourceHashes": {
+    "src/standalone/InfernalVersus.tsx": "edaba9a477b46a25237ec302daf040125c228746df54b9ffc1d8244b68ec459d",
+    "src/standalone/infernal-versus.css": "c04ab9498e8a046b2f503a6ad01646c1cf804ea8021e59af4faf98e5a9d34bc6",
+    "src/components/PentagramLiveFight.tsx": "bca3bd973b2fcc6d107e7833b8de2ed3e875b935e3e920c1c09dd755237ddac0",
+    "src/lib/infernal-appearances.ts": "c4ce8cf60372b72d9f486cb70dcf771d233fd2d440e82d7efabd445d79bb5cd6",
+    "src/lib/infernal-reserve.ts": "5deb95cee0328a1787d6fcb435a043b585c78a2b9a14c148a7839107c33e17ab",
+    "src/lib/pentagram-stages.ts": "bd7ab8cf12bf12cbf14339d31816dc1a4a8fa0fd1ccbf4c55481639a1b775f57",
+    "src/lib/infernal-pose-anchors.ts": "98b84fb052f896fb8547a9df979c748049285095c0d5d743d4b12f626fe50596",
+    "src/styles/pentagram-arena.css": "f78b0ac2971fb4d9de01b1a2925d6f0889fb2b47cca3ce6006aa914454df7d7d",
+    "src/styles/infernal-authored-poses.css": "f6dbe4ef390f5ab19790d7fb6cc98cee157fa6cc7950b47e9f3ccf69137c966a",
+    "art/infernal-versus/production/reserve-assets.json": "f67e269277f8aef45602a8005b2fc9527f13197bf6007933485c4978badd9886"
+  },
+  "checks": [
+    {
+      "name": "hz_odette_carmine-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: lilith-heaven-beach-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: lilith-heaven-beach-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 326.1480712890625,
+          "right": 402.6351013183594,
+          "y": 543.4147033691406,
+          "bottom": 833.6214294433594
+        },
+        {
+          "x": 1037.3492736816406,
+          "right": 1113.8363037109375,
+          "y": 543.4147033691406,
+          "bottom": 833.6214294433594
+        }
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: lilith-heaven-beach-s1 faces J1 right / mannequin left",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: J1 wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: Mannequin wardrobe choice visible (all)",
+      "ok": true
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: alastor-room-s1 loads both selected images",
+      "ok": true,
+      "details": [
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+        "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp"
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: alastor-room-s1 contains both visible alpha silhouettes",
+      "ok": true,
+      "details": [
+        {
+          "x": 326.1480712890625,
+          "right": 402.6351013183594,
+          "y": 543.4147033691406,
+          "bottom": 833.6214294433594
+        },
+        {
+          "x": 1037.3492736816406,
+          "right": 1113.8363037109375,
+          "y": 543.4147033691406,
+          "bottom": 833.6214294433594
+        }
+      ]
+    },
+    {
+      "name": "hz_odette_carmine-s1-fullbody: alastor-room-s1 faces J1 right / mannequin left",
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "kind": "wardrobe-selection",
+      "screenshot": "desktop-new-00-hz_odette_carmine-s1-fullbody-wardrobe.png"
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "combat",
+      "screenshot": "desktop-new-00-hz_odette_carmine-s1-fullbody-light.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 357.09375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 877.09375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/lilith-heaven-beach-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 326.1480712890625,
+            "right": 402.6351013183594,
+            "y": 543.4147033691406,
+            "bottom": 833.6214294433594
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1037.3492736816406,
+            "right": 1113.8363037109375,
+            "y": 543.4147033691406,
+            "bottom": 833.6214294433594
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "lilith-heaven-beach-s1",
+      "kind": "full-combat-interface",
+      "screenshot": "desktop-new-00-stage-lilith-heaven-beach-s1-interface.png"
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "alastor-room-s1",
+      "kind": "combat",
+      "screenshot": "desktop-new-00-hz_odette_carmine-s1-fullbody-dark.png",
+      "phase": "running",
+      "stagePresentation": "static",
+      "stageBox": {
+        "x": 95,
+        "y": 357.09375,
+        "width": 1250,
+        "height": 520,
+        "right": 1345,
+        "bottom": 877.09375
+      },
+      "overflowX": "hidden",
+      "background": "url(\"http://127.0.0.1:5193/assets/production/continuation-20261214/stages/alastor-room-s1.webp\")",
+      "fighters": [
+        {
+          "side": "one",
+          "facing": "right",
+          "nativeFacing": "right",
+          "mirrored": false,
+          "action": "idle",
+          "position": "22.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 267.21875,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 473.875,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 215.546875,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 525.546875,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 326.1480712890625,
+            "right": 402.6351013183594,
+            "y": 543.4147033691406,
+            "bottom": 833.6214294433594
+          },
+          "clippedAtStage": false
+        },
+        {
+          "side": "two",
+          "facing": "left",
+          "nativeFacing": "right",
+          "mirrored": true,
+          "action": "idle",
+          "position": "78.00",
+          "src": "/assets/production/continuation-20261214-b/characters/hz_odette_carmine-s1-fullbody.webp",
+          "naturalSize": [
+            1024,
+            1536
+          ],
+          "imageBox": {
+            "x": 966.109375,
+            "y": 530.296875,
+            "width": 206.65625,
+            "height": 309.984375,
+            "right": 1172.765625,
+            "bottom": 840.28125
+          },
+          "fighterBox": {
+            "x": 914.4375,
+            "y": 469.484375,
+            "width": 310,
+            "height": 360,
+            "right": 1224.4375,
+            "bottom": 829.484375
+          },
+          "objectFit": "contain",
+          "objectPosition": "50% 100%",
+          "transform": "matrix(-1, 0, 0, 1, -103.328, 0)",
+          "groundAnchor": null,
+          "visibleAlphaBounds16": {
+            "x": 1037.3492736816406,
+            "right": 1113.8363037109375,
+            "y": 543.4147033691406,
+            "bottom": 833.6214294433594
+          },
+          "clippedAtStage": false
+        }
+      ]
+    },
+    {
+      "assetId": "hz_odette_carmine-s1-fullbody",
+      "stageId": "alastor-room-s1",
+      "kind": "full-combat-interface",
+      "screenshot": "desktop-new-00-stage-alastor-room-s1-interface.png"
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "requestFailures": [],
+  "limitations": [
+    "This is a rendering check, not a 1:1 canon fidelity certification.",
+    "No animation cycles, complete matches, finishers, sound, multiplayer, or physical-device performance are certified. The delivered appearances intentionally keep the same static drawing during actions."
+  ],
+  "browserExecutable": "/tmp/chromium",
+  "browserVersion": "158.0.8127.0",
+  "completedAt": "2026-12-14T10:48:29.488Z",
+  "status": "capture_complete_pending_visual_review"
+}

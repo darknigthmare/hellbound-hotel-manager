@@ -1,0 +1,103 @@
+"""Read-only package validation for the dated annex to the immutable V17 bible."""
+import argparse
+import hashlib
+import json
+import re
+from pathlib import Path
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('baseline', type=Path)
+parser.add_argument('output', type=Path)
+parser.add_argument('build_report', type=Path)
+parser.add_argument('report', type=Path)
+args = parser.parse_args()
+M = '{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'
+R = '{http://schemas.openxmlformats.org/officeDocument/2006/relationships}'
+P = '{http://schemas.openxmlformats.org/package/2006/relationships}'
+mutable = {'xl/styles.xml', 'xl/sharedStrings.xml', 'xl/workbook.xml', 'xl/_rels/workbook.xml.rels', '[Content_Types].xml', 'docProps/app.xml'}
+sha = lambda data: hashlib.sha256(data).hexdigest()
+
+
+def structure(element):
+    if element is None:
+        return None
+    return (element.tag, tuple(sorted(element.attrib.items())), element.text,
+            tuple(structure(child) for child in element))
+
+
+assert sha(args.baseline.read_bytes()) == 'd7e00ef9529d28e8df61ee78a043809418074f4478275c1a60069a5e91295bff'
+build = json.loads(args.build_report.read_text())
+with ZipFile(args.baseline) as before, ZipFile(args.output) as after:
+    assert after.testzip() is None
+    for name in after.namelist():
+        if name.endswith(('.xml', '.rels')):
+            ET.fromstring(after.read(name))
+    frozen = [name for name in before.namelist() if name not in mutable]
+    changed = [name for name in frozen if before.read(name) != after.read(name)]
+    assert not changed, changed
+    sheets = [name for name in frozen if re.fullmatch(r'xl/worksheets/sheet\d+\.xml', name)]
+    relationships = [name for name in frozen if re.fullmatch(r'xl/worksheets/_rels/sheet\d+\.xml\.rels', name)]
+    tables = [name for name in frozen if re.fullmatch(r'xl/tables/table\d+\.xml', name)]
+    assert len(sheets) == 72 and len(tables) == 81
+    old_book, new_book = [ET.fromstring(archive.read('xl/workbook.xml')) for archive in (before, after)]
+    old_sheets, new_sheets = [book.find(M + 'sheets') for book in (old_book, new_book)]
+    assert len(new_sheets) == 74
+    assert [structure(item) for item in old_sheets] == [structure(item) for item in list(new_sheets)[:72]]
+    assert [item.get('name') for item in list(new_sheets)[72:]] == ['Lot 2026-12-14', 'Livraisons 2026-12-14']
+    assert structure(old_book.find(M + 'definedNames')) == structure(new_book.find(M + 'definedNames'))
+    old_strings, new_strings = [ET.fromstring(archive.read('xl/sharedStrings.xml')) for archive in (before, after)]
+    assert [structure(item) for item in old_strings] == [structure(item) for item in list(new_strings)[:len(old_strings)]]
+    old_styles, new_styles = [ET.fromstring(archive.read('xl/styles.xml')) for archive in (before, after)]
+    for group in old_styles:
+        retained = new_styles.find(group.tag)
+        assert retained is not None, group.tag
+        assert [structure(item) for item in group] == [structure(item) for item in list(retained)[:len(group)]], group.tag
+        assert {k: v for k, v in group.attrib.items() if k != 'count'} == {k: v for k, v in retained.attrib.items() if k != 'count'}, group.tag
+    all_tables = [ET.fromstring(after.read(name)) for name in after.namelist() if re.fullmatch(r'xl/tables/table\d+\.xml', name)]
+    assert len(all_tables) == len({item.get('id') for item in all_tables}) == len({item.get('displayName') for item in all_tables}) == 83
+    calculation = new_book.find(M + 'calcPr')
+    assert calculation is not None
+    for key, value in {'calcMode': 'autoNoTable', 'iterate': '1', 'iterateCount': '100', 'iterateDelta': '0.001'}.items():
+        assert calculation.get(key) == value
+    formulas, errors, hyperlinks = [], [], []
+    for number in (73, 74):
+        part = f'xl/worksheets/sheet{number}.xml'
+        sheet = ET.fromstring(after.read(part))
+        for cell in sheet.iter(M + 'c'):
+            if 's' in cell.attrib:
+                assert int(cell.get('s')) < len(new_styles.find(M + 'cellXfs'))
+            value = cell.find(M + 'v')
+            if cell.get('t') == 's':
+                assert value is not None and int(value.text) < len(new_strings)
+            if cell.get('t') == 'e':
+                errors.append({'part': part, 'cell': cell.get('r'), 'error': value.text})
+            formula = cell.find(M + 'f')
+            if formula is not None:
+                assert value is not None and value.text is not None, 'Formula cache missing.'
+                formulas.append({'part': part, 'cell': cell.get('r'), 'formula': formula.text, 'cachedValue': float(value.text)})
+        rels = ET.fromstring(after.read(f'xl/worksheets/_rels/sheet{number}.xml.rels'))
+        rel_map = {link.get('Id'): link for link in rels}
+        for link in sheet.findall(f'{M}hyperlinks/{M}hyperlink'):
+            relation = rel_map[link.get(R + 'id')]
+            assert relation.get('Type').endswith('/hyperlink')
+            assert relation.get('TargetMode') == 'External'
+            assert relation.get('Target').startswith(('https://', '../../../'))
+            hyperlinks.append({'part': part, 'cell': link.get('ref'), 'target': relation.get('Target')})
+    assert not errors
+    assert len(formulas) == 10
+    assert {row['cell']: row['cachedValue'] for row in formulas} == {f'B{row}': value for row, value in enumerate(build['expectedCounts'], 6)}
+    assert len(hyperlinks) == 50
+    report = {
+        'status': 'passed', 'outputSha256': sha(args.output.read_bytes()), 'outputBytes': args.output.stat().st_size,
+        'finalSheets': 74, 'finalTables': 83, 'preservedHistoricalWorksheetParts': 72,
+        'preservedHistoricalWorksheetRelationships': len(relationships), 'preservedHistoricalTables': 81,
+        'allFrozenOriginalPartsPreservedByteForByte': len(frozen), 'changedFrozenParts': changed,
+        'oldSheetOrderAttributesAndDefinedNamesPreserved': True, 'oldSharedStringsAndStylesPreservedAsPrefix': True,
+        'calculationProperties': dict(calculation.attrib), 'newFormulaErrorCells': errors,
+        'newFormulaCaches': formulas, 'fixedHyperlinks': hyperlinks, 'zipAndXml': 'passed',
+        'nativeExcelRecalculation': 'not_run',
+    }
+args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+print(json.dumps({key: report[key] for key in ['status', 'outputSha256', 'finalSheets', 'finalTables', 'allFrozenOriginalPartsPreservedByteForByte']}))

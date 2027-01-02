@@ -1,5 +1,7 @@
 # Annexe 31 — Illustrations narratives non déclarées
 
+> **Erratum du 1er janvier 2027 :** cette table est le résultat historique de `ASSET_COVERAGE.json` (26 affectations illustrées sur 129). Le runtime actuel en raccorde 127 sur 129. Sur les 103 anciennes lignes, 101 sont désormais illustrées ; seules `husk:rival` et `sirpentious:intro` utilisent encore un fallback, avec refus historique de génération consigné en V5. La table est conservée pour traçabilité ; ne pas la relancer comme liste de production actuelle. [Correspondance des 103 lignes](../audit/2027-01-01/evidence/document-drift-results.json) et [audit du jeu](../audit/2027-01-01/runtime-audit-2027-01-01.md).
+
 Registre historique de 43 combattants. Une absence de chemin dédié ne prouve pas une absence de cinématique ou de texte. Vérifier les réutilisations avant production.
 
 | ID | Personnage | Illustration non déclarée |
@@ -107,3 +109,4 @@ Registre historique de 43 combattants. Une absence de chemin dédié ne prouve p
 | hb_glam | Glam | intro |
 | hb_glam | Glam | rival |
 | hb_glam | Glam | ending |
+

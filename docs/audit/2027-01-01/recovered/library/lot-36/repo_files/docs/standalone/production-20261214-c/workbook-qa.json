@@ -1,0 +1,670 @@
+{
+  "date": "2026-12-14",
+  "status": "passed",
+  "mode": "--final",
+  "baselineCommit": "9032825eb795b82df5ae88d95c3fa1aa726f358c",
+  "output": "docs/standalone/production-20261214-c/INFERNAL_VERSUS_BIBLE_2026-12-14_C.xlsx",
+  "outputSha256": "bad89eafb1bcf203c4af8c712cbf2cd9f3d961610ca95038f401c50d501a92b7",
+  "outputBytes": 910375,
+  "baselineSha256": "d64f8a60e231c85bab1413975df3173314455261662b944abf731113d1e9eba0",
+  "baselineSheets": 76,
+  "baselineTables": 85,
+  "addedSheets": [
+    "Vague C 2026-12-14",
+    "Assets vague C",
+    "Sélection vague C",
+    "Manquants vague C"
+  ],
+  "expectedCounts": [
+    10,
+    6,
+    4,
+    2,
+    0,
+    24,
+    10,
+    10,
+    10,
+    0,
+    85,
+    84,
+    52,
+    8,
+    33,
+    1,
+    33,
+    8,
+    22
+  ],
+  "formulaCells": {
+    "B6": 10,
+    "B7": 6,
+    "B8": 4,
+    "B9": 2,
+    "B10": 0,
+    "B11": 24,
+    "B12": 10,
+    "B13": 10,
+    "B14": 10,
+    "B15": 0,
+    "B16": 85,
+    "B17": 84,
+    "B18": 52,
+    "B19": 8,
+    "B20": 33,
+    "B21": 1,
+    "B22": 33,
+    "B23": 8,
+    "B24": 22
+  },
+  "rows": 10,
+  "auditRows": 223,
+  "newTables": 4,
+  "selectionRows": 10,
+  "deliveryReconciliation": "passed_accepted_ids_image_counts_reconstitutions_and_runtime_totals",
+  "cumulativeCounts": {
+    "catalogueIds": 209,
+    "distinctProductionIdentitiesAfterKnownAlias": 208,
+    "activeFighters": 208,
+    "standaloneBases": 124,
+    "catalogueIdsWithoutStandaloneBase": 85,
+    "distinctProductionIdentitiesWithoutStandaloneBase": 84,
+    "reserveGalleryEntries": 174,
+    "activeStages": 62,
+    "additionalStaticWardrobeChoices": 103
+  },
+  "missingCounts": {
+    "catalogueIds": 85,
+    "distinctIdentities": 84,
+    "candidatesInTargetedAudit": 22,
+    "historicalPublicFiles": 33,
+    "v21Drawings": 8
+  },
+  "fixedHyperlinkCount": 326,
+  "recalculation": "Artifact Tool",
+  "inputChangeCheck": "passed_missing_id_reconstitution_browser_flag_identity_count_restore",
+  "additionsExportReimportCheck": "passed_2850_data_cells_and_19_formula_values",
+  "nativeExcelRecalculation": "not_run",
+  "qaState": {
+    "status": "verified_locally",
+    "integratedIds": [
+      "charlie-pilot-shirt-2019-reconstructed-c",
+      "husk-pilot-2019-reconstructed-c",
+      "vaggie-two-wings-battle-s1",
+      "lucifer-horned-demon-s1",
+      "alastor-enlarged-demon-s1e5",
+      "charlie-rainbow-tux-pilot",
+      "charlie-vaggie-bedroom-s1",
+      "heaven-embassy-conference-s1",
+      "blitz-apartment-s2",
+      "stolas-library-s2"
+    ],
+    "inGameCheckedIds": [
+      "charlie-pilot-shirt-2019-reconstructed-c",
+      "husk-pilot-2019-reconstructed-c",
+      "vaggie-two-wings-battle-s1",
+      "lucifer-horned-demon-s1",
+      "alastor-enlarged-demon-s1e5",
+      "charlie-rainbow-tux-pilot",
+      "charlie-vaggie-bedroom-s1",
+      "heaven-embassy-conference-s1",
+      "blitz-apartment-s2",
+      "stolas-library-s2"
+    ],
+    "runtimeSummary": "Vague C : 10 dessins intégrés, 6 apparences statiques dont 2 reconstitutions historiques et 4 stages ; aucune base, identité, animation ou kit supplémentaire. Cumul des lots A/B/C : 36 dessins (9 bases, 16 costumes, 11 stages), 83 fichiers image. Runtime : 208 entrées, 45 kits propres, 163 profils d’exhibition, 62 stages, 103 apparences statiques de réserve.",
+    "coverageSummary": "124 identifiants couverts par un READY individuel ou une base entière de réserve ; 85 IDs du catalogue, soit 84 identités distinctes après l’alias Travis, restent sans cette couverture individuelle. Audit ciblé de 22 candidats cette vague, sans nouvelle base validée. Les 6 costumes ne sont pas comptés comme bases.",
+    "browserSummary": "200 contrôles réussis dans 20 runs finaux ; 56 captures, dont 33 explicitement relues. Les 6 apparences et les 4 stages ont été vus sur PC et mobile émulé. Marges de Vaggie et Lucifer corrigées ; accès aux deux pilotes corrigé par le filtre saison 1. Aucun match complet ni nouvelle animation validé.",
+    "technicalSummary": "Les six étapes standard de npm run qa exécutées séparément passent : TypeScript, ESLint, 443 tests dans 51 suites, builds manager/standalone, 1 397 empreintes de distribution. Les 1 393 fichiers publics sont copiés à l’identique. 10 nouveaux exports exacts RGBA ; zéro chemin actif ou de réserve cassé. Le premier lint a été corrigé (variable inutilisée dans le script Excel).",
+    "sourceReports": [
+      "docs/standalone/production-20261214-c/qa/native-image-qa.json",
+      "docs/standalone/production-20261214-c/qa/technical-qa.json",
+      "docs/standalone/production-20261214-c/qa/browser-qa.json",
+      "docs/standalone/production-20261214-c/qa/visual-review.json",
+      "docs/standalone/production-20261214-c/historical-recovery-audit.json",
+      "docs/standalone/ASSET_COVERAGE.json"
+    ],
+    "counts": {
+      "distinctDrawings": 10,
+      "masterPng": 10,
+      "losslessWebp": 10,
+      "thumbnails": 4,
+      "newStandaloneBases": 0,
+      "newStaticCostumes": 6,
+      "newStages": 4,
+      "reconstitutedHistoricalDrawings": 2,
+      "newPlayableKits": 0,
+      "newAnimationCycles": 0,
+      "newIdentities": 0,
+      "deliveredImageFiles": 24
+    },
+    "cumulativeCounts": {
+      "catalogueIds": 209,
+      "distinctProductionIdentitiesAfterKnownAlias": 208,
+      "activeFighters": 208,
+      "standaloneBases": 124,
+      "catalogueIdsWithoutStandaloneBase": 85,
+      "distinctProductionIdentitiesWithoutStandaloneBase": 84,
+      "reserveGalleryEntries": 174,
+      "activeStages": 62,
+      "additionalStaticWardrobeChoices": 103
+    },
+    "publicationStatus": "local_only_awaiting_explicit_publication_approval"
+  },
+  "sourceFiles": [
+    {
+      "path": "docs/standalone/production-20261214-c/delivery-register.json",
+      "sha256": "afb4ba9ffefe8eb80b4f48200d7da3e717aff4648a99cd339319fb4f1be04010",
+      "bytes": 94810
+    },
+    {
+      "path": "docs/standalone/extension-plan.json",
+      "sha256": "67ce62824bf74203b06bb565d87481cb11a7517da1e23ab3a8aa9a00e8fd4dd6",
+      "bytes": 1191946
+    },
+    {
+      "path": "docs/standalone/ASSET_COVERAGE.json",
+      "sha256": "72e5978d141bd8d3dcc160eaa1aa5241208c34d7b5ff7b0f5334c3759bb4a67c",
+      "bytes": 390877
+    },
+    {
+      "path": "docs/standalone/production-20261214-c/historical-recovery-audit.json",
+      "sha256": "28b608e8b2ea28c23576e9c1e911cd13312f99c520dc225cdc7bcb46ca259892",
+      "bytes": 12447
+    },
+    {
+      "path": "production/continuation-20261214-c/characters/source-audit.json",
+      "sha256": "66651b782b57c6bbac7047d1ee508e18a1e9d1a365c952cf49bc5ac08fa09392",
+      "bytes": 30787
+    },
+    {
+      "path": "docs/standalone/production-v21/RECOVERY_CHECKPOINT_2026-11-27.json",
+      "sha256": "46524f0df858728bbb0e1c8d79fe1c6459e821b5016d98fc58f3912517661ef4",
+      "bytes": 161651
+    },
+    {
+      "path": "production/continuation-20261214-c/characters/handoff.json",
+      "sha256": "bf76fc12c2c61d73116f9df74073703a0e94139b42d938ad316d49e5ca8d3194",
+      "bytes": 55632
+    },
+    {
+      "path": "production/continuation-20261214-c/costumes/handoff.json",
+      "sha256": "8f17c864ac010b0dbb02fbf53b443ffb9ad1b23fc1d8218e18ca2972db75be68",
+      "bytes": 51021
+    },
+    {
+      "path": "production/continuation-20261214-c/stages/handoff.json",
+      "sha256": "701ad951ed90e10a6ec981077c959ec4748f3ed1b23b81dc36dad8f456ea1afa",
+      "bytes": 21090
+    },
+    {
+      "path": "docs/standalone/production-20261214-c/workbook-qa-state.json",
+      "sha256": "25b3df56eeede3f7ccac16c4b12f6228c29be89c557b9dcf308c08c250bb0692",
+      "bytes": 3460
+    },
+    {
+      "path": "docs/standalone/production-20261214-c/qa/native-image-qa.json",
+      "sha256": "d1f50ef795669b7f1abc57b8869d5db1fa4e9daeca7720da3f0dd4992376d095",
+      "bytes": 7915
+    },
+    {
+      "path": "docs/standalone/production-20261214-c/qa/technical-qa.json",
+      "sha256": "1fe55cbba2778ebe745de4b29405bff0146f6ca8c5ce9d28840ea44f9c29875e",
+      "bytes": 5427
+    },
+    {
+      "path": "docs/standalone/production-20261214-c/qa/browser-qa.json",
+      "sha256": "cc5a55f7ec20502bbc9584d43cc13cd29fdfc0158b4edb2770b8095f774bd8ae",
+      "bytes": 4092
+    },
+    {
+      "path": "docs/standalone/production-20261214-c/qa/visual-review.json",
+      "sha256": "be7241bfaab356813da4db47b7424e36690e50a933640968855c28098de93b62",
+      "bytes": 21494
+    }
+  ],
+  "imageFiles": [
+    {
+      "path": "production/continuation-20261214-c/characters/masters/charlie-pilot-shirt-2019-reconstructed-c.png",
+      "sha256": "e24f04842252e5fc6daf2a64746327e017f3c9f53603b50a16636e2e7857f535",
+      "bytes": 1102167
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/characters/charlie-pilot-shirt-2019-reconstructed-c.webp",
+      "sha256": "332d3ce6b57506f969ecdca20ffdff8f226593b42b88d00d9a2384bae5e7c544",
+      "bytes": 656870
+    },
+    {
+      "path": "production/continuation-20261214-c/characters/masters/husk-pilot-2019-reconstructed-c.png",
+      "sha256": "e8bcf31f8497aa4d396ced26c4c56dad67f435d083da9614271ad40c2c43aa40",
+      "bytes": 1477820
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/characters/husk-pilot-2019-reconstructed-c.webp",
+      "sha256": "1fce2264eb45549743a3433ebd2e58f1f5623bd26246ebe2ef866e6f40558358",
+      "bytes": 942854
+    },
+    {
+      "path": "production/continuation-20261214-c/costumes/masters/vaggie-two-wings-battle-s1.png",
+      "sha256": "db8988b4d46fd88330b40f5b4d05c6b22016cf6dcd1c8f04175cb5d668dc1f60",
+      "bytes": 1542029
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/costumes/vaggie-two-wings-battle-s1.webp",
+      "sha256": "13b99e5773976fa4034d3adb44ca8da81dfc5b80bbe61e575ef925ee4941e1b5",
+      "bytes": 930632
+    },
+    {
+      "path": "production/continuation-20261214-c/costumes/masters/lucifer-horned-demon-s1.png",
+      "sha256": "991ae6dc9769dc4dbd82dbaf9bd8051281374ff335799059ec6bd4d945054dbb",
+      "bytes": 1658174
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/costumes/lucifer-horned-demon-s1.webp",
+      "sha256": "1669d614f466ceccb24334b9fa249c1a00e8ee6cf635b00c0695f698cec46523",
+      "bytes": 1056990
+    },
+    {
+      "path": "production/continuation-20261214-c/costumes/masters/alastor-enlarged-demon-s1e5.png",
+      "sha256": "0e3e845e35ebf49c60adcfe2e6e8c553f098c951ed70eba1f6d004f89794456b",
+      "bytes": 1470443
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/costumes/alastor-enlarged-demon-s1e5.webp",
+      "sha256": "139eddf6140b8a6884f9411a47aff8bd658cc898d908d507621e74ca520a5464",
+      "bytes": 943716
+    },
+    {
+      "path": "production/continuation-20261214-c/costumes/masters/charlie-rainbow-tux-pilot.png",
+      "sha256": "adf3e52756280442ad20a46070e44454d37c86032d2670bfa3fb4645fa3478d7",
+      "bytes": 1261824
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/costumes/charlie-rainbow-tux-pilot.webp",
+      "sha256": "d59596076f89073d85d14f0149cb8913f8c234a4072df50ce39779ee6b05c70b",
+      "bytes": 786370
+    },
+    {
+      "path": "production/continuation-20261214-c/stages/masters/charlie-vaggie-bedroom-s1.png",
+      "sha256": "ede1e9a7d42958e790a36c9715c9da4c5ec09b8fba0a12f5ac3bc1ef91e9b913",
+      "bytes": 1949862
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/stages/charlie-vaggie-bedroom-s1.webp",
+      "sha256": "bef9ae312406091664ec0a362b607a40c71c8d684b944f8ef736d4799b57a297",
+      "bytes": 1430008
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/stages/charlie-vaggie-bedroom-s1-thumb.webp",
+      "sha256": "27a5311885f3943886caafa7ab8d46e18e781faabae215c6b2210fdc545601c6",
+      "bytes": 41780
+    },
+    {
+      "path": "production/continuation-20261214-c/stages/masters/heaven-embassy-conference-s1.png",
+      "sha256": "4354a20ccff331f52fbe8da7379ba855bd0d00902ac005fd09c7d333376970d3",
+      "bytes": 1636055
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/stages/heaven-embassy-conference-s1.webp",
+      "sha256": "7db5327350adee976192a6c1594323d18e5994b37086043ad33201f737152c4e",
+      "bytes": 1132686
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/stages/heaven-embassy-conference-s1-thumb.webp",
+      "sha256": "24aba73af22f9a1fa517ad2b01a3f0aa0565a439c593d42339d114461a939edd",
+      "bytes": 25842
+    },
+    {
+      "path": "production/continuation-20261214-c/stages/masters/blitz-apartment-s2.png",
+      "sha256": "b9c5b3a382d14d183d99cd7d283a4388763d15f45f9d2a565b56c4b0dd70e73e",
+      "bytes": 1756475
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/stages/blitz-apartment-s2.webp",
+      "sha256": "ef4599d23a197f5f92b434ecaf01b1b4880ff539efb4ec3cd3bafc951d781da9",
+      "bytes": 1229858
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/stages/blitz-apartment-s2-thumb.webp",
+      "sha256": "271bbb07404af1fa3ecd00970321dbd8497fd8a7c9d2dc73e86330f0a94b6d50",
+      "bytes": 31222
+    },
+    {
+      "path": "production/continuation-20261214-c/stages/masters/stolas-library-s2.png",
+      "sha256": "510671b83459aa8ae203bea23ed1a6a0efdd74736238f46b8901f45460c3352d",
+      "bytes": 1866797
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/stages/stolas-library-s2.webp",
+      "sha256": "3e73c33010e84be6b17583f96bfd1d30ba29ef473d636c6aa747af173c597477",
+      "bytes": 1407048
+    },
+    {
+      "path": "public/assets/production/continuation-20261214-c/stages/stolas-library-s2-thumb.webp",
+      "sha256": "b6fd76a5fdcce7694c9fdfdc78e5f9576666018e175aab461df25b0a1bb98d69",
+      "bytes": 51250
+    }
+  ],
+  "packaging": {
+    "baseline": "/workspace/scratch/8d8e1424fdc0/hellbound-hotel-manager/docs/standalone/production-20261214-b/INFERNAL_VERSUS_BIBLE_2026-12-14.xlsx",
+    "baselineSha256": "d64f8a60e231c85bab1413975df3173314455261662b944abf731113d1e9eba0",
+    "output": "/workspace/scratch/8d8e1424fdc0/outputs/infernal-bible-20261214-c/INFERNAL_VERSUS_BIBLE_2026-12-14_C.xlsx",
+    "outputSha256": "bad89eafb1bcf203c4af8c712cbf2cd9f3d961610ca95038f401c50d501a92b7",
+    "originalSheetCount": 76,
+    "originalSheetOrder": [
+      "Guide V3",
+      "Modes V2",
+      "Histoires",
+      "Duels de campagne",
+      "Données moteur",
+      "Techniques signatures",
+      "Tenues et gardes",
+      "Finitions",
+      "Plans des arènes",
+      "Illustrations",
+      "Atelier et recette",
+      "Références V3",
+      "Campagnes V3",
+      "Chapitres V3",
+      "Illustrations V3",
+      "Movesets V3",
+      "Derniers Actes",
+      "Continuité V3",
+      "Synthèse",
+      "Chantiers",
+      "Parité CQC",
+      "Personnages",
+      "Kits combat",
+      "Variantes",
+      "Techniques",
+      "Arènes",
+      "Parcours",
+      "Recette",
+      "Sources",
+      "Guide V4",
+      "Fiches V4",
+      "Campagne globale",
+      "Réserves V4",
+      "Recette V4",
+      "Production V5",
+      "Catalogue V5",
+      "Variantes V5",
+      "Illustrations V5",
+      "Livraisons V5",
+      "Suites V5",
+      "Production V6",
+      "Cibles V6",
+      "Repères V6",
+      "Production V7",
+      "Cibles V7",
+      "Repères V7",
+      "Production V8",
+      "Cibles V8",
+      "Production V9",
+      "Cibles V9",
+      "Production V10",
+      "Cibles V10",
+      "Production V11",
+      "Cibles V11",
+      "Production V12",
+      "Cibles V12",
+      "Production V13",
+      "Cibles V13",
+      "Production V14",
+      "Cibles V14",
+      "Production V15",
+      "Cibles V15",
+      "Guides_Sources_20261127",
+      "Extensions_01_02",
+      "Ext_Fiches",
+      "Ext_Duos_Bonus",
+      "Ext_Recette",
+      "Ext_Runtime",
+      "Production V16",
+      "Cibles V16",
+      "Production V17",
+      "Cibles V17",
+      "Lots 2026-12-14",
+      "Livraisons 2026-12-14",
+      "Accès et sélection",
+      "Roster en combat"
+    ],
+    "addedSheets": [
+      "Vague C 2026-12-14",
+      "Assets vague C",
+      "Sélection vague C",
+      "Manquants vague C"
+    ],
+    "addedPrintNames": [
+      {
+        "name": "_xlnm.Print_Area",
+        "localSheetId": "77",
+        "value": "'Assets vague C'!$A$1"
+      },
+      {
+        "name": "_xlnm.Print_Area",
+        "localSheetId": "79",
+        "value": "'Manquants vague C'!$A$1"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "76",
+        "value": "'Vague C 2026-12-14'!$1:$5"
+      },
+      {
+        "name": "_xlnm.Print_Titles",
+        "localSheetId": "78",
+        "value": "'Sélection vague C'!$1:$5"
+      }
+    ],
+    "finalSheetCount": 80,
+    "openingSheet": "Vague C 2026-12-14",
+    "openingSheetIndex": 76,
+    "preservedOriginalParts": 238,
+    "preservedWorksheetXmlParts": 76,
+    "preservedWorksheetSha256": {
+      "xl/worksheets/sheet1.xml": "3cf0654a83b400483875ce26c6888545b8e69ea2e7ba58adcd3a52f955b45f67",
+      "xl/worksheets/sheet2.xml": "f7f28d05d24df5fc916da546d9a6156e640adc2adea04c7d4ee63d72eb21ce53",
+      "xl/worksheets/sheet3.xml": "15b0a78b937a31cd7646657063bec2319fd5b6c4b76a76ba242fa7ff4edbcf29",
+      "xl/worksheets/sheet4.xml": "3f2bf2eb457099aec3f34f99268c9451942db44dcef6317f1cf25057d8b11d38",
+      "xl/worksheets/sheet5.xml": "761f61fe5380b3a66a61a94fcd3a21142928cba1c63a0a630ff19cc861d6d9d7",
+      "xl/worksheets/sheet6.xml": "4381cddf48093e42dd1782325a4cc00995e43c7c169fdfa7e6564ad97cad0cf0",
+      "xl/worksheets/sheet7.xml": "e079ba22938b6c72ba753e87b0018fbfd677abfdf75a0936f28eccfef430a1bb",
+      "xl/worksheets/sheet8.xml": "b8cb1b46c901a5b04b423b486f975f371522d62b98398730e205def1db013da0",
+      "xl/worksheets/sheet9.xml": "a516957a0e7c3e070a8e8eb5b07cdf19e348a8e91afc237eb206602970fe6f13",
+      "xl/worksheets/sheet10.xml": "f5d3a78cc157d8d0f90151273ccf88b6cca92fded2ed07653a9e39a9425ff456",
+      "xl/worksheets/sheet11.xml": "cb35c910670e7d59301da917521c15a6bf0ee19385779478271130d66e20753a",
+      "xl/worksheets/sheet12.xml": "3a2f59b0b8a229954d8e4f25ad9e1e862c610b3c9c63a0760695d8e4abe89976",
+      "xl/worksheets/sheet13.xml": "ab003fcbf204af1c11dd1e468a858139bf0f3f819b070efcd70786c1976aff31",
+      "xl/worksheets/sheet14.xml": "b1845a6af0b48f11438d836b43adc69c81902fe7fd203ee6a9ebeb46ffc512b9",
+      "xl/worksheets/sheet15.xml": "e35026a6cf3a1e388b2c5f1c02605b0ea56bf7396e20f0e965681e2060675a3e",
+      "xl/worksheets/sheet16.xml": "d4e572544ff411c3c5cfefe4bdc92907b2897e42a4e2a4aabb603837c5d273b9",
+      "xl/worksheets/sheet17.xml": "1293e22f05121962e0a3d67f830dbadd4f4ec7411ac592c9ce2b77f1357024ca",
+      "xl/worksheets/sheet18.xml": "673aa63354777b1f24986d9d5165b9088f32512119a569031d90f5f44d91bf86",
+      "xl/worksheets/sheet19.xml": "0ca123ebf3f79b0a54d99f6f9308ab72b737bf6e79f24c08823411d8420d3747",
+      "xl/worksheets/sheet20.xml": "861b9cde9b4ada4ef72f4168113d052363ed8133d51abb9814012461c4e4a68a",
+      "xl/worksheets/sheet21.xml": "3600fc2dd42fa61fe32fd2939d365fd3600a1c20e0da1e93cf2ccc13b08b1f26",
+      "xl/worksheets/sheet22.xml": "c4650e784ce728da091e822d809a93e3541cef8f401d42c1efa60d8568a663d2",
+      "xl/worksheets/sheet23.xml": "82d48e8fcce9c080d7d799ae64dd2fdcef65e24a33713bcf2deea23209262cc0",
+      "xl/worksheets/sheet24.xml": "dbe3ff059190b3adb48a6c02cc9a7d9ff5b86c49138950de51e42a531237ed20",
+      "xl/worksheets/sheet25.xml": "340fd57ea509fc92da0d1622a901f85645b82e00d5e82d950d6545046aae5ee5",
+      "xl/worksheets/sheet26.xml": "5a60d9cdf6f83453b5de1ae3019aa167ed8cbd45f523fd38c61511a1cc625f07",
+      "xl/worksheets/sheet27.xml": "96225d90bc05499316433d0098e860d36c42d031a9560f924170e7eca6013f00",
+      "xl/worksheets/sheet28.xml": "8f0944b55d72aa5eba06ebdf967057f4c8d63edf7c162975191946ad881a35e7",
+      "xl/worksheets/sheet29.xml": "8b2cdd073bb47789c40996db2ed7e1c43d00b9217fb233af7d044c08bacafc2a",
+      "xl/worksheets/sheet30.xml": "8737aa70238e1ee4ed5f5f229bd5e91b0980e5e5a06fa9a3b8a9b52af0938572",
+      "xl/worksheets/sheet31.xml": "a4869d6c52a709fd60f20021f321b6e6e8315bee393570ff11c114042cd7a849",
+      "xl/worksheets/sheet32.xml": "a89fd5d0486f9e1a5fb9477bf8695933672bafb99865b5cce0ba6b2559ac09f0",
+      "xl/worksheets/sheet33.xml": "fa50e1ae8b103ec30f006c428168ee0f9ecf9114728924527dc1b8de59bf8b48",
+      "xl/worksheets/sheet34.xml": "3a4c7b085aaae943f8150eddd31d6757c151bd98c552dd0edcd8ce02e0fb6c49",
+      "xl/worksheets/sheet35.xml": "a31d02b40b8348d0c0cffe66899a67e02de577e01d1849cebb496991ac7fd05d",
+      "xl/worksheets/sheet36.xml": "a894be96ffed6e0793a3201576b2788415d469c1452125b49e59180206d09056",
+      "xl/worksheets/sheet37.xml": "7d70349e4445a0ccd8d16017839a443fefb4328f7e10dcceb48d31690813a6e3",
+      "xl/worksheets/sheet38.xml": "9b99123da316aeb27cf11f94150abda0d0bb53fef74604a96c5bce004c96049a",
+      "xl/worksheets/sheet39.xml": "ec9d6ba03212ad0d88a27ff258b1b0cd96aa6396e3860b8b7e32241e13618180",
+      "xl/worksheets/sheet40.xml": "791f6605ad366f049ad0f7400b195c7d95676d42029f24cc28e0b4862ff3caa5",
+      "xl/worksheets/sheet41.xml": "33d89b5beed1e6da0ed5f92c7e1cc011072571a3b4f8865c15e55a3b1eb11229",
+      "xl/worksheets/sheet42.xml": "053e64b7cc9d32cb7294f1faf37a78e84705f887cfda9c84efa1e22b3c057f60",
+      "xl/worksheets/sheet43.xml": "3d112bee3376a4e97c83f72340ab41d816a35a65817168e2699795de548e7cee",
+      "xl/worksheets/sheet44.xml": "e80c1a1862c8255c0e9499b2cc36e6491a66846ed5c43c2b57875c7462e7300f",
+      "xl/worksheets/sheet45.xml": "15256b6a2933a55df941ad34dd5ec905d56a4a0935fe35c611ce930fdaef5c90",
+      "xl/worksheets/sheet46.xml": "744a05abb352d58887f20c8c27541e25a0c0dd0208be4ad92b72918a65d73470",
+      "xl/worksheets/sheet47.xml": "a61e9e8a38d0ba2526079989d66b95bfa5d078ccea7d06e41d269209e03dbb27",
+      "xl/worksheets/sheet48.xml": "5deafe639c98610bba3d96921dce606f7d7683778572f0d3807c3f930e0c98c6",
+      "xl/worksheets/sheet49.xml": "d9af98dedb2cb8b800cdae8183bbaeec4e51daaa5ef803353eb6ba8b8d90dfa4",
+      "xl/worksheets/sheet50.xml": "4ba061e1cfd85088a6e979c9b14069eed669304f432cf5169eb2d17cb36b9ee0",
+      "xl/worksheets/sheet51.xml": "83d0d8a6e9bf2b64f9a1489aca9ec4a8c5caf693f10e767b869374fcc7abb038",
+      "xl/worksheets/sheet52.xml": "1c1339dde55daeb6db7ed3abbf0e3506d6866221d60da42a81f0c00e2f07c986",
+      "xl/worksheets/sheet53.xml": "f957c64542a84346c5eec891336734bf83266229e88c1b58a9c91db4155e4a45",
+      "xl/worksheets/sheet54.xml": "2b09215c45a0cf1244cc77643399a9900a61998e2bf1749236766b0be877c2ae",
+      "xl/worksheets/sheet55.xml": "a6e244082c80d07c855a9a68ed864a3697a660253b18964070e1bac89b7b339e",
+      "xl/worksheets/sheet56.xml": "3ef5027e33764198db227be6f8a246d3ac70502cad511393bd3609e33b5f6c99",
+      "xl/worksheets/sheet57.xml": "7e13699a1920b5e331cfa232e35e99499db53ca063bd49f8d18c2419e8ac65a8",
+      "xl/worksheets/sheet58.xml": "754d09707b5321f420f3b7811876c46fa89c8c8c9bc1d72438681725cf12bb09",
+      "xl/worksheets/sheet59.xml": "30e4f26f6f0f8bf70ac0d639f60e1f8a3876190cd6ac8ec0cc7e49b1e4b3a4a7",
+      "xl/worksheets/sheet60.xml": "d5863a8f442826d21fe21480f3b3aa589c04264657514344a2be8cf69c7902c5",
+      "xl/worksheets/sheet61.xml": "2e8f8ec89b41316455e15315b51a65319f130960383f058567de9f2874c85208",
+      "xl/worksheets/sheet62.xml": "c077f9f768e4dd5419157e776ab0edc55aa16c3512b5444c0dfcf8a6cb67e7e3",
+      "xl/worksheets/sheet63.xml": "1f6070b566d6ce95f4b21b87c3d8a258688611cfcafddb388c330ce3bde3e463",
+      "xl/worksheets/sheet64.xml": "6071c6909246903a8ecfa594afec0a4a953c539692a27eaec7d2c572ade6b9a4",
+      "xl/worksheets/sheet65.xml": "0e5f23952cb447ad5c37e987cba176c06cad29031f086b0ef0c49f9fedf2fda5",
+      "xl/worksheets/sheet66.xml": "38c3644cef2af619e3344e692244f76324a118fdd7a6e1a25f1fc8ade79ce6e6",
+      "xl/worksheets/sheet67.xml": "e5394cac0361a636af361e4b2c6beb1b70bd68d07496cc280939b37c66dde55e",
+      "xl/worksheets/sheet68.xml": "46731e3a35c04d74f8e74c2ff405387a2e2021e5e089c301dbb7279b8661c63b",
+      "xl/worksheets/sheet69.xml": "0b8fcf81fc3e0710be81715b418b2305ba12a003e07e3e55204920c4409c106d",
+      "xl/worksheets/sheet70.xml": "fa0337dc92caed57f56ee1684684c9e9a3ef0c983197516b099dae5051d6b7bb",
+      "xl/worksheets/sheet71.xml": "c6d67741cd2ef3438f056529f16605910c565ab90fd2780e56ffadaa6718275b",
+      "xl/worksheets/sheet72.xml": "59743b571369f69721e85e855f8e7fe7d1efcb3c839b9c728a671919ed571d30",
+      "xl/worksheets/sheet73.xml": "f8ec1ef694fa650970fefb2a25debbbd550300f02b52e463a57803ab7d0cbcb4",
+      "xl/worksheets/sheet74.xml": "644a4b12f58b73c49c82ddacac65d260ba812d75c36f5b4d8d83cd10fa58d572",
+      "xl/worksheets/sheet75.xml": "d874c18682ead02a5b2c58ba2b35f11ebeb8fee60a1224e4c60762152414de20",
+      "xl/worksheets/sheet76.xml": "c37a15f4f171e379d5cbeaf13d35fc6700cd27b96ac8c0676bd17eac9dcbf33a"
+    },
+    "preservedTableXmlParts": 85,
+    "originalPartsChangedUnexpectedly": [],
+    "formulasInAddedSheets": {
+      "Vague C 2026-12-14": 19,
+      "Assets vague C": 0,
+      "Sélection vague C": 0,
+      "Manquants vague C": 0
+    },
+    "newFormulaErrorCells": 0,
+    "zipAndXmlValidation": "passed",
+    "nativeExcelRecalculation": "not_run",
+    "preservationMethod": "Original OOXML parts retained byte for byte except append-only package manifests, shared strings and styles."
+  },
+  "renderedViews": [
+    {
+      "label": "summary-top",
+      "sheetName": "Vague C 2026-12-14",
+      "range": "A1:C15"
+    },
+    {
+      "label": "summary-missing",
+      "sheetName": "Vague C 2026-12-14",
+      "range": "A16:C24"
+    },
+    {
+      "label": "context-top",
+      "sheetName": "Vague C 2026-12-14",
+      "range": "A28:C35"
+    },
+    {
+      "label": "context-bottom",
+      "sheetName": "Vague C 2026-12-14",
+      "range": "A36:C42"
+    },
+    {
+      "label": "assets-top",
+      "sheetName": "Assets vague C",
+      "range": "A1:E8"
+    },
+    {
+      "label": "assets-bottom",
+      "sheetName": "Assets vague C",
+      "range": "A12:L15"
+    },
+    {
+      "label": "pilot-limits",
+      "sheetName": "Assets vague C",
+      "range": "M5:N7"
+    },
+    {
+      "label": "stage-limits",
+      "sheetName": "Assets vague C",
+      "range": "M14:N15"
+    },
+    {
+      "label": "selection-top",
+      "sheetName": "Sélection vague C",
+      "range": "A1:E8"
+    },
+    {
+      "label": "selection-proof",
+      "sheetName": "Sélection vague C",
+      "range": "F5:J8"
+    },
+    {
+      "label": "selection-access",
+      "sheetName": "Sélection vague C",
+      "range": "A19:C31"
+    },
+    {
+      "label": "missing-bases",
+      "sheetName": "Manquants vague C",
+      "range": "A1:G11"
+    },
+    {
+      "label": "missing-base-reasons",
+      "sheetName": "Manquants vague C",
+      "range": "H5:K9"
+    },
+    {
+      "label": "missing-variants",
+      "sheetName": "Manquants vague C",
+      "range": "A91:H93"
+    },
+    {
+      "label": "variant-source-gap",
+      "sheetName": "Manquants vague C",
+      "range": "A151:K151"
+    },
+    {
+      "label": "missing-stages",
+      "sheetName": "Manquants vague C",
+      "range": "A152:H154"
+    },
+    {
+      "label": "historical-files",
+      "sheetName": "Manquants vague C",
+      "range": "A186:H188"
+    },
+    {
+      "label": "historical-v21",
+      "sheetName": "Manquants vague C",
+      "range": "A219:H221"
+    },
+    {
+      "label": "historical-tail",
+      "sheetName": "Manquants vague C",
+      "range": "A227:K228"
+    }
+  ],
+  "savedChecks": {
+    "style": {
+      "status": "passed",
+      "output": "{\n  \"workbook\": \"/tmp/iv-bible-c-8d8e1424/additions-20261214-c.xlsx\",\n  \"expected\": \"Arial\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 4,\n    \"cells\": 2921\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Vague C 2026-12-14\": {\n      \"bodySizePt\": 11.0,\n      \"checkedCells\": 38\n    },\n    \"S\\u00e9lection vague C\": {\n      \"bodySizePt\": 11.0,\n      \"checkedCells\": 0\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}"
+    },
+    "formulas": {
+      "status": "passed",
+      "output": "Formula checks passed (0 declared Active Selection ranges)."
+    },
+    "worksheetOrder": {
+      "status": "passed",
+      "output": "Worksheet order and error-cache checks passed (80 worksheet parts checked)."
+    },
+    "package": {
+      "status": "passed",
+      "output": "{\"status\": \"passed\", \"outputSha256\": \"bad89eafb1bcf203c4af8c712cbf2cd9f3d961610ca95038f401c50d501a92b7\", \"finalSheets\": 80, \"finalTables\": 89, \"allFrozenOriginalPartsPreservedByteForByte\": 238}"
+    }
+  }
+}
